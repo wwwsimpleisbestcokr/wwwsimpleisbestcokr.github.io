@@ -1,90 +1,206 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>스위치메이트 · 한주갈피 · 행운디 | 앱 안내</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>앱 안내 | Simple is Best</title>
+  <meta name="description" content="스위치메이트, 한주갈피, 행운디의 앱 소개와 Android 개인정보처리방침, 스위치메이트 사용 가이드를 확인하세요.">
   <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
-      max-width: 820px;
-      margin: 0 auto;
-      padding: 40px 20px;
-      line-height: 1.7;
-      color: #1e293b;
-      background: #f8fafc;
+    :root {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      color: #152137;
+      background: #f7f9fc;
+      --blue: #2257d5;
+      --line: #e1e6ee;
     }
-    .hero {
-      background: linear-gradient(135deg, #0f172a, #0f766e);
-      color: #ffffff;
-      border-radius: 18px;
-      padding: 32px 28px;
-      margin-bottom: 28px;
-    }
-    .hero h1 { margin: 0 0 8px 0; font-size: 28px; }
-    .hero p { margin: 0; color: #ccfbf1; font-size: 15px; }
-    .card {
-      background: #ffffff;
-      border: 1px solid #e2e8f0;
-      border-radius: 14px;
-      padding: 24px;
-      margin-bottom: 20px;
-    }
-    h2 { color: #0f172a; margin-top: 0; font-size: 20px; }
-    ol, ul { padding-left: 20px; }
-    li { margin-bottom: 8px; }
-    .btn {
-      display: inline-block;
-      background: #0d9488;
-      color: #ffffff;
+    * { box-sizing: border-box; }
+    body, h1, h2, p { margin: 0; }
+    body { word-break: keep-all; line-height: 1.6; }
+    a {
+      display: inline-flex;
+      gap: .45rem;
+      align-items: center;
+      color: inherit;
       text-decoration: none;
-      padding: 10px 18px;
-      border-radius: 8px;
-      font-weight: 600;
-      margin-top: 8px;
+      text-underline-offset: .24em;
     }
-    .footer { color: #64748b; font-size: 13px; text-align: center; margin-top: 32px; }
+    a:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; border-radius: 4px; }
+    a:hover { text-decoration: underline; }
+    .icon {
+      width: 1.18rem;
+      height: 1.18rem;
+      flex-shrink: 0;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linejoin: round;
+      stroke-linecap: round;
+    }
+    .wrap { width: min(71rem, 91%); margin-inline: auto; }
+    header { background: white; border-bottom: 1px solid var(--line); }
+    header .wrap, footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    header .wrap { min-height: 5rem; }
+    .brand { display: flex; align-items: center; gap: .62rem; font-size: 1.32rem; font-weight: 750; letter-spacing: -.045em; }
+    .contact {
+      font-weight: 600;
+      font-size: .91rem;
+      color: #36435a;
+      padding: .55rem .95rem;
+      border: 1px solid #d9e0eb;
+      border-radius: .7rem;
+      letter-spacing: -.025em;
+    }
+    .contact:hover { background: #f1f6ff; color: var(--blue); border-color: #becff7; text-decoration: none; }
+    main { padding-block: clamp(2.5rem, 5vw, 4.25rem) clamp(3.5rem, 6vw, 5.25rem); }
+    h1 { font-size: clamp(2rem, 3.4vw, 2.65rem); line-height: 1.28; letter-spacing: -.06em; }
+    .intro { margin: .7rem 0 2.1rem; font-size: 1.05rem; letter-spacing: -.025em; color: #58667b; }
+    .apps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 1.6rem); }
+    article {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      scroll-margin-top: 1.25rem;
+      background: white;
+      border-radius: 1.25rem;
+      box-shadow: 0 0 0 1px rgba(19, 40, 75, .07), 0 6px 20px rgba(21, 39, 80, .045);
+    }
+    .cover { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+    .details { display: flex; flex: 1; flex-direction: column; padding: 1.55rem clamp(1.1rem, 2vw, 1.6rem) .7rem; }
+    .heading { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; justify-content: space-between; }
+    h2 { font-size: 1.48rem; letter-spacing: -.05em; line-height: 1.4; }
+    .platform { display: inline-flex; align-items: center; gap: .28rem; color: #526277; font-size: .82rem; font-weight: 500; }
+    .platform svg { width: 1.1rem; height: 1.1rem; color: #20935f; }
+    .details p { margin: .65rem 0 1.45rem; color: #526075; font-size: .97rem; letter-spacing: -.023em; line-height: 1.75; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      column-gap: 1.3rem;
+      padding-top: .65rem;
+      margin-top: auto;
+      border-top: 1px solid var(--line);
+      font-size: .91rem;
+      font-weight: 600;
+      letter-spacing: -.025em;
+      color: var(--blue);
+    }
+    .links a { min-height: 2.75rem; }
+    footer { padding: 1.55rem 0 2.25rem; color: #5e6c80; border-top: 1px solid var(--line); font-size: .88rem; }
+    footer a { overflow-wrap: anywhere; }
+    @media (max-width: 62rem) {
+      .apps { grid-template-columns: 1fr; }
+      article { flex-direction: row; }
+      .cover { width: 40%; aspect-ratio: auto; min-height: 100%; }
+      .details { padding: 1.25rem 1.5rem .65rem; }
+    }
+    @media (max-width: 44rem) {
+      .wrap { width: min(29rem, 100% - 2.5rem); }
+      header .wrap { min-height: 4.3rem; }
+      .brand { font-size: 1.1rem; gap: .45rem; }
+      .brand svg { width: 1.85rem; }
+      .contact { padding: .47rem .68rem; font-size: .84rem; }
+      .intro { font-size: .96rem; margin: .6rem 0 1.65rem; }
+      .apps { gap: 1.65rem; }
+      article { flex-direction: column; }
+      .cover { width: 100%; min-height: 0; aspect-ratio: 16 / 9; }
+      .details { padding-inline: 1.25rem; }
+      footer { flex-direction: column; align-items: flex-start; gap: .4rem; }
+    }
+    @media (max-width: 23rem) {
+      .contact .icon { display: none; }
+      .links { column-gap: .8rem; font-size: .84rem; }
+    }
   </style>
 </head>
 <body>
-  <div class="hero">
-    <h1>스위치메이트 (SwitchMate)</h1>
-    <p>단종된 아이오(I/O) 스위처(SWITCHER_M 1구/2구) 블루투스 로컬 호환 리모컨 앱</p>
-  </div>
-
-  <div class="card">
-    <h2>초간단 10초 사용 방법 가이드</h2>
-    <ol>
-      <li><strong>스위처 전원 및 블루투스 켜기:</strong> 스위처 기기의 전원을 켜고 스마트폰 블루투스를 켜주세요. (스마트폰 블루투스 설정에서 별도 페어링 없이 앱에서 바로 찾습니다.)</li>
-      <li><strong>자동 검색 및 연결:</strong> 앱을 실행하면 주변의 스위처(<code>SWITCHER_M</code>) 기기를 자동으로 찾아 연결합니다.</li>
-      <li><strong>1구/2구 및 손가락 길이 설정:</strong> 하단 <strong>[설정]</strong> 탭에서 1구/2구 종류와 ON/OFF 방향 반전 여부를 선택하고, <strong>[손가락 길이]</strong> 탭에서 벽면 스위치 깊이에 맞게 1단계(짧게)·2단계(보통)·3단계(길게)를 터치하면 시험 작동 후 본체에 자동 저장됩니다.</li>
-      <li><strong>홈 화면·위젯·예약 제어:</strong> 앱 홈 화면의 캡슐 스위치와 바탕화면 위젯(1구 2x1 / 2구 4x1), 그리고 스마트폰이 없어도 작동하는 기기 내장 요일별 예약(최대 10개)을 편리하게 이용해 보세요.</li>
-    </ol>
-  </div>
-
-  <div class="card">
-    <h2>스위치메이트 개인정보처리방침</h2>
-    <p>스위치메이트는 별도의 회원가입이나 외부 서버 없이 오직 사용자의 스마트폰 블루투스(BLE)로만 기기를 제어하며, 개인식별정보를 수집하지 않습니다.</p>
-    <a class="btn" href="./privacy-policy.html">개인정보처리방침 전문 보기 →</a>
-  </div>
-
-  <section class="card" id="weekly-steps" aria-labelledby="weekly-steps-title">
-    <h2 id="weekly-steps-title">한주갈피 (Weekly Steps)</h2>
-    <p>이번 주에 두 번 걷고 책을 한 번 읽고 싶다면, 할 일과 횟수만 수첩에 적어 두세요. 한주갈피는 요일을 미리 정하지 않고 그날 하고 싶은 일을 골라 해보는 Android 주간 계획 앱입니다.</p>
-    <p>‘운동’에 걷기와 달리기를 함께 담아도 횟수는 따로 기록돼요. 홈에서 방금 마친 일은 바로 체크하고, 읽다 만 책은 지난번 메모부터 이어가세요. 큰 홈 화면 위젯에서도 직접 적은 할 일을 완료할 수 있어요.</p>
-    <p>한 주가 끝나면 해낸 일을 돌아보고 다음 주에 다시 하고 싶은 일을 고르세요. 계획과 기록은 가입 없이 내 기기에 저장됩니다.</p>
-    <a class="btn" href="./weekly-steps/privacy/">한주갈피 개인정보처리방침</a>
-  </section>
-
-  <section class="card" id="haengundi" aria-labelledby="haengundi-title">
-    <h2 id="haengundi-title">행운디 · 행성 운석 디펜스</h2>
-    <p>손끝으로 행성을 움직여 운석 사이를 빠져나가세요. 터렛이 가까운 운석을 요격하는 동안 경험치를 모으고, 레벨이 오르면 다음 웨이브에 맞춰 방어 모듈을 고르세요.</p>
-    <p>회원가입 없이 플레이할 수 있고, 연구와 장비, 스킨, 전적은 기기에 저장됩니다. 로비에는 배너가 표시될 수 있으며, 광고를 보고 추가 보상을 받을지는 직접 선택할 수 있습니다.</p>
-    <a class="btn" href="./haengundi/privacy/">행운디 개인정보처리방침</a>
-  </section>
-
-  <div class="footer">
-    본 애플리케이션(스위치메이트)은 단종된 블루투스 스마트 스위치(SWITCHER_M) 기기 사용자의 편의를 위해 독자 개발된 비공식 호환 앱이며, 구 제조사((주)아이오)와는 무관합니다.
-  </div>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24">
+      <rect x="2.5" y="4.5" width="19" height="15" rx="3"/>
+      <path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/>
+    </symbol>
+    <symbol id="android" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M1 18a11 11 0 0 1 22 0H1Z"/>
+      <path d="m5 4 3 5m11-5-3 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="7" cy="13.3" r="1.1" fill="white"/>
+      <circle cx="17" cy="13.3" r="1.1" fill="white"/>
+    </symbol>
+    <symbol id="privacy" viewBox="0 0 24 24">
+      <path d="M12 2.5 20 6v5.2c0 4.7-3.5 8.1-8 10.3-4.5-2.2-8-5.6-8-10.3V6z"/>
+      <path d="m8.7 11.8 2.2 2.2 4.4-4.5"/>
+    </symbol>
+    <symbol id="guide" viewBox="0 0 24 24">
+      <path d="M12 6C9 4 5.5 4 2 5v14c3.5-1 7-1 10 1 3-2 6.5-2 10-1V5c-3.5-1-7-1-10 1v14"/>
+    </symbol>
+  </svg>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="11" fill="#2962ed"/>
+          <path d="M25.5 9.5H14a5 5 0 0 0 0 10h4" stroke="#acdeff" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M10.5 26.5H22a5 5 0 0 0 0-10h-4" stroke="white" stroke-width="4.5" stroke-linecap="round"/>
+        </svg>
+        Simple is Best
+      </div>
+      <a class="contact" href="mailto:www.simpleisbest.co.kr@gmail.com">
+        <svg class="icon" aria-hidden="true"><use href="#mail"/></svg>개발자 문의
+      </a>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>앱 안내</h1>
+    <p class="intro">앱별 개인정보처리방침과 사용 가이드를 확인하세요.</p>
+    <div class="apps">
+      <article id="switchmate" aria-labelledby="switchmate-title">
+        <img class="cover" src="./switchmate/cover.svg" alt="" width="480" height="270">
+        <div class="details">
+          <div class="heading">
+            <h2 id="switchmate-title">스위치메이트</h2>
+            <span class="platform"><svg aria-hidden="true"><use href="#android"/></svg>Android</span>
+          </div>
+          <p>아이오 스위처를 블루투스로 제어하는 비공식 리모컨 앱입니다. 조명을 켜고 끌 시간을 요일별로 예약할 수 있어요.</p>
+          <nav class="links" aria-label="스위치메이트 Android">
+            <a href="./switchmate/android/privacy/"><svg class="icon" aria-hidden="true"><use href="#privacy"/></svg>개인정보처리방침</a>
+            <a href="./switchmate/android/guide/"><svg class="icon" aria-hidden="true"><use href="#guide"/></svg>사용 가이드</a>
+          </nav>
+        </div>
+      </article>
+      <article id="weekly-steps" aria-labelledby="weekly-steps-title">
+        <img class="cover" src="./weekly-steps/cover.svg" alt="" width="480" height="270">
+        <div class="details">
+          <div class="heading">
+            <h2 id="weekly-steps-title">한주갈피</h2>
+            <span class="platform"><svg aria-hidden="true"><use href="#android"/></svg>Android</span>
+          </div>
+          <p>요일을 정하지 않고 한 주를 계획하는 수첩입니다. 이번 주에 하고 싶은 일과 횟수를 적고, 마칠 때마다 체크하세요.</p>
+          <nav class="links" aria-label="한주갈피 Android">
+            <a href="./weekly-steps/android/privacy/"><svg class="icon" aria-hidden="true"><use href="#privacy"/></svg>개인정보처리방침</a>
+          </nav>
+        </div>
+      </article>
+      <article id="haengundi" aria-labelledby="haengundi-title">
+        <img class="cover" src="./haengundi/cover.svg" alt="" width="480" height="270">
+        <div class="details">
+          <div class="heading">
+            <h2 id="haengundi-title">행운디</h2>
+            <span class="platform"><svg aria-hidden="true"><use href="#android"/></svg>Android</span>
+          </div>
+          <p>운석으로부터 행성을 지키는 디펜스 게임입니다. 손끝으로 행성을 움직여 운석을 피하고 방어 모듈을 조합해 보세요.</p>
+          <nav class="links" aria-label="행운디 Android">
+            <a href="./haengundi/android/privacy/"><svg class="icon" aria-hidden="true"><use href="#privacy"/></svg>개인정보처리방침</a>
+          </nav>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer class="wrap">
+    <span>© 2026 Sim Choi</span>
+    <a href="mailto:www.simpleisbest.co.kr@gmail.com">www.simpleisbest.co.kr@gmail.com</a>
+  </footer>
 </body>
 </html>
