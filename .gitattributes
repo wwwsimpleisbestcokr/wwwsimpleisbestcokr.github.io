@@ -1,0 +1,21 @@
+# 텍스트 파일을 자동으로 판별하고 저장소에서는 LF로 정규화한다.
+* text=auto
+
+# Windows와 macOS 작업 트리에서도 웹 소스와 문서는 LF를 유지한다.
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.svg text eol=lf
+*.txt text eol=lf
+*.md text eol=lf
+
+# 바이너리 이미지는 줄바꿈 변환에서 제외한다.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.avif binary
