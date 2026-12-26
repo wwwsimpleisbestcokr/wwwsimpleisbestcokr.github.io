@@ -1,12 +1,12 @@
 # Simple is Best 개발자 홈페이지
 
-[개발자 홈페이지](https://wwwsimpleisbestcokr.github.io/)에서 운영하는 앱을 소개하고 플랫폼별 개인정보처리방침과 사용 가이드를 제공합니다.
+[개발자 홈페이지](https://wwwsimpleisbestcokr.github.io/)에서 운영하는 앱을 소개하고 플랫폼별 개인정보처리방침, 사용 가이드와 고객지원을 제공합니다.
 
 - [GitHub 저장소](https://github.com/wwwsimpleisbestcokr/wwwsimpleisbestcokr.github.io)의 기본 브랜치는 `main`입니다.
 - GitHub Pages로 배포합니다. HTML, CSS, SVG와 필요한 최소한의 JavaScript를 사용하며 별도 빌드 과정은 없습니다.
 - 문의는 [www.simpleisbest.co.kr@gmail.com](mailto:www.simpleisbest.co.kr@gmail.com)으로 보내 주세요.
 
-## 공개 앱과 공식 페이지
+## Android 앱과 공식 페이지
 
 | 앱 | 소개 | Android 개인정보처리방침 | 사용 가이드 |
 | --- | --- | --- | --- |
@@ -16,6 +16,19 @@
 
 세 개인정보처리방침 주소는 Google Play Console과 기존 앱에서 사용하므로 유지합니다. 행운디는 같은 정책 페이지에서 무광고 버전과 광고 포함 버전의 안내를 구분합니다.
 
+## 스위치메이트 iOS 첫 출시 준비
+
+Android 영문명은 SwitchMate, iOS 영문명은 SwitchFriend입니다. 두 플랫폼 모두 기존 `switchmate/` 경로를 사용합니다. 홈페이지에는 iOS 안내 페이지만 연결하며 App Store 다운로드 링크는 출시 후 확인합니다.
+
+| App Store Connect 항목 | 게시 예정 주소 |
+| --- | --- |
+| 개인정보 처리방침 URL | https://wwwsimpleisbestcokr.github.io/switchmate/ios/privacy/ |
+| 지원 URL | https://wwwsimpleisbestcokr.github.io/switchmate/ios/support/ |
+
+- 게시 후 두 주소를 확인하고 iOS 앱의 `SwitchFriendViewModel.privacyPolicyURL`에도 위 방침 주소를 설정합니다.
+- 시행일은 첫 공개 배포일입니다. 날짜가 확정되면 [방침](switchmate/ios/privacy/index.html)의 `effective-date`에 한·영 공통 날짜를 표시합니다.
+- 배포 빌드의 App Groups 공유, iCloud 복원·직접 이전, 광고 SDK와 UMP 설정을 확인하고 방침 및 App Store 개인정보 공개 답변과 대조합니다.
+
 ## 파일과 URL 관리
 
 | 경로 | 역할 |
@@ -24,7 +37,7 @@
 | [app-ads.txt](app-ads.txt) | 여러 앱에서 공유하는 광고 인증 파일 |
 | `{app-name}/cover.svg` | 앱별 대표 일러스트 (480 × 270, 16:9) |
 | `{app-name}/{platform}/{page-type}/index.html` | 플랫폼별 독립 페이지 |
-| `{app-name}/ios/.gitkeep` | 출시 전 빈 iOS 디렉터리 유지 |
+| `{app-name}/ios/.gitkeep` | 안내 페이지가 없는 앱의 빈 iOS 디렉터리 유지 |
 
 앱 디렉터리명에는 영문 소문자와 하이픈을 사용합니다. 플랫폼은 `android`와 `ios`로 구분합니다. 공개 URL에서는 `index.html`을 생략하고 마지막 `/`를 유지합니다.
 

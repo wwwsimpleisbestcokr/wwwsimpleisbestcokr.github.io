@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>앱 안내 | Simple is Best</title>
-  <meta name="description" content="스위치메이트, 한주갈피, 행운디의 앱 소개와 Android 개인정보처리방침, 스위치메이트 사용 가이드를 확인하세요.">
+  <meta name="description" content="스위치메이트, 한주갈피, 행운디의 앱 소개와 플랫폼별 개인정보처리방침, 스위치메이트 Android 사용 가이드와 iOS 고객지원을 확인하세요.">
   <style>
     :root {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
@@ -89,6 +89,8 @@
       letter-spacing: -.025em;
       color: var(--blue);
     }
+    #switchmate .links + .links { margin-top: .4rem; }
+    .links .platform { flex-basis: 100%; letter-spacing: normal; }
     .links a { min-height: 2.75rem; }
     footer { padding: 1.55rem 0 2.25rem; color: #5e6c80; border-top: 1px solid var(--line); font-size: .88rem; }
     footer a { overflow-wrap: anywhere; }
@@ -154,19 +156,24 @@
   </header>
   <main class="wrap">
     <h1>앱 안내</h1>
-    <p class="intro">앱별 개인정보처리방침과 사용 가이드를 확인하세요.</p>
+    <p class="intro">앱별 개인정보처리방침과 사용 가이드, 고객지원을 확인하세요.</p>
     <div class="apps">
       <article id="switchmate" aria-labelledby="switchmate-title">
         <img class="cover" src="./switchmate/cover.svg" alt="" width="480" height="270">
         <div class="details">
           <div class="heading">
             <h2 id="switchmate-title">스위치메이트</h2>
-            <span class="platform"><svg aria-hidden="true"><use href="#android"/></svg>Android</span>
           </div>
           <p>아이오 스위처를 블루투스로 제어하는 비공식 리모컨 앱입니다. 조명을 켜고 끌 시간을 요일별로 예약할 수 있어요.</p>
           <nav class="links" aria-label="스위치메이트 Android">
+            <span class="platform"><svg aria-hidden="true"><use href="#android"/></svg>Android · SwitchMate</span>
             <a href="./switchmate/android/privacy/"><svg class="icon" aria-hidden="true"><use href="#privacy"/></svg>개인정보처리방침</a>
             <a href="./switchmate/android/guide/"><svg class="icon" aria-hidden="true"><use href="#guide"/></svg>사용 가이드</a>
+          </nav>
+          <nav class="links" aria-label="스위치메이트 iOS">
+            <span class="platform">iOS · SwitchFriend</span>
+            <a href="./switchmate/ios/privacy/"><svg class="icon" aria-hidden="true"><use href="#privacy"/></svg>개인정보처리방침</a>
+            <a href="./switchmate/ios/support/"><svg class="icon" aria-hidden="true"><use href="#guide"/></svg>고객지원</a>
           </nav>
         </div>
       </article>

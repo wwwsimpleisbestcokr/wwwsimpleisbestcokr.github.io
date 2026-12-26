@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>스위치메이트 iOS 개인정보처리방침 · SwitchFriend Privacy Policy</title>
+  <link rel="stylesheet" href="../pages.css">
+</head>
+<body>
+<main>
+  <header>
+    <strong class="brand">Simple is Best · SwitchFriend for iOS</strong>
+    <h1>스위치메이트 iOS 개인정보처리방침</h1>
+    <nav aria-label="언어 및 관련 페이지">
+      <a href="#ko">한국어</a><a href="#en" lang="en">English</a>
+      <a href="../support/">고객지원</a><a href="../../../#switchmate">앱 안내</a>
+    </nav>
+    <div class="box">
+      <strong>개인정보 문의 · <span lang="en">Privacy contact</span></strong><br>
+      Simple is Best · <a href="mailto:www.simpleisbest.co.kr@gmail.com">www.simpleisbest.co.kr@gmail.com</a>
+      <p id="effective-date">시행일은 iOS 앱의 첫 공개 배포일입니다.<br>
+        <span lang="en">Effective on the first public release of the iOS app.</span></p>
+    </div>
+  </header>
+
+  <article id="ko" aria-labelledby="ko-title">
+    <h2 id="ko-title">스위치메이트(SwitchFriend) iOS 앱</h2>
+    <p>Simple is Best는 회원가입이나 자체 서버 없이 가까운 SWITCHER_M을 Bluetooth로 제어할 수 있도록 이 앱을 개발했습니다. 개발자는 스위처 등록 정보나 제어 기록을 전송받지 않습니다. 광고와 동의 관리에는 인터넷을 사용하며, 문의 메일은 사용자가 직접 보낼 때만 받습니다.</p>
+
+    <h3>Bluetooth 권한과 기기 검색</h3>
+    <p>앱은 주변 기기의 이름, 신호 세기, 서비스 정보와 iOS가 주변 기기에 부여한 식별자(UUID)를 확인해 호환 기기를 찾고 다시 연결합니다. 고급 검색에는 다른 주변 Bluetooth 기기도 나타날 수 있습니다. 연결 후 스위치 제어, 배터리·펌웨어 확인, 시계와 예약 동기화에 Bluetooth를 사용합니다. 위젯 명령을 처리할 때는 앱이 백그라운드에서 통신할 수 있습니다.</p>
+    <p>iPhone의 설정 → 개인정보 보호 및 보안 → Bluetooth에서 접근을 철회할 수 있습니다. 이 경우 앱과 위젯에서 기기를 검색하거나 제어할 수 없습니다.</p>
+
+    <h3>iPhone과 스위처에 각각 저장되는 정보</h3>
+    <ul>
+      <li><strong>iPhone</strong>의 앱 저장소(UserDefaults)에 등록한 스위처의 UUID, 공간·스위치 이름, 구 수, 반전·순서, 손가락 길이, 배터리와 조회 시각, 펌웨어, 마지막 동작 및 예약 사본을 저장합니다. 선택한 방, 취침 모드 대상, 테마와 진동 설정도 다음 실행에 사용합니다.</li>
+      <li><strong>스위처 본체</strong>에 저장된 손가락 길이와 요일별 반복 예약은 앱과 별개로 유지됩니다. 예약은 iPhone 없이도 실행됩니다.</li>
+      <li><strong>앱 실행 중</strong>에만 기기별 카운트다운과 취침 모드 진행 상태를 메모리에 유지합니다. 앱 종료 시 사라지며 잠금 또는 비활성 상태에서 만료된 타이머를 나중에 실행하지 않습니다.</li>
+    </ul>
+
+    <h3>홈 화면 위젯과 백업</h3>
+    <p>앱과 위젯은 iPhone의 App Groups 공유 공간에서 방·스위치 이름, 구 수, 배터리, 임의 식별값과 일시적인 명령 결과를 공유합니다. 홈 화면에 이름이 보일 수 있습니다. 위젯 표시 파일에는 원본 Bluetooth UUID와 예약 내용을 넣지 않으며 iOS에 백업 제외를 요청합니다. 위젯 연결을 확인하는 데 이 iPhone 전용 키체인 값도 사용합니다.</p>
+    <p>iOS 설정과 이전 방식에 따라 등록 정보, 예약 사본, 설정 등이 <a href="https://support.apple.com/ko-kr/108770">iCloud 백업</a>에 포함되거나 새 iPhone으로 이전될 수 있습니다. 복원이나 자동 재연결은 보장되지 않습니다. 기기를 다시 검색하거나 위젯의 방을 다시 지정해야 할 수 있습니다.</p>
+
+    <h3>보관과 삭제</h3>
+    <p>등록 정보는 변경하거나 삭제할 때까지 앱에 보관합니다. 설정 → 기기 관리 · 상세에서 ‘삭제’를 누르고 확인하면 해당 기기의 등록 정보, 기기별 기록, 예약 사본과 위젯 연결이 삭제됩니다. 해당 방은 취침 모드 대상에서 빠지고 그 기기의 타이머도 취소됩니다. 다른 방과 공통 설정은 유지됩니다. 본체 예약까지 지우려면 등록 삭제 전에 예약 → 불러오기에서 해당 예약을 삭제하고 다시 확인하세요.</p>
+    <p>iPhone에서 ‘앱 삭제’를 하면 앱의 로컬 데이터가 제거됩니다. ‘앱 정리하기’는 데이터를 남깁니다. 앱 삭제만으로 본체 설정, 기존 백업, 키체인 값, 복사하거나 전송한 자료까지 모두 지워지지는 않을 수 있습니다. 백업은 iCloud 설정에서 별도로 관리하세요.</p>
+
+    <h3>진단 정보와 복사</h3>
+    <p>문제 해결을 위해 최근 Bluetooth 통신 로그를 최대 200건까지 앱 메모리에 보관합니다. 시각, 주변 기기 이름, 연결·명령 및 오류 정보가 포함될 수 있습니다. 설정 → 문제 해결 · FAQ → 로그 지우기로 지우거나 앱을 종료하면 사라집니다.</p>
+    <p>진단 리포트에는 앱·iOS 버전, 기기 종류, 권한과 검색 상태, 등록 수, 선택 기기 정보와 로그가 포함될 수 있습니다. 복사 미리보기에서는 기기 ID 일부만 표시하고 이름은 기본적으로 제외합니다. 사용자가 이름 포함 여부를 선택하고 ‘확인한 내용 복사’를 눌러야 시스템 클립보드에 복사됩니다. 개발자에게 자동 전송되지 않습니다.</p>
+
+    <h3>Google AdMob 배너 광고와 동의 관리</h3>
+    <p>앱은 Google User Messaging Platform(UMP)으로 동의 상태를 확인하고 필요할 때 선택 화면을 표시합니다. UMP가 광고 요청을 허용할 때만 Google Mobile Ads SDK로 배너를 요청합니다. 선택 변경이 필요한 지역 등에서는 설정 → 광고 개인정보 설정에서 선택을 검토하거나 철회할 수 있습니다.</p>
+    <p>광고 개인 최적화, 게시자 자체 ID, SDK의 위치 권한 기반 대략적 위치 수집을 껐습니다. 현재 앱은 Apple의 앱 추적 투명성(ATT) 권한을 요청하지 않으며 광고 식별자(IDFA) 접근 권한을 받지 않습니다.</p>
+    <p>이 설정에서도 Google과 광고 파트너는 동의 관리, 광고 제공·측정, 분석 및 오류 개선을 위해 동의 상태, IP 주소와 이를 바탕으로 추정한 대략적 위치, 앱 또는 개발자 범위의 기기 식별자, 광고 노출·상호작용, 실행 시간·성능·충돌 등 진단 정보를 처리할 수 있습니다. 앱은 방 이름이나 스위처 UUID, 예약, Bluetooth 로그를 광고 요청에 넣지 않습니다. 처리 항목과 보관 기준은 <a href="https://developers.google.com/admob/ios/privacy/data-disclosure?hl=ko">Google의 iOS SDK 공개 안내</a>와 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>을 참고하세요.</p>
+
+    <h3>웹사이트 방문과 개인정보 문의</h3>
+    <p>이 사이트를 열면 <a href="https://docs.github.com/ko/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a>가 보안을 위해 방문자의 IP 주소를 기록하고 보관합니다.</p>
+    <p>개인정보 열람·정정·삭제, 처리 정지 또는 동의 철회 요청은 Simple is Best의 <a href="mailto:www.simpleisbest.co.kr@gmail.com">www.simpleisbest.co.kr@gmail.com</a>으로 보내 주세요. 발신 이메일 주소, 문의 내용과 직접 첨부한 자료는 문의 확인과 답변에 사용합니다. 문의 이메일과 첨부파일은 답변 완료 후 30일 이내 삭제합니다. 개발자는 iPhone과 스위처에만 있는 기록에 원격으로 접근할 수 없습니다.</p>
+    <p>스위치메이트는 구 제조사 (주)아이오와 무관한 비공식 호환 앱입니다.</p>
+  </article>
+
+  <article id="en" lang="en" aria-labelledby="en-title">
+    <h2 id="en-title">SwitchFriend for iOS Privacy Policy</h2>
+    <p>Simple is Best developed SwitchFriend (스위치메이트) to control nearby SWITCHER_M switches over Bluetooth. No account or developer-operated server is required. We do not receive your switch registrations or control history. Ads and consent management use the internet. We receive support email only when you send it.</p>
+
+    <h3>Bluetooth access and discovery</h3>
+    <p>To find compatible switches and reconnect, the app checks nearby device names, signal strength, service information and the identifier (UUID) iOS assigns to each peripheral. Advanced discovery may show other nearby Bluetooth devices. The app uses Bluetooth to operate switches, read battery and firmware information, and synchronize the clock and schedules. It may communicate in the background to handle widget commands.</p>
+    <p>You can revoke access in iPhone Settings → Privacy &amp; Security → Bluetooth. This prevents discovery and control through the app and widget.</p>
+
+    <h3>Where information is stored</h3>
+    <ul>
+      <li><strong>On your iPhone</strong>, the app uses UserDefaults to remember switch UUIDs, room and switch names, button count, direction and order, finger length, battery level and reading time, firmware, last commands and cached schedules. It also remembers the selected room, bedtime rooms, theme and haptic preferences.</li>
+      <li><strong>The switch itself</strong> retains finger length and weekly schedules independently. Recurring schedules run without your phone.</li>
+      <li><strong>In memory</strong>, the app holds per-device countdowns and bedtime progress until it quits. Timers that expire while the phone is locked or the app is inactive do not run later.</li>
+    </ul>
+
+    <h3>Home Screen widgets and backups</h3>
+    <p>The app and widget share room and switch names, button count, battery level, random identifiers and temporary command feedback in an App Groups container on your iPhone. Names may appear on the Home Screen. The widget display file omits Bluetooth UUIDs and schedules. The app asks iOS to exclude that file from backups and uses a device-only Keychain value to validate widget bindings.</p>
+    <p>Depending on iOS settings and the transfer method, registrations, cached schedules and preferences may be included in <a href="https://support.apple.com/en-us/108770">iCloud Backup</a> or transferred to another iPhone. Restoration and automatic reconnection are not guaranteed. You may need to scan again or reassign widget rooms.</p>
+
+    <h3>Retention and deletion</h3>
+    <p>Registrations remain until edited or deleted. In Settings → Device Management (기기 관리 · 상세), choose Delete (삭제) to remove a registration, its cached records and schedules, widget binding and bedtime selection, and cancel its countdown. Other rooms and general preferences remain. To clear a schedule on the switch, load it under 예약 → 불러오기, delete it and verify the change before removing the device.</p>
+    <p>Deleting the app removes local app data. Offloading preserves it. Deleting the app may leave hardware settings, existing backups, Keychain values and copies you made or sent. Manage backups separately in iCloud settings.</p>
+
+    <h3>Diagnostics and copying</h3>
+    <p>Up to 200 recent Bluetooth log entries are held in memory for troubleshooting. They may include times, nearby device names, connections, commands and errors. Clear them in Settings → 문제 해결 · FAQ → 로그 지우기 or quit the app.</p>
+    <p>A report may include app and iOS versions, device type, permissions, scan results, registration count, selected switch details and logs. The preview shows partial device IDs and omits names by default. You can opt to include names. Only confirming the preview copies the text to the system clipboard. Nothing is sent to us automatically.</p>
+
+    <h3>Google AdMob banners and consent</h3>
+    <p>Google’s User Messaging Platform (UMP) checks consent status and presents choices when needed. The app requests banners through the Google Mobile Ads SDK only when UMP permits requests. Where required, review or withdraw choices under Settings → 광고 개인정보 설정.</p>
+    <p>Ad personalization, publisher first-party ID and the SDK’s collection of approximate location through location permissions are disabled. The current app does not request Apple’s App Tracking Transparency (ATT) permission and has no authorization to access the advertising identifier (IDFA).</p>
+    <p>Google and advertising partners may still process consent status, IP address and approximate location inferred from it, app- or developer-scoped device identifiers, ad impressions and interactions, and diagnostics such as launch time, performance and crashes. Purposes include consent management, ad delivery and measurement, analytics and troubleshooting. The app does not add room names, switch UUIDs, schedules or Bluetooth logs to ad requests. See <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google’s iOS SDK disclosure</a> and <a href="https://policies.google.com/privacy?hl=en">Google’s Privacy Policy</a> for details on processing and retention.</p>
+
+    <h3>Website visits and privacy requests</h3>
+    <p>When you visit this site, <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages</a> logs and stores your IP address for security.</p>
+    <p>For access, correction, deletion, restriction of processing or withdrawal of consent, contact Simple is Best at <a href="mailto:www.simpleisbest.co.kr@gmail.com">www.simpleisbest.co.kr@gmail.com</a>. We use your email address, message and any attachments to review and respond to your request. We delete inquiry emails and attachments within 30 days after completing our response. We cannot remotely access records held only on your iPhone or switch.</p>
+    <p>SwitchFriend is an unofficial compatibility app unaffiliated with the former manufacturer, (주)아이오.</p>
+  </article>
+</main>
+<footer><a href="#ko">한국어</a><a href="#en" lang="en">English</a><a href="../support/">고객지원 · Support</a><a href="../../../#switchmate">앱 안내 · Home</a></footer>
+</body>
+</html>
