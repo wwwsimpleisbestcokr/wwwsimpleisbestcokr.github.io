@@ -95,7 +95,7 @@ a:hover { text-decoration-thickness: .15em; }
 .text section + section { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--line); }
 .text .contact { background: var(--tint); padding: 1.25rem; border-radius: 1rem; }
 .text section + .contact { border: 0; padding-top: 1.25rem; }
-.contact a { display: inline-block; max-width: 100%; font-weight: 650; min-height: 2.75rem; padding-block: .4rem; }
+.contact a[href^="mailto:"] { display: inline-block; max-width: 100%; font-weight: 650; min-height: 2.75rem; padding-block: .4rem; }
 footer { border-top: 1px solid var(--line); padding-block: 1rem 2rem; }
 article + article { border-top: 1px solid var(--line); }
 @media (max-width: 54rem) {
@@ -113,5 +113,5 @@ article + article { border-top: 1px solid var(--line); }
   .bar, .languages, .actions { column-gap: .85rem; }
   .primary { padding-inline: .9rem; }
   .text .contact { padding: 1rem; }
-  .contact a { font-size: 1rem; }
+  .contact a[href^="mailto:"] { font-size: 1rem; }
 }
