@@ -8,24 +8,28 @@
 
 ## Android 앱과 공식 페이지
 
-| 앱 | 소개 | Android 개인정보처리방침 | 사용 가이드 |
+| 앱 | 소개 | Android 개인정보처리방침 | 사용 가이드·고객지원 |
 | --- | --- | --- | --- |
 | 스위치메이트 (SwitchMate) | 블루투스 스마트 스위치 호환 리모컨 | [개인정보처리방침](https://wwwsimpleisbestcokr.github.io/switchmate/android/privacy/) | [Android 가이드](https://wwwsimpleisbestcokr.github.io/switchmate/android/guide/) |
 | 한주갈피 (Weekly Steps) | 주간 목표 및 할 일 관리 | [개인정보처리방침](https://wwwsimpleisbestcokr.github.io/weekly-steps/android/privacy/) | — |
 | 행운디 (Haengundi) | 행성 운석 디펜스 게임 | [개인정보처리방침](https://wwwsimpleisbestcokr.github.io/haengundi/android/privacy/) | — |
+| 집카이브 (JipKive) · 공개 준비 | 개인 서버의 사진·파일 관리와 그룹별 사진 공유 | [개인정보처리방침 원본](jipkive/android/privacy/index.html) | [고객지원 원본](jipkive/android/support/index.html) |
 
-세 개인정보처리방침 주소는 Google Play Console과 기존 앱에서 사용하므로 유지합니다. 행운디는 같은 정책 페이지에서 무광고 버전과 광고 포함 버전의 안내를 구분합니다.
+스위치메이트, 한주갈피, 행운디의 개인정보처리방침 주소는 Google Play Console과 기존 앱에서 사용하므로 유지합니다. 행운디는 같은 정책 페이지에서 무광고 버전과 광고 포함 버전의 안내를 구분합니다.
 
 ## 집카이브 (JipKive) Android 공개 준비
 
-개인 서버에 연결해 사진과 파일을 관리하는 앱입니다. 호환되는 서버 주소와 관리자가 발급한 계정이 필요합니다.
+호환되는 개인 서버 주소와 관리자가 발급한 계정이 필요합니다. 계정 삭제 절차와 백업 보관 기간은 각 서버 운영자가 정합니다. 앱 지원과 개인정보 문의는 사이트 공용 이메일로 받고, 문의 메일과 첨부파일은 답변 완료 후 30일 이내에 삭제합니다.
 
-| 용도 | 게시 예정 경로 |
+| 용도 | 게시 예정 주소 |
 | --- | --- |
-| Google Play 지원 웹사이트 | `/jipkive/android/support/` |
-| Google Play 및 앱 내 개인정보처리방침 | `/jipkive/android/privacy/` |
+| Google Play 지원 웹사이트 | `https://wwwsimpleisbestcokr.github.io/jipkive/android/support/` |
+| Google Play 및 앱 내 개인정보처리방침 | `https://wwwsimpleisbestcokr.github.io/jipkive/android/privacy/` |
 
-두 페이지는 한국어가 기본이며 `#en`으로 영문 본문에 바로 연결할 수 있습니다. 지원과 개인정보 문의에는 사이트 공용 이메일을 사용합니다. 운영 정보 확인과 게시 승인 전에는 집카이브 페이지와 홈페이지 카드를 배포하지 않습니다.
+두 페이지는 한국어가 기본이며 `#en`으로 영문 본문에 바로 연결할 수 있습니다. 홈페이지의 앱 카드 앵커는 `/#jipkive`입니다.
+
+- 새 안내는 게시 권한이 있는 그룹을 하나 이상 선택하는 Android 버전을 기준으로 합니다. 확인한 0.1.0 (1)에는 그룹 선택 기능이 없습니다. 게시 전 대상 빌드와 서버에서 공유 대상 선택, 갱신 시 대상 교체, 공유 해제를 확인합니다.
+- 게시 승인 후 홈페이지 카드와 두 페이지를 함께 배포합니다. 비공개 테스트 중에는 설치 링크를 제공하지 않습니다.
 
 ## 스위치메이트 iOS 첫 출시 준비
 

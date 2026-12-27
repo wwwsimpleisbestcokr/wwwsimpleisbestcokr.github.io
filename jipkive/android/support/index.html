@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>집카이브 고객지원 · JipKive Android Support</title>
-  <meta name="description" content="집카이브 Android 앱을 개인 서버에 연결하고 사진 공유, 파일 전송, 휴지통과 저장 공간을 관리하는 방법과 문의처를 확인하세요.">
+  <meta name="description" content="집카이브 Android 앱의 개인 서버 연결, 그룹별 사진 공유, 파일 전송과 복원 방법을 알아보고 계정 삭제와 백업 관련 문의처를 확인하세요.">
   <link rel="icon" href="../../logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../pages.css">
 </head>
@@ -19,7 +19,7 @@
       <div class="banner">
         <div class="frame intro illustrated">
           <div>
-            <p class="edition">Android · 0.1.0 (1)</p>
+            <p class="edition">Android</p>
             <h1 class="title" id="title-ko">집카이브 고객지원</h1>
             <p>집카이브는 개인 서버에 연결해 사진과 파일을 관리하는 앱입니다. 이용하려면 호환되는 서버 주소와 관리자가 발급한 계정이 필요합니다.</p>
             <nav class="actions" aria-label="지원 및 개인정보">
@@ -36,10 +36,10 @@
       <nav class="contents" aria-label="사용 방법">
         <strong>도움말 바로가기</strong>
         <a href="#start">서버 연결과 로그인</a>
-        <a href="#family">가족 사진 공유</a>
+        <a href="#family">그룹별 사진 공유</a>
         <a href="#transfer">파일 전송과 재시도</a>
         <a href="#storage">저장 공간과 휴지통</a>
-        <a href="#disconnect">로그아웃과 연결 삭제</a>
+        <a href="#disconnect">연결·계정 삭제와 백업</a>
         <a href="#contact">지원 문의</a>
       </nav>
       <div class="text">
@@ -53,15 +53,19 @@
           <p><strong>연결되지 않나요?</strong> 주소와 네트워크 상태를 확인하세요. 내부망 서버라면 Android의 로컬 네트워크 권한도 확인하세요. 인증서 경고가 뜨면 연결을 중단하고 관리자에게 인증서 점검을 요청하세요.</p>
         </section>
         <section id="family">
-          <h2>가족과 사진 공유하기</h2>
-          <p>홈에서 <strong>사진 올리기</strong>를 누르면 내 사진에 저장됩니다. <strong>사진 → 내 사진</strong>에서 사진을 열고 <strong>가족과 공유 → 모든 가족과 공유</strong>를 누르세요. 이렇게 확인한 사진만 게시됩니다.</p>
-          <p>같은 서버의 가족 모두가 게시자를 확인하고 촬영 위치가 담길 수 있는 원본을 내려받을 수 있습니다. <strong>공유할 그룹을 선택해야 하는 서버</strong>에서는 이 버전으로 사진을 새로 공유하거나 공유본을 갱신할 수 없습니다.</p>
-          <p>게시자나 관리자는 가족 사진을 열어 <strong>공유 해제</strong>를 누를 수 있습니다. 개인 원본은 남고, 가족이 이미 받은 사본은 회수되지 않습니다. 개인 원본을 영구 삭제해도 공유본은 별도로 해제해야 합니다.</p>
+          <h2>사진을 공유할 그룹 선택하기</h2>
+          <p>사진을 올리면 먼저 <strong>내 사진</strong>에 비공개로 저장됩니다. 그룹을 선택하려면 앱과 서버가 모두 그룹 공유를 지원해야 합니다.</p>
+          <ol>
+            <li>내 사진에서 공유할 사진을 고르고 게시 권한이 있는 그룹을 하나 이상 선택하세요. 원하는 그룹이 없으면 공유를 멈추고 서버 관리자에게 가입 상태와 게시 권한을 확인하세요.</li>
+            <li>사진 수와 그룹 이름을 확인한 뒤 공유하세요. 그룹 구성원은 게시자를 확인하고 촬영 위치가 담길 수 있는 원본을 내려받을 수 있습니다.</li>
+          </ol>
+          <p><strong>공유본 갱신</strong>은 기존 대상을 이번에 고른 그룹으로 바꿉니다. 계속 공유할 그룹도 다시 선택하세요.</p>
+          <p>게시자나 관리자가 <strong>공유 해제</strong>를 누르면 모든 대상 그룹에서 게시본이 사라집니다. 개인 원본과 이미 내려받은 사본은 남습니다. 개인 원본만 지우면 공유본은 그대로 남습니다.</p>
         </section>
         <section id="transfer">
           <h2>파일을 보내고 다시 시도하기</h2>
           <p><strong>파일 올리기</strong>에서 보낼 파일을 고르세요. 내려받을 때는 파일을 열고 <strong>파일 받기</strong>에서 기기에 저장할 위치를 선택하세요.</p>
-          <p><strong>전송</strong>에서 멈춘 항목은 <strong>재개</strong>, 실패한 항목은 <strong>다시 시도</strong>를 누르세요. 요청이 뜨면 원본이나 저장 위치를 다시 선택하세요. 가족 사진은 권한을 다시 확인한 뒤 처음부터 받습니다.</p>
+          <p><strong>전송</strong>에서 멈춘 항목은 <strong>재개</strong>, 실패한 항목은 <strong>다시 시도</strong>를 누르세요. 요청이 뜨면 원본이나 저장 위치를 다시 선택하세요. 공유 사진은 권한을 다시 확인한 뒤 처음부터 받습니다.</p>
         </section>
         <section id="storage">
           <h2>저장 공간 확인과 휴지통 정리</h2>
@@ -70,16 +74,17 @@
             <li><strong>파일 → 휴지통</strong>에서 되살릴 항목을 선택하고 <strong>복원</strong>을 누르세요. 위치와 이름을 정한 뒤 <strong>여기에 복원</strong>을 누르세요.</li>
             <li>공간을 확보하려면 필요 없는 전송을 취소하거나 휴지통에서 항목을 골라 <strong>영구 삭제</strong>하세요. 폴더 안의 항목도 함께 삭제되며 앱에서 복원할 수 없습니다.</li>
           </ul>
-          <p>정리한 뒤 사용량을 새로고침하세요. 여전히 부족하거나 별도 한도가 있는 가족 공유 공간이 가득 찼다면 서버 관리자에게 문의하세요.</p>
+          <p>정리한 뒤 사용량을 새로고침하세요. 여전히 부족하거나 별도 한도가 있는 공유 공간이 가득 찼다면 서버 관리자에게 문의하세요.</p>
         </section>
         <section id="disconnect">
-          <h2>로그아웃과 연결 삭제의 차이</h2>
+          <h2>로그아웃, 연결 삭제와 계정 삭제</h2>
           <p><strong>내 계정 → 로그아웃</strong>은 서버 주소를 남깁니다. 주소까지 지우려면 <strong>서버 변경 또는 연결 삭제 → 서버 연결 삭제</strong>를 선택하세요.</p>
           <p>두 작업 모두 전송을 중지하고 이 기기의 전송 기록과 임시 파일을 지워 이어서 전송할 수 없습니다. 서버 계정, 서버 원본과 기기에 따로 저장한 사본은 남습니다.</p>
+          <p><strong>계정 삭제 절차와 백업 보관 기간</strong>은 각 서버 운영자가 정합니다. 계정을 발급받은 경로로 운영자에게 삭제를 요청하고 백업에 남는 자료와 보관 기간을 확인하세요. 계정 사용 중지만으로는 데이터가 삭제되지 않습니다.</p>
         </section>
         <section class="contact" id="contact">
           <h2>지원 문의</h2>
-          <p>서버 주소, 계정 발급·삭제, 접근 권한과 용량은 계정을 발급한 서버 관리자에게 문의하세요. 앱에서 가입하거나 계정을 삭제할 수 없습니다.</p>
+          <p>서버 주소, 계정 발급, 그룹 권한과 용량은 서버 관리자에게 문의하세요. 앱에서 가입하거나 계정을 삭제할 수 없습니다.</p>
           <p>앱 오류는 Simple is Best에 기기 종류, Android와 앱 버전, 문제가 생긴 단계를 알려 주세요. <strong>비밀번호, 세션 정보, 서버 주소, 개인 사진, 비공개 파일은 보내지 마세요.</strong></p>
           <p><a href="mailto:www.simpleisbest.co.kr@gmail.com">www.simpleisbest.co.kr@gmail.com</a></p>
           <p>메일 앱이 열리지 않으면 주소를 복사해 사용하세요.</p>
@@ -102,7 +107,7 @@
       <div class="banner">
         <div class="frame intro illustrated">
           <div>
-            <p class="edition">Android · 0.1.0 (1)</p>
+            <p class="edition">Android</p>
             <h2 class="title" id="title-en">JipKive Support</h2>
             <p>JipKive connects to a personal server to manage photos and files. You need a compatible server address and an account issued by its administrator.</p>
             <nav class="actions" aria-label="Support and privacy">
@@ -119,16 +124,16 @@
       <nav class="contents" aria-label="Help topics">
         <strong>Help topics</strong>
         <a href="#start-en">Connect and sign in</a>
-        <a href="#family-en">Family photos</a>
+        <a href="#family-en">Group photo sharing</a>
         <a href="#transfer-en">File transfers and retries</a>
         <a href="#storage-en">Storage and trash</a>
-        <a href="#disconnect-en">Sign out or disconnect</a>
+        <a href="#disconnect-en">Accounts and backups</a>
         <a href="#contact-en">Contact support</a>
       </nav>
       <div class="text">
         <section id="start-en">
           <h3>Connect and sign in</h3>
-          <p>This version displays controls in Korean. This guide translates their labels into English.</p>
+          <p>This guide translates the app’s Korean controls into English.</p>
           <ol>
             <li>Ask your server administrator for the HTTPS address and a personal account. The JipKive app does not provide accounts or storage.</li>
             <li>Choose <strong>Connect to server</strong> (<span lang="ko">서버 연결</span>), enter the address and tap <strong>Check address</strong> (<span lang="ko">주소 확인</span>). If the host and port match the details you received, tap <strong>Connect to this server</strong> (<span lang="ko">이 서버에 연결</span>).</li>
@@ -137,15 +142,19 @@
           <p><strong>Unable to connect?</strong> Check the address and network connection. For a local server, check Android’s local network permission. If you see a certificate warning, stop and ask the administrator to check the certificate.</p>
         </section>
         <section id="family-en">
-          <h3>Share photos with your family</h3>
-          <p>Uploading a photo from Home saves it to <strong>My photos</strong>. To publish it, open it under <strong>Photos → My photos</strong>, select <strong>Share with family</strong> and confirm sharing with everyone. Only photos you confirm are published.</p>
-          <p>All family members on the same server can see who posted the photo and download the original, which may include location data. On <strong>servers that require group selection</strong>, this version cannot publish or update shared photos.</p>
-          <p>The publisher or administrator can open the family photo and choose <strong>Stop sharing</strong>. The private original and any copies already downloaded remain. Permanently deleting the private original leaves the shared copy online until sharing is stopped.</p>
+          <h3>Choose which groups can see your photos</h3>
+          <p>Uploads start out private in <strong>My photos</strong>. Both the app and the server must support group sharing.</p>
+          <ol>
+            <li>Choose photos in My photos and select one or more groups where you can post. If a group is missing, stop before sharing and ask the server administrator to check your membership and posting permissions.</li>
+            <li>Check the photo count and group names before you confirm. Members can see who posted the photos and download originals that may contain location data.</li>
+          </ol>
+          <p><strong>Updating a shared copy</strong> replaces the previous audience. Select every group that should keep access.</p>
+          <p>The publisher or administrator can <strong>stop sharing</strong> to remove the post from all selected groups. The private original and copies already downloaded remain. Deleting only the private original leaves the shared copy in place.</p>
         </section>
         <section id="transfer-en">
           <h3>Transfer files and retry</h3>
           <p>Choose <strong>Upload file</strong> and select a file. To download one, open the file, choose <strong>Download file</strong> and select a destination on your device.</p>
-          <p>In <strong>Transfers</strong>, choose <strong>Resume</strong> for a paused item or <strong>Retry</strong> for a failed one. Select the source or destination again if prompted. Family photo downloads restart from the beginning after an access check.</p>
+          <p>In <strong>Transfers</strong>, choose <strong>Resume</strong> for a paused item or <strong>Retry</strong> for a failed one. Select the source or destination again if prompted. Shared photo downloads restart from the beginning after an access check.</p>
         </section>
         <section id="storage-en">
           <h3>Check storage and manage trash</h3>
@@ -154,16 +163,17 @@
             <li>To recover an item, open <strong>Files → Trash</strong>, select the item and choose <strong>Restore</strong>. Select a location and name, then confirm <strong>Restore here</strong>.</li>
             <li>To free space, cancel unneeded transfers or select items in Trash and choose <strong>Delete permanently</strong>. This includes folder contents. You cannot restore these items in the app.</li>
           </ul>
-          <p>Refresh the usage display. If you still need space or reach the separate family sharing limit, contact your server administrator.</p>
+          <p>Refresh the usage display. If you still need space or reach the separate shared storage limit, contact your server administrator.</p>
         </section>
         <section id="disconnect-en">
-          <h3>Sign out or remove the connection</h3>
+          <h3>Signing out, removing a connection and deleting an account</h3>
           <p>In <strong>My account</strong>, signing out keeps the server address. To clear it, choose <strong>Change server or remove connection → Remove server connection</strong>.</p>
           <p>Both actions stop transfers and clear transfer history and temporary files on this device, so you cannot resume them. Your server account, server originals and copies saved separately on your device remain.</p>
+          <p>Each server operator sets the <strong>account deletion procedure and backup retention period</strong>. Use the channel through which you received your account to request deletion and ask what stays in backups and for how long. Suspending an account leaves its data intact.</p>
         </section>
         <section class="contact" id="contact-en">
           <h3>Contact support</h3>
-          <p>Ask the administrator who issued your account about the server address, account creation or deletion, access and storage limits. The app has no sign-up or account deletion feature.</p>
+          <p>Ask your server administrator about the server address, account creation, group permissions and storage limits. The app has no sign-up or account deletion feature.</p>
           <p>For app issues, tell Simple is Best your device model, Android and app versions, and the steps leading to the issue. <strong>Do not send passwords, session information, server addresses, personal photos or private files.</strong></p>
           <p><a href="mailto:www.simpleisbest.co.kr@gmail.com">www.simpleisbest.co.kr@gmail.com</a></p>
           <p>If your email app does not open, copy the address into your email service.</p>
