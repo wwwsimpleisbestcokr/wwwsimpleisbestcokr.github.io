@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270">
+  <defs>
+    <linearGradient id="folder" x1=".4" y1="0" x2=".58" y2="1">
+      <stop stop-color="#53bbff"/>
+      <stop offset=".52" stop-color="#147dff"/>
+      <stop offset="1" stop-color="#184dea"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#86d4ff"/>
+      <stop offset=".72" stop-color="#ffedc5"/>
+    </linearGradient>
+    <linearGradient id="sheet" x2=".3" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#d7eaff"/>
+    </linearGradient>
+    <filter id="shadow" x="-.4" y="-.4" width="1.8" height="2">
+      <feDropShadow dy="10" stdDeviation="9" flood-color="#1245a4" flood-opacity=".2"/>
+    </filter>
+    <path id="spark" d="M0-13Q1-1 12 0Q1 1 0 13Q-1 1-12 0Q-1-1 0-13"/>
+  </defs>
+  <g fill="#fff">
+    <path opacity=".78" d="M47 151a13 13 0 0 1 13-14 22 22 0 0 1 43-4 18 18 0 0 1 21 18Z"/>
+    <path opacity=".72" d="M354 103a16 16 0 0 1 15-15 24 24 0 0 1 47-1 16 16 0 0 1 19 16Z"/>
+    <use href="#spark" transform="translate(98 73) scale(.86)"/>
+    <use href="#spark" transform="translate(382 186)"/>
+  </g>
+  <use href="#spark" fill="#ffb74c" transform="translate(361 49) scale(.75)"/>
+  <use href="#spark" fill="#66b9ff" transform="translate(85 192) scale(.62)"/>
+  <g filter="url(#shadow)">
+    <path fill="#1656c9" d="M132 203V89a16 16 0 0 1 16-16h56q10 0 15 8l8 11h104q17 0 17 17v94Z"/>
+    <g transform="rotate(12 278 113)">
+      <path fill="url(#sheet)" d="M233 33h66l26 26v113H221V45q0-12 12-12"/>
+      <path fill="#aed4ff" d="M299 33v17q0 9 9 9h17Z"/>
+      <path d="M243 75h57m-57 16h45m-45 16h54" stroke="#a6cbfa" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(-12 199 109)">
+      <rect x="134" y="42" width="130" height="116" rx="11" fill="#fff"/>
+      <rect x="142" y="50" width="114" height="96" rx="5" fill="url(#sky)"/>
+      <circle cx="220" cy="77" r="15" fill="#ffb548"/>
+      <path fill="#5ca3e5" d="m142 108 40-34 41 36 33-21v49H142Z"/>
+      <path fill="#2864b5" d="M142 97q28 28 61 11t53 2v27H142Z"/>
+    </g>
+    <path fill="url(#folder)" stroke="#94d6ff" stroke-width="1.5" d="M139 113h202q18 0 16 18l-10 78q-2 19-22 19H155q-20 0-22-19l-10-78q-2-18 16-18Z"/>
+    <path fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="2" d="M127 125q3-9 13-9h200q10 0 13 9"/>
+    <g transform="translate(192 122)">
+      <path fill="url(#sheet)" d="M17 38 42 19Q48 14.5 54 19L79 38C82 40.3 80.4 45 76.5 45H19.5C15.6 45 14 40.3 17 38Z"/>
+      <path fill="#fff" fill-rule="evenodd" d="M21 50H75V68Q75 77 66 77H30Q21 77 21 68ZM39 57a3.5 3.5 0 0 0 0 7h18a3.5 3.5 0 0 0 0-7Z"/>
+    </g>
+  </g>
+</svg>

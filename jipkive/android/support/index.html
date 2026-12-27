@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>집카이브 고객지원 · JipKive Android Support</title>
+  <meta name="description" content="집카이브 Android 앱을 개인 서버에 연결하고 사진 공유, 파일 전송, 휴지통과 저장 공간을 관리하는 방법과 문의처를 확인하세요.">
+  <link rel="icon" href="../../logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../pages.css">
+</head>
+<body>
+<main>
+  <article id="ko" aria-labelledby="title-ko">
+    <header>
+      <div class="frame bar">
+        <div class="brand"><img src="../../logo.svg" width="40" height="40" alt="">JipKive</div>
+        <nav class="languages" aria-label="본문 언어"><span>한국어</span><a href="#en" lang="en">English</a></nav>
+      </div>
+      <div class="banner">
+        <div class="frame intro illustrated">
+          <div>
+            <p class="edition">Android · 0.1.0 (1)</p>
+            <h1 class="title" id="title-ko">집카이브 고객지원</h1>
+            <p>집카이브는 개인 서버에 연결해 사진과 파일을 관리하는 앱입니다. 이용하려면 호환되는 서버 주소와 관리자가 발급한 계정이 필요합니다.</p>
+            <nav class="actions" aria-label="지원 및 개인정보">
+              <a class="primary" href="#contact">문의하기</a>
+              <a href="../privacy/">개인정보처리방침</a>
+            </nav>
+          </div>
+          <img src="../../cover.svg" width="480" height="270" alt="">
+        </div>
+      </div>
+    </header>
+
+    <div class="frame layout">
+      <nav class="contents" aria-label="사용 방법">
+        <strong>도움말 바로가기</strong>
+        <a href="#start">서버 연결과 로그인</a>
+        <a href="#family">가족 사진 공유</a>
+        <a href="#transfer">파일 전송과 재시도</a>
+        <a href="#storage">저장 공간과 휴지통</a>
+        <a href="#disconnect">로그아웃과 연결 삭제</a>
+        <a href="#contact">지원 문의</a>
+      </nav>
+      <div class="text">
+        <section id="start">
+          <h2>처음 연결하고 로그인하기</h2>
+          <ol>
+            <li>서버 관리자에게 HTTPS 주소와 개인 계정을 받으세요. 집카이브 앱은 계정이나 저장 공간을 제공하지 않습니다.</li>
+            <li><strong>서버 연결</strong>을 누르고 주소를 입력하세요. <strong>주소 확인</strong>에서 서버 이름과 포트가 안내받은 값과 일치하면 <strong>이 서버에 연결</strong>을 누르세요.</li>
+            <li>서버 확인이 끝나면 계정 이름과 비밀번호를 입력하고 <strong>로그인</strong>하세요.</li>
+          </ol>
+          <p><strong>연결되지 않나요?</strong> 주소와 네트워크 상태를 확인하세요. 내부망 서버라면 Android의 로컬 네트워크 권한도 확인하세요. 인증서 경고가 뜨면 연결을 중단하고 관리자에게 인증서 점검을 요청하세요.</p>
+        </section>
+        <section id="family">
+          <h2>가족과 사진 공유하기</h2>
+          <p>홈에서 <strong>사진 올리기</strong>를 누르면 내 사진에 저장됩니다. <strong>사진 → 내 사진</strong>에서 사진을 열고 <strong>가족과 공유 → 모든 가족과 공유</strong>를 누르세요. 이렇게 확인한 사진만 게시됩니다.</p>
+          <p>같은 서버의 가족 모두가 게시자를 확인하고 위치 정보가 포함될 수 있는 원본을 내려받을 수 있습니다.</p>
+          <p>게시자나 관리자는 가족 사진을 열어 <strong>공유 해제</strong>를 누를 수 있습니다. 개인 원본은 남고, 가족이 이미 받은 사본은 회수되지 않습니다. 개인 원본을 영구 삭제해도 공유본은 별도로 해제해야 합니다.</p>
+        </section>
+        <section id="transfer">
+          <h2>파일을 보내고 다시 시도하기</h2>
+          <p><strong>파일 올리기</strong>에서 보낼 파일을 고르세요. 내려받을 때는 파일을 열고 <strong>파일 받기</strong>에서 기기에 저장할 위치를 선택하세요.</p>
+          <p><strong>전송</strong>에서 멈춘 항목은 <strong>재개</strong>, 실패한 항목은 <strong>다시 시도</strong>를 누르세요. 요청이 뜨면 원본이나 저장 위치를 다시 선택하세요. 가족 사진은 권한을 다시 확인한 뒤 처음부터 받습니다.</p>
+        </section>
+        <section id="storage">
+          <h2>저장 공간 확인과 휴지통 정리</h2>
+          <p>서버가 지원하면 <strong>프로필 메뉴 → 내 계정 → 내 저장 공간</strong>에서 사용량, 전송 예약량과 한도를 확인할 수 있습니다. 휴지통도 용량을 차지하며 업로드를 일시 정지해도 예약 공간이 남을 수 있습니다.</p>
+          <ul>
+            <li><strong>파일 → 휴지통</strong>에서 되살릴 항목을 선택하고 <strong>복원</strong>을 누르세요. 위치와 이름을 정한 뒤 <strong>여기에 복원</strong>을 누르세요.</li>
+            <li>공간을 확보하려면 필요 없는 전송을 취소하거나 휴지통에서 항목을 골라 <strong>영구 삭제</strong>하세요. 폴더 안의 항목도 함께 삭제되며 앱에서 복원할 수 없습니다.</li>
+          </ul>
+          <p>정리한 뒤 사용량을 새로고침하세요. 여전히 부족하거나 별도 한도가 있는 가족 공유 공간이 가득 찼다면 서버 관리자에게 문의하세요.</p>
+        </section>
+        <section id="disconnect">
+          <h2>로그아웃과 연결 삭제의 차이</h2>
+          <p><strong>내 계정 → 로그아웃</strong>은 서버 주소를 남깁니다. 주소까지 지우려면 <strong>서버 변경 또는 연결 삭제 → 서버 연결 삭제</strong>를 선택하세요.</p>
+          <p>두 작업 모두 전송을 중지하고 이 기기의 전송 기록과 임시 파일을 지워 이어서 전송할 수 없습니다. 서버 계정, 서버 원본과 기기에 따로 저장한 사본은 남습니다.</p>
+        </section>
+        <section class="contact" id="contact">
+          <h2>지원 문의</h2>
+          <p>서버 주소, 계정 발급·삭제, 접근 권한과 용량은 계정을 발급한 서버 관리자에게 문의하세요. 앱에서 가입하거나 계정을 삭제할 수 없습니다.</p>
+          <p>앱 오류는 Simple is Best에 기기 종류, Android와 앱 버전, 문제가 생긴 단계를 알려 주세요. <strong>비밀번호, 세션 정보, 서버 주소, 개인 사진, 비공개 파일은 보내지 마세요.</strong></p>
+          <p><a href="mailto:www.simpleisbest.co.kr@gmail.com">www.simpleisbest.co.kr@gmail.com</a></p>
+          <p>메일 앱이 열리지 않으면 주소를 복사해 사용하세요.</p>
+        </section>
+      </div>
+    </div>
+    <footer class="frame">
+      <a href="../../../#jipkive">Simple is Best 앱 안내</a>
+      <a href="../privacy/#ko">개인정보처리방침</a>
+      <a href="#ko">맨 위로</a>
+    </footer>
+  </article>
+
+  <article id="en" lang="en" aria-labelledby="title-en">
+    <header>
+      <div class="frame bar">
+        <div class="brand"><img src="../../logo.svg" width="40" height="40" alt="">JipKive</div>
+        <nav class="languages" aria-label="Language"><a href="#ko" lang="ko">한국어</a><span>English</span></nav>
+      </div>
+      <div class="banner">
+        <div class="frame intro illustrated">
+          <div>
+            <p class="edition">Android · 0.1.0 (1)</p>
+            <h2 class="title" id="title-en">JipKive Support</h2>
+            <p>JipKive connects to a personal server to manage photos and files. You need a compatible server address and an account issued by its administrator.</p>
+            <nav class="actions" aria-label="Support and privacy">
+              <a class="primary" href="#contact-en">Contact support</a>
+              <a href="../privacy/#en">Privacy Policy</a>
+            </nav>
+          </div>
+          <img src="../../cover.svg" width="480" height="270" alt="">
+        </div>
+      </div>
+    </header>
+
+    <div class="frame layout">
+      <nav class="contents" aria-label="Help topics">
+        <strong>Help topics</strong>
+        <a href="#start-en">Connect and sign in</a>
+        <a href="#family-en">Family photos</a>
+        <a href="#transfer-en">File transfers and retries</a>
+        <a href="#storage-en">Storage and trash</a>
+        <a href="#disconnect-en">Sign out or disconnect</a>
+        <a href="#contact-en">Contact support</a>
+      </nav>
+      <div class="text">
+        <section id="start-en">
+          <h3>Connect and sign in</h3>
+          <p>This version displays controls in Korean. This guide translates their labels into English.</p>
+          <ol>
+            <li>Ask your server administrator for the HTTPS address and a personal account. The JipKive app does not provide accounts or storage.</li>
+            <li>Choose <strong>Connect to server</strong> (<span lang="ko">서버 연결</span>), enter the address and tap <strong>Check address</strong> (<span lang="ko">주소 확인</span>). If the host and port match the details you received, tap <strong>Connect to this server</strong> (<span lang="ko">이 서버에 연결</span>).</li>
+            <li>Once the app checks the server, enter your account name and password and tap <strong>Sign in</strong> (<span lang="ko">로그인</span>).</li>
+          </ol>
+          <p><strong>Unable to connect?</strong> Check the address and network connection. For a local server, check Android’s local network permission. If you see a certificate warning, stop and ask the administrator to check the certificate.</p>
+        </section>
+        <section id="family-en">
+          <h3>Share photos with your family</h3>
+          <p>Uploading a photo from Home saves it to <strong>My photos</strong>. To publish it, open it under <strong>Photos → My photos</strong>, select <strong>Share with family</strong> and confirm sharing with everyone. Only photos you confirm are published.</p>
+          <p>All family members on the same server can see who posted the photo and download the original, which may include location data.</p>
+          <p>The publisher or administrator can open the family photo and choose <strong>Stop sharing</strong>. The private original and any copies already downloaded remain. Permanently deleting the private original leaves the shared copy online until sharing is stopped.</p>
+        </section>
+        <section id="transfer-en">
+          <h3>Transfer files and retry</h3>
+          <p>Choose <strong>Upload file</strong> and select a file. To download one, open the file, choose <strong>Download file</strong> and select a destination on your device.</p>
+          <p>In <strong>Transfers</strong>, choose <strong>Resume</strong> for a paused item or <strong>Retry</strong> for a failed one. Select the source or destination again if prompted. Family photo downloads restart from the beginning after an access check.</p>
+        </section>
+        <section id="storage-en">
+          <h3>Check storage and manage trash</h3>
+          <p>On supported servers, open the profile menu and go to <strong>My account → My storage</strong> for usage, reserved space and your limit. Trash counts toward usage. Pausing an upload may leave space reserved.</p>
+          <ul>
+            <li>To recover an item, open <strong>Files → Trash</strong>, select the item and choose <strong>Restore</strong>. Select a location and name, then confirm <strong>Restore here</strong>.</li>
+            <li>To free space, cancel unneeded transfers or select items in Trash and choose <strong>Delete permanently</strong>. This includes folder contents. You cannot restore these items in the app.</li>
+          </ul>
+          <p>Refresh the usage display. If you still need space or reach the separate family sharing limit, contact your server administrator.</p>
+        </section>
+        <section id="disconnect-en">
+          <h3>Sign out or remove the connection</h3>
+          <p>In <strong>My account</strong>, signing out keeps the server address. To clear it, choose <strong>Change server or remove connection → Remove server connection</strong>.</p>
+          <p>Both actions stop transfers and clear transfer history and temporary files on this device, so you cannot resume them. Your server account, server originals and copies saved separately on your device remain.</p>
+        </section>
+        <section class="contact" id="contact-en">
+          <h3>Contact support</h3>
+          <p>Ask the administrator who issued your account about the server address, account creation or deletion, access and storage limits. The app has no sign-up or account deletion feature.</p>
+          <p>For app issues, tell Simple is Best your device model, Android and app versions, and the steps leading to the issue. <strong>Do not send passwords, session information, server addresses, personal photos or private files.</strong></p>
+          <p><a href="mailto:www.simpleisbest.co.kr@gmail.com">www.simpleisbest.co.kr@gmail.com</a></p>
+          <p>If your email app does not open, copy the address into your email service.</p>
+        </section>
+      </div>
+    </div>
+    <footer class="frame">
+      <a href="../../../#jipkive">Simple is Best apps</a>
+      <a href="../privacy/#en">Privacy Policy</a>
+      <a href="#en">Back to English</a>
+    </footer>
+  </article>
+</main>
+</body>
+</html>
