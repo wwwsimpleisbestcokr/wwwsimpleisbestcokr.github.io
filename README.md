@@ -40,9 +40,11 @@ Android 영문명은 SwitchMate, iOS 영문명은 SwitchFriend입니다. 두 플
 | 개인정보 처리방침 URL | https://wwwsimpleisbestcokr.github.io/switchmate/ios/privacy/ |
 | 지원 URL | https://wwwsimpleisbestcokr.github.io/switchmate/ios/support/ |
 
-- 게시 후 두 주소를 확인하고 iOS 앱의 `SwitchFriendViewModel.privacyPolicyURL`에도 위 방침 주소를 설정합니다.
+- iOS 앱의 `SwitchFriendViewModel.privacyPolicyURL`에 위 방침 주소가 연결되어 있습니다. 게시 후 앱의 ‘문제 해결 · FAQ’에서 확인합니다.
 - 시행일은 첫 공개 배포일입니다. 날짜가 확정되면 [방침](switchmate/ios/privacy/index.html)의 `effective-date`에 한·영 공통 날짜를 표시합니다.
 - 배포 빌드의 App Groups 공유, iCloud 복원·직접 이전, 광고 SDK와 UMP 설정을 확인하고 방침 및 App Store 개인정보 공개 답변과 대조합니다.
+- [Apple 심사 지침 5.1.1](https://developer.apple.com/app-store/review/guidelines/#privacy)에 따라 실제 광고·동의 관리 파트너 목록과 적용 약관에서 동등한 보호, 보관·삭제 및 철회 절차를 확인합니다. 확인 후 한·영 방침에 보호 수준을 명시적으로 확약합니다.
+- AdMob·UMP와 Gmail 각각에 대해 [개인정보 보호법 제28조의8](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1034516307)의 적용 여부와 이전 근거를 확인합니다. 이전 항목, 국가, 시기·방법, 수령 법인과 연락처, 이용 목적과 보유·이용 기간, 거부 방법·절차와 영향을 확인해 필요한 고지와 별도 동의 절차를 반영합니다. 현재 국외 처리 가능성 안내나 UMP 표시만으로 이 검토를 마친 것으로 보지 않습니다.
 
 ## 파일과 URL 관리
 
