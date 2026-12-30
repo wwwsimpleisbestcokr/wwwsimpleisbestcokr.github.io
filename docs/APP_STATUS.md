@@ -7,7 +7,7 @@
 | 스위치메이트 Android · SwitchMate | 2026-11-06 첫 출시, 1.5.0(11) 출시 기록, 1.6.0(12) 후보 | 대한민국 | [가이드](../switchmate/android/guide/index.html) · [지원](../switchmate/android/support/index.html) · [방침](../switchmate/android/privacy/index.html) | 출시 코드와 광고 설정, 새 방침 적용 시점 |
 | 스위치메이트 iOS · SwitchFriend | 미출시, 프로젝트 설정 1.6.0(7) | 대한민국 | [가이드](../switchmate/ios/guide/index.html) · [지원](../switchmate/ios/support/index.html) · [방침](../switchmate/ios/privacy/index.html) | 프로젝트 버전, 잠금 중 타이머, 위젯, 광고 및 출시일 |
 | 한주갈피 Android · Weekly Steps | 미출시, 1.0.0(15) 후보 | 전 세계 예정 | [가이드](../weekly-steps/android/guide/index.html) · [고객지원](../weekly-steps/android/support/index.html) · [방침](../weekly-steps/android/privacy/index.html) | 7개 배너 위치, 국가별 동의 화면과 Play 데이터 보안 대조 |
-| 한주갈피 iOS · Weekly Steps | 미출시, 1.0.0(3) 후보 | 전 세계 예정 | [가이드](../weekly-steps/ios/guide/index.html) · [고객지원](../weekly-steps/ios/support/index.html) · [방침](../weekly-steps/ios/privacy/index.html) | 광고 도입 여부 확정, 앱 내 방침 링크 추가 및 App Store Connect 등록 |
+| 한주갈피 iOS · Weekly Steps | 미출시, 1.0.0(3) 후보 | 전 세계 예정 | [가이드](../weekly-steps/ios/guide/index.html) · [고객지원](../weekly-steps/ios/support/index.html) · [방침](../weekly-steps/ios/privacy/index.html) | 실제 iOS 앱 ID의 UMP 양식 재검증, 배포된 한·영 방침 및 App Store Connect 공개 항목 확인 |
 | 행운디 Android · Haengundi | 미출시, 0.1.4(12) 무광고 후보 | 미확정 | [가이드](../haengundi/android/guide/index.html) · [고객지원](../haengundi/android/support/index.html) · [방침](../haengundi/android/privacy/index.html) | 제공 중인 버전 코드와 광고 신고 대조, 초기화·복구 실기기 확인 |
 | 행운디 iOS · Haengundi | 미출시, 앱 소스 없음 | 미확정 | 한·영 준비 안내만 있음 | 앱 소스 확보 후 세 문서 작성 |
 | 집카이브 Android · JipKive | 미출시, v1.0 기능 범위, 빌드 표기 0.1.0(1) | 대한민국 예정 | [가이드](../jipkive/android/guide/index.html) · [고객지원](../jipkive/android/support/index.html) · [방침](../jipkive/android/privacy/index.html) | 버전명, 사진·동영상 권한, 앱 내 문서 링크와 Play 데이터 보안 |
@@ -20,7 +20,7 @@
 | 검토한 앱 | Android 소스 | iOS 소스 | 앱에서 여는 방침 주소 |
 | --- | --- | --- | --- |
 | 스위치메이트 | `e1eabbb` | `02af439` | [Android](https://wwwsimpleisbestcokr.github.io/switchmate/android/privacy/) · [iOS](https://wwwsimpleisbestcokr.github.io/switchmate/ios/privacy/) |
-| 한주갈피 | `76a852b` | `17b503b` | [Android](https://wwwsimpleisbestcokr.github.io/weekly-steps/android/privacy/) 설정 확인. iOS 설정에는 자체 요약만 있음 |
+| 한주갈피 | `76a852b` | `17b503b`에서 점검 후 `e70cea2`로 재검토 | [Android](https://wwwsimpleisbestcokr.github.io/weekly-steps/android/privacy/) 설정 확인. iOS는 앱 내 요약과 [한국어 전문](https://wwwsimpleisbestcokr.github.io/weekly-steps/ios/privacy/)·[영어 전문](https://wwwsimpleisbestcokr.github.io/weekly-steps/ios/privacy/#en) 연결 |
 | 행운디 | `c7e1484` | 앱 소스 없음 | [Android](https://wwwsimpleisbestcokr.github.io/haengundi/android/privacy/) 연결. iOS 준비 문서는 스토어 제출에서 제외 |
 | 집카이브 | `d5c17bb` | `2efc071` | 두 플랫폼 모두 공개 방침으로 연결되는 앱 내 링크 미확인 |
 
@@ -38,7 +38,8 @@
 
 - 두 플랫폼 모두 한·영 문서가 있다. 기본 주소는 한국어, 영어는 같은 주소의 `#en`이다. iOS 방침 시행일은 미정이며 확정 후 두 언어의 `effective-date`와 `en-effective-date`를 갱신한다.
 - Android 앱 설정과 Play Console이 [기존 방침 주소](https://wwwsimpleisbestcokr.github.io/weekly-steps/android/privacy/)를 사용하는지 확인한다. 최종 광고 SDK와 지역별 동의 화면을 [Play 데이터 보안](https://support.google.com/googleplay/android-developer/answer/10787469?hl=ko) 답변과 대조한다.
-- iOS 설정은 현재 자체 요약만 표시한다. 앱에서 [iOS 개인정보처리방침](https://wwwsimpleisbestcokr.github.io/weekly-steps/ios/privacy/)을 열 수 있게 하고 App Store Connect의 방침 URL과 [지원 URL](https://wwwsimpleisbestcokr.github.io/weekly-steps/ios/support/)을 확인한다. 광고를 넣으면 첫 광고 요청 전에 한·영 방침과 고객지원, 앱 내 안내, 개인정보 공개 답변 및 동의 절차를 다시 대조한다.
+- iOS 1.0.0(3) 광고 연동 기준은 `e70cea2`다. 배포 후 앱의 설정 → 앱 정보 → 개인정보처리방침 → 개인정보처리방침 전문 보기에서 한국어와 영어(`#en`)를 확인한다. App Store Connect에는 [방침 URL](https://wwwsimpleisbestcokr.github.io/weekly-steps/ios/privacy/)과 [지원 URL](https://wwwsimpleisbestcokr.github.io/weekly-steps/ios/support/)을 확인한다.
+- iOS 저장소의 `docs/admob.md`에는 실제 iOS 앱 ID로 시험했을 때 UMP 오류 4(구성된 양식 없음)가 발생했고 `canRequestAds`가 참이었다는 기록이 있다. 실제 메시지 구성과 선택 절차는 미확인이다. [출시 체크리스트](RELEASE_CHECKLIST.md#한주갈피-ios-광고와-동의)를 따른다.
 - [Apple 심사 지침 5.1.1](https://developer.apple.com/app-store/review/guidelines/#privacy)에 따라 실제 데이터 수신자와 처리 조건을 확인한다. 제3자와 정보를 공유하는 경우 동등한 보호 여부를 확인해 방침에 명시한다. 국가별 동의와 국외 처리 고지도 검토한다.
 - 테스트용 JSON v1을 양방향으로 교환해 복원 전후 건수, 메모, 위젯, 빈 백업과 취소 동작을 확인한다. 기기 이전과 복구 사본 삭제는 실기기에서 검증한다.
 
