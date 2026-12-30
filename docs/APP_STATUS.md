@@ -5,13 +5,28 @@
 | 앱·플랫폼 | 출시 및 기준 | 배포 지역 | 본문이 있는 문서 | 다음 확인 |
 | --- | --- | --- | --- | --- |
 | 스위치메이트 Android · SwitchMate | 2026-11-06 첫 출시, 1.5.0(11) 출시 기록, 1.6.0(12) 후보 | 대한민국 | [가이드](../switchmate/android/guide/index.html) · [지원](../switchmate/android/support/index.html) · [방침](../switchmate/android/privacy/index.html) | 출시 코드와 광고 설정, 새 방침 적용 시점 |
-| 스위치메이트 iOS · SwitchFriend | 미출시, 첫 공개 목표 1.6.0 | 대한민국 | [가이드](../switchmate/ios/guide/index.html) · [지원](../switchmate/ios/support/index.html) · [방침](../switchmate/ios/privacy/index.html) | 프로젝트 버전, 잠금 중 타이머, 위젯, 광고 및 출시일 |
+| 스위치메이트 iOS · SwitchFriend | 미출시, 프로젝트 설정 1.6.0(7) | 대한민국 | [가이드](../switchmate/ios/guide/index.html) · [지원](../switchmate/ios/support/index.html) · [방침](../switchmate/ios/privacy/index.html) | 프로젝트 버전, 잠금 중 타이머, 위젯, 광고 및 출시일 |
 | 한주갈피 Android · Weekly Steps | 미출시, 1.0.0(15) 후보 | 전 세계 예정 | [가이드](../weekly-steps/android/guide/index.html) · [고객지원](../weekly-steps/android/support/index.html) · [방침](../weekly-steps/android/privacy/index.html) | 7개 배너 위치, 국가별 동의 화면과 Play 데이터 보안 대조 |
 | 한주갈피 iOS · Weekly Steps | 미출시, 1.0.0(3) 후보 | 전 세계 예정 | [가이드](../weekly-steps/ios/guide/index.html) · [고객지원](../weekly-steps/ios/support/index.html) · [방침](../weekly-steps/ios/privacy/index.html) | 광고 도입 여부 확정, 앱 내 방침 링크 추가 및 App Store Connect 등록 |
 | 행운디 Android · Haengundi | 미출시, 0.1.4(12) 무광고 후보 | 미확정 | [가이드](../haengundi/android/guide/index.html) · [고객지원](../haengundi/android/support/index.html) · [방침](../haengundi/android/privacy/index.html) | 제공 중인 버전 코드와 광고 신고 대조, 초기화·복구 실기기 확인 |
 | 행운디 iOS · Haengundi | 미출시, 앱 소스 없음 | 미확정 | 한·영 준비 안내만 있음 | 앱 소스 확보 후 세 문서 작성 |
 | 집카이브 Android · JipKive | 미출시, v1.0 기능 범위, 빌드 표기 0.1.0(1) | 대한민국 예정 | [가이드](../jipkive/android/guide/index.html) · [고객지원](../jipkive/android/support/index.html) · [방침](../jipkive/android/privacy/index.html) | 버전명, 사진·동영상 권한, 앱 내 문서 링크와 Play 데이터 보안 |
 | 집카이브 iOS · JipKive | 미출시, 프로젝트 표기 1.0(1) | 대한민국 예정 | [가이드](../jipkive/ios/guide/index.html) · [고객지원](../jipkive/ios/support/index.html) · [방침](../jipkive/ios/privacy/index.html) | 사진 권한, 앱 내 문서 링크와 App Store 개인정보 공개 |
+
+## 5단계 통합 점검
+
+사이트 기준 커밋은 `ac7cedf`다. 공개 사이트에서는 홈, 앱 문서 24개, 이전 주소 3개와 `app-ads.txt`의 응답을 해당 커밋과 대조했다. 공통 CSS와 SVG 12개도 일치했다. 이번 수정은 로컬 Chrome에서 확인했으며 배포 후 다시 확인한다.
+
+| 검토한 앱 | Android 소스 | iOS 소스 | 앱에서 여는 방침 주소 |
+| --- | --- | --- | --- |
+| 스위치메이트 | `e1eabbb` | `02af439` | [Android](https://wwwsimpleisbestcokr.github.io/switchmate/android/privacy/) · [iOS](https://wwwsimpleisbestcokr.github.io/switchmate/ios/privacy/) |
+| 한주갈피 | `76a852b` | `17b503b` | [Android](https://wwwsimpleisbestcokr.github.io/weekly-steps/android/privacy/) 설정 확인. iOS 설정에는 자체 요약만 있음 |
+| 행운디 | `c7e1484` | 앱 소스 없음 | [Android](https://wwwsimpleisbestcokr.github.io/haengundi/android/privacy/) 연결. iOS 준비 문서는 스토어 제출에서 제외 |
+| 집카이브 | `d5c17bb` | `2efc071` | 두 플랫폼 모두 공개 방침으로 연결되는 앱 내 링크 미확인 |
+
+- 홈과 앱 본문 21개, 행운디 iOS 준비 안내 3개에 공통 디자인을 적용했다. 한국어·영어, 밝은 화면·다크 모드, 320~1440px 사이 17개 너비에서 화면 넘침과 제목·삽화 겹침을 검사했다.
+- 한주갈피 Android 작업본은 점검 중 확정된 `76a852b`와 다시 대조했다. 할 일 수첩의 목표 재선택, 주간 횟수와 되돌리기, 복원 후 위젯 동작을 반영했다. 스위치메이트는 플랫폼별 타이머 조건과 본체 시계 확인 방법을 보완했다.
+- 앱 소스에서 확인한 URL과 실제 제출 빌드의 연결은 따로 검증한다. [직접 확인 항목](RELEASE_CHECKLIST.md#직접-확인할-항목)에 스토어·실기기·서버 운영자 확인 사항을 정리했다.
 
 ## 날짜 관리
 

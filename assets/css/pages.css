@@ -83,7 +83,8 @@ details p { padding: 0 1.2rem 1.2rem; }
   .hero .wrap > div { width: 100%; }
   .hero .eyebrow { font-size: .94rem; }
   .eyebrow span { width: 100%; font-size: .8rem; }
-  .hero img { position: absolute; top: 1.5rem; right: 0; width: 5.5rem; }
+  /* 앱 이름과 상태 두 줄 안에 그림을 맞춰 긴 제목을 가리지 않는다. */
+  .hero img { position: absolute; top: 1.25rem; right: 0; width: 5.5rem; max-height: 3.75rem; object-fit: contain; object-position: right top; }
   .hero p { font-size: .97rem; }
   .hero .text-link { font-size: .9rem; }
   .hero h1 { font-size: clamp(1.52rem, 6.8vw, 2rem); margin-block: .5rem .9rem; }

@@ -75,7 +75,7 @@
           <h2>검색되지 않거나 연결이 끊길 때</h2>
           <ol>
             <li><strong>설정 → 문제 해결 · FAQ → 실시간 연결 환경 점검</strong>에서 새로고침을 눌러 전원, 앱 권한과 최근 스캔 기록을 확인하세요. 권한을 거부했다면 ‘앱 권한 설정 열기’ 또는 iPhone 설정 → 개인정보 보호 및 보안 → Bluetooth에서 스위치메이트를 허용하세요.</li>
-            <li><strong>검색 결과가 0대라면</strong> 본체에 충전 케이블을 연결해 LED를 확인한 뒤 5m 이내에서 ‘지금 스위치 기기 검색’을 누르세요. 기기 관리에서 ‘연결된 기기 확인’도 시도해 보세요.</li>
+            <li><strong>검색 결과가 0대라면</strong> 본체에 충전 케이블을 연결해 LED를 확인한 뒤 본체 가까이에서 ‘지금 스위치 기기 검색’을 누르세요. 기기 관리에서 ‘연결된 기기 확인’도 시도해 보세요.</li>
             <li><strong>이름이 다르게 보이면</strong> 기기 관리 → 주변 모든 BLE에서 본인 기기의 ‘확인 후 연결’을 누르세요. 주변의 다른 제품도 보일 수 있으며 스위처 제어 기능이 확인된 기기만 등록됩니다.</li>
             <li><strong>등록 후 응답이 없다면</strong> 선택한 방을 확인하고 본체 가까이에서 진행 중인 작업이 끝날 때까지 기다리세요. 기기 관리에서 사용 중인 방의 ‘동기화’를 누른 뒤 다시 제어하세요. 계속 실패하면 <a href="#contact">진단 정보와 함께 문의</a>해 주세요.</li>
           </ol>
@@ -97,7 +97,7 @@
           <h2>예약과 타이머</h2>
           <details>
             <summary>타이머가 끝났는데 불이 꺼지지 않았어요.</summary>
-            <p>iPhone이 가까이 있고 앱이 화면에 열려 있어야 합니다. 화면을 잠그거나 다른 앱을 쓰는 동안 만료되면 이후에도 실행되지 않습니다. 휴대폰 없이 작동하려면 <a href="/switchmate/ios/guide/#schedule">본체 반복 예약</a>을 이용하세요.</p>
+            <p>iPhone이 가까이 있고 앱이 화면에 열려 있어야 합니다. 화면을 잠그거나 다른 앱을 쓰는 동안 만료되면 이후에도 실행되지 않습니다. 예정 시각보다 1분 넘게 늦으면 새 명령을 보내지 않습니다. 응답이 미확인이면 실제 조명 상태부터 확인하세요. 휴대폰 없이 작동하려면 <a href="/switchmate/ios/guide/#schedule">본체 반복 예약</a>을 이용하세요.</p>
           </details>
           <details>
             <summary>반복 예약이 다른 시간에 실행돼요.</summary>
@@ -226,8 +226,8 @@
           <ol>
             <li>Turn on Bluetooth and move close to the switch. Check its power and battery. Close other apps or disconnect other phones that may be using the switch.</li>
             <li>Check Settings → Privacy & Security → Bluetooth on your iPhone. Allow access for 스위치메이트.</li>
-            <li>In the app, open 설정 → 문제 해결 · FAQ and review the connection check. Retry the scan. Advanced scanning lists other Bluetooth devices too. Only select your own device.</li>
-            <li>For a registered switch, confirm the selected room, wait for the current action to finish, then synchronize the device in Settings and retry.</li>
+            <li>In the app, open <span lang="ko">설정 → 문제 해결 · FAQ</span> and refresh the connection check. If no switches appear, connect the charging cable, check the LED and scan again nearby. Try <span lang="ko">연결된 기기 확인</span> in device management. Advanced scanning lists other Bluetooth devices too. Only select your own device.</li>
+            <li>For a registered switch, confirm the selected room, wait for the current action to finish, then synchronize the device in Settings and retry. If the problem persists, <a href="#en-contact">contact support</a>.</li>
           </ol>
         </section>
 
@@ -247,7 +247,7 @@
           <h2>Schedules and timers</h2>
           <details>
             <summary>Why did a timer not run?</summary>
-            <p>Keep the app active and your iPhone within Bluetooth range. A countdown that ends while the screen is locked or another app is active is skipped. For hands-free routines use <a href="/switchmate/ios/guide/#en-schedule">a repeating schedule</a>.</p>
+            <p>Keep the app active and your iPhone within Bluetooth range. A countdown that ends while the screen is locked or another app is active is skipped. The app skips new commands more than a minute after the scheduled time. If there is no confirmation, check the light before trying again. To run a schedule without your iPhone, use <a href="/switchmate/ios/guide/#en-schedule">a repeating schedule</a>.</p>
           </details>
           <details>
             <summary>A schedule runs at the wrong time.</summary>
@@ -286,9 +286,9 @@
           <h2>Contact Simple is Best</h2>
           <p>Email <a href="mailto:www.simpleisbest.co.kr@gmail.com">www.simpleisbest.co.kr@gmail.com</a> with your phone model, iOS and app versions, switch type, steps and exact error message. Reports are optional.</p>
           <ol>
-            <li>In the app, open 설정 → 문제 해결 · FAQ → 진단 정보 복사.</li>
-            <li>Preview the report and leave names out unless needed. Tap 확인한 내용 복사. The app does not send it automatically.</li>
-            <li>Paste it into your message and remove device identifiers, personal names and private details.</li>
+            <li>In the app, open <span lang="ko">설정 → 문제 해결 · FAQ → 진단 정보 복사</span>. For just the Bluetooth log, choose <span lang="ko">로그 복사</span> in the BLE diagnostic log.</li>
+            <li>Preview the report and leave names out unless needed. Tap <span lang="ko">확인한 내용 복사</span>. The app does not send it automatically.</li>
+            <li>Paste it into your message and remove device identifiers, personal names and private details. You can clear the in-app log with <span lang="ko">로그 지우기</span>.</li>
           </ol>
           <p>We use your address, message and attachments to respond and delete them within 30 days after the final reply. If your email app does not open, copy the address above.</p>
           <a class="action" href="mailto:www.simpleisbest.co.kr@gmail.com?subject=SwitchFriend%20iOS%201.6.0"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#mail"/></svg>Email support</a>

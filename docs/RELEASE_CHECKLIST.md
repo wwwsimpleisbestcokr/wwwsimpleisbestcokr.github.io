@@ -2,6 +2,21 @@
 
 앱명, 플랫폼, 버전·빌드 번호, 검토한 소스 커밋, 미커밋 반영 범위, 실제 시험 환경과 미확인 항목을 [앱 현황](APP_STATUS.md)에 기록한다. 외부 콘솔의 공개·제출은 별도 작업이다.
 
+## 직접 확인할 항목
+
+스토어에 제출할 빌드와 운영 설정이 확정되면 해당 앱의 항목을 확인한다. 아래 항목은 사이트와 앱 소스만으로 확인할 수 없다.
+
+| 앱 | 출시 결정과 콘솔 | 실기기·운영 환경 |
+| --- | --- | --- |
+| 스위치메이트 | Android 실배포 코드와 1.6.0 전환 시점, iOS 첫 출시일, 두 플랫폼의 하단 배너와 실제 동의 설정을 확인한다. | 1구·2구에서 방별 타이머를 교체하고 화면을 잠근다. Android의 알람 복원, iOS의 잠금 중 만료 건너뛰기, 위젯과 본체 시계 보정을 확인한다. |
+| 한주갈피 | Android의 배너 7곳과 지역별 동의 화면을 확인한다. iOS 1.0.0(3)은 광고 SDK가 없다. 최종 광고 포함 여부를 정하고 변경 시 앱과 방침, 스토어 답변을 함께 수정한다. | 양쪽 실기기로 테스트용 JSON을 왕복 복원한다. 메모와 완료 건수, 같은 이름의 할 일, 위젯별 목표와 복원 전 되돌리기 버튼을 확인한다. |
+| 행운디 | Play Console에서 실제 제공 중인 코드 목록을 확인한다. 0.1.2 코드 6·7은 광고 포함, 코드 8은 무광고다. 0.1.4(12)의 광고·광고 ID 신고와 이전 버전의 제공 여부를 함께 대조한다. | 테스트용 진행 기록으로 저장 중단 후 복구, 초기화 후 사본 삭제와 기기 이전을 확인한다. iOS는 소스 확보 후 별도 검토한다. |
+| 집카이브 | 정식 버전명과 출시 국가를 확정한다. Android 사진·동영상 권한 사용 사유와 심사용 서버 및 계정을 준비한다. | 테스트 서버에서 자동 업로드 중지, 공유 사진 위치 제거, 영상 원본, 로그아웃과 연결 삭제를 확인한다. 운영자에게 실제 계정 삭제 창구, 서버 보관·백업 기준을 확인한다. |
+
+- [ ] **앱 내 연결** — 한주갈피 [iOS 방침](https://wwwsimpleisbestcokr.github.io/weekly-steps/ios/privacy/), 집카이브 [Android 방침](https://wwwsimpleisbestcokr.github.io/jipkive/android/privacy/)과 [iOS 방침](https://wwwsimpleisbestcokr.github.io/jipkive/ios/privacy/)을 앱에서 열 수 있게 한다. 집카이브는 로그인 전에도 열리는지 확인한다.
+- [ ] **문의 운영** — 실제 지원 사서함에서 수신·회신을 확인한다. 답변 완료 후 30일 이내에 메일과 첨부파일을 삭제하는 절차를 점검한다. 심사 계정이나 문의 원문은 이 저장소에 올리지 않는다.
+- [ ] **최종 신고** — 아래 [스토어 및 광고 콘솔](#스토어-및-광고-콘솔) 항목을 실제 제출본과 대조한다. 앱별 출시·시행일은 확정된 날짜만 양쪽 언어에 반영한다.
+
 ## 출시 후보 확인
 
 - [ ] 사용자가 확정한 출시 국가, 첫 출시일과 업데이트 날짜를 구분한다. 날짜가 없으면 미정으로 유지한다.
@@ -22,7 +37,7 @@
 
 ## 스토어 및 광고 콘솔
 
-- [ ] Google Play에 [개인정보처리방침](https://support.google.com/googleplay/android-developer/answer/10144311?hl=ko), 지원 이메일, 개발자 웹사이트, 광고 여부와 [데이터 보안](https://support.google.com/googleplay/android-developer/answer/10787469?hl=ko) 내용을 확인한다. 현재 배포 중인 버전 범위를 고려한다.
+- [ ] Google Play에 [개인정보처리방침](https://support.google.com/googleplay/android-developer/answer/10144311?hl=ko), 지원 이메일, 개발자 웹사이트, 광고 여부와 [데이터 보안](https://support.google.com/googleplay/android-developer/answer/10787469?hl=ko) 내용을 확인한다. 같은 패키지로 현재 배포 중인 모든 버전의 데이터 처리 범위를 반영한다.
 - [ ] App Store Connect에서 [방침, 지원 및 마케팅 주소](https://developer.apple.com/help/app-store-connect/reference/app-information/platform-version-information/)와 [App Privacy](https://developer.apple.com/app-store/app-privacy-details/)를 확인한다. 실제 SDK의 추적 여부와 ATT 적용 여부도 검증한다.
 - [ ] AdMob 사용 앱은 [개발자 사이트와 app-ads.txt 확인](https://support.google.com/admob/answer/9363762?hl=ko), 실제 광고 단위, 동의 메시지와 공개 방침 URL을 점검한다.
 - [ ] 계정이 필요한 앱의 심사 환경은 실제 운영망과 분리한다. 접근 정보는 공개 저장소에 두지 않는다. 로그인·가입 및 삭제 요청 범위, 사진 권한 사용 사유를 확인한다.
