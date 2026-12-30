@@ -10,8 +10,8 @@
 | 한주갈피 iOS · Weekly Steps | 미출시, 1.0.0(3) 후보 | 전 세계 예정 | [가이드](../weekly-steps/ios/guide/index.html) · [고객지원](../weekly-steps/ios/support/index.html) · [방침](../weekly-steps/ios/privacy/index.html) | 광고 도입 여부 확정, 앱 내 방침 링크 추가 및 App Store Connect 등록 |
 | 행운디 Android · Haengundi | 미출시, 0.1.4(12) 무광고 후보 | 미확정 | [기존 방침](../haengundi/android/privacy/index.html) | 광고 포함 버전과 구분, 초기화·복구 검증 |
 | 행운디 iOS · Haengundi | 미출시, 앱 소스 없음 | 미확정 | 준비 안내만 있음 | 소스가 확보된 뒤 작성 |
-| 집카이브 Android · JipKive | 미출시, v1.0 기능 범위, 빌드 표기 0.1.0(1) | 대한민국 예정 | [기존 지원](../jipkive/android/support/index.html) · [기존 방침](../jipkive/android/privacy/index.html) | 자동 업로드, 위치정보, 영상·파일 공유, 앱 내 링크 |
-| 집카이브 iOS · JipKive | 미출시, 프로젝트 표기 1.0(1) | 대한민국 예정 | 준비 안내만 있음 | 사진 권한, 전송 제약, 계정 삭제 요청 경로와 심사 환경 |
+| 집카이브 Android · JipKive | 미출시, v1.0 기능 범위, 빌드 표기 0.1.0(1) | 대한민국 예정 | [가이드](../jipkive/android/guide/index.html) · [고객지원](../jipkive/android/support/index.html) · [방침](../jipkive/android/privacy/index.html) | 버전명, 사진·동영상 권한, 앱 내 문서 링크와 Play 데이터 보안 |
+| 집카이브 iOS · JipKive | 미출시, 프로젝트 표기 1.0(1) | 대한민국 예정 | [가이드](../jipkive/ios/guide/index.html) · [고객지원](../jipkive/ios/support/index.html) · [방침](../jipkive/ios/privacy/index.html) | 사진 권한, 앱 내 문서 링크와 App Store 개인정보 공개 |
 
 ## 날짜 관리
 
@@ -27,9 +27,23 @@
 - [Apple 심사 지침 5.1.1](https://developer.apple.com/app-store/review/guidelines/#privacy)에 따라 실제 데이터 수신자와 처리 조건을 확인한다. 제3자와 정보를 공유하는 경우 동등한 보호 여부를 확인해 방침에 명시한다. 국가별 동의와 국외 처리 고지도 검토한다.
 - 테스트용 JSON v1을 양방향으로 교환해 복원 전후 건수, 메모, 위젯, 빈 백업과 취소 동작을 확인한다. 기기 이전과 복구 사본 삭제는 실기기에서 검증한다.
 
+## 집카이브 출시 전 확인
+
+- 현재 메뉴와 기능에 맞춰 두 플랫폼의 한·영 문서를 작성했다. 두 앱 모두 국내 무료·무광고 출시 예정이며 출시일과 iOS 방침 시행일은 미정이다. 정식 버전명을 확정한 뒤 공개 페이지와 스토어에 반영한다.
+- 현재 앱 코드에서 공개 방침과 지원 URL 연결은 확인되지 않았다. 사이트 배포 후 앱에서 방침을 열 수 있도록 연결하고 스토어의 방침과 지원 정보를 대조한다. 영어는 각 주소 끝에 `#en`을 붙인다.
+
+| 플랫폼 | 방침 | 지원 | 가이드 |
+| --- | --- | --- | --- |
+| Android | [방침](https://wwwsimpleisbestcokr.github.io/jipkive/android/privacy/) | [지원](https://wwwsimpleisbestcokr.github.io/jipkive/android/support/) | [가이드](https://wwwsimpleisbestcokr.github.io/jipkive/android/guide/) |
+| iOS | [방침](https://wwwsimpleisbestcokr.github.io/jipkive/ios/privacy/) | [지원](https://wwwsimpleisbestcokr.github.io/jipkive/ios/support/) | [가이드](https://wwwsimpleisbestcokr.github.io/jipkive/ios/guide/) |
+
+- 최종 빌드에서 사진·동영상과 로컬 네트워크 권한, 자동 업로드, 광고 여부를 확인한다. [Play 사용자 데이터 정책](https://support.google.com/googleplay/android-developer/answer/10144311?hl=ko), [Apple 개인정보 지침](https://developer.apple.com/app-store/review/guidelines/#privacy)에 맞춰 처리 주체, 제공받는 곳과 보호 수준, 서버 보관·백업·삭제 절차 및 공개 답변을 점검한다.
+- 서버 측 계획에 있는 화면 변경과 기기 내 체험은 현재 앱의 안내에서 제외했다. 구현 후 진입·초기화, 모의 자료와 서버 자료 분리, 실제 한국어 메뉴와 영문 문서의 병기 표현을 다시 확인한다. 심사용 접근 방법은 운영 계정과 분리해 준비한다.
+
 ## 작업 순서
 
 1. 스위치메이트의 두 플랫폼 화면, 한·영 문구와 기존 앱 연결 주소를 확인한다.
 2. 한주갈피 1.0.0의 두 플랫폼 문서를 최종 배포 빌드와 대조하고 위 출시 전 항목을 확인한다.
-3. 집카이브의 자동 전송·공유 안내와 행운디의 실제 배포 빌드를 대조해 준비 문서를 교체한다.
-4. 정식 출시가 확정되면 스토어 링크와 날짜를 반영하고 이 표와 [출시 체크리스트](RELEASE_CHECKLIST.md)를 갱신한다.
+3. 집카이브의 두 플랫폼 문서를 최종 배포 화면과 대조하고 위 출시 전 항목을 확인한다.
+4. 행운디의 실제 배포 빌드와 광고 버전을 구분해 남은 준비 문서를 교체한다.
+5. 정식 출시가 확정되면 스토어 링크와 날짜를 반영하고 이 표와 [출시 체크리스트](RELEASE_CHECKLIST.md)를 갱신한다.

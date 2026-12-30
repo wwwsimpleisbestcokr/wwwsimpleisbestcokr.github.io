@@ -15,12 +15,12 @@
 | 스위치메이트 · 1.6.0 안내 | [가이드](switchmate/android/guide/index.html) · [고객지원](switchmate/android/support/index.html) · [방침](switchmate/android/privacy/index.html) | [가이드](switchmate/ios/guide/index.html) · [고객지원](switchmate/ios/support/index.html) · [방침](switchmate/ios/privacy/index.html) |
 | 한주갈피 · 1.0.0 출시 준비 | [가이드](weekly-steps/android/guide/index.html) · [고객지원](weekly-steps/android/support/index.html) · [방침](weekly-steps/android/privacy/index.html) | [가이드](weekly-steps/ios/guide/index.html) · [고객지원](weekly-steps/ios/support/index.html) · [방침](weekly-steps/ios/privacy/index.html) |
 | 행운디 | [무광고·광고 포함 버전 방침](haengundi/android/privacy/index.html) | 준비 중 |
-| 집카이브 | [고객지원](jipkive/android/support/index.html) · [기존 방침](jipkive/android/privacy/index.html) | 준비 중 |
+| 집카이브 · 출시 준비 | [가이드](jipkive/android/guide/index.html) · [고객지원](jipkive/android/support/index.html) · [방침](jipkive/android/privacy/index.html) | [가이드](jipkive/ios/guide/index.html) · [고객지원](jipkive/ios/support/index.html) · [방침](jipkive/ios/privacy/index.html) |
 
-- 각 앱은 Android·iOS별 `guide`, `support`, `privacy` 경로를 갖습니다. 아직 작성 전인 9개 경로에는 한·영 준비 안내만 표시합니다. 홈에서는 실제 본문이 있는 문서만 연결합니다. 준비 페이지의 검색 색인 제외 설정은 접근을 제한하지 않습니다.
+- 각 앱은 Android·iOS별 `guide`, `support`, `privacy` 경로를 갖습니다. 아직 작성 전인 5개 경로에는 한·영 준비 안내만 표시합니다. 홈에서는 실제 본문이 있는 문서만 연결합니다. 준비 페이지의 검색 색인 제외 설정은 접근을 제한하지 않습니다.
 - 스위치메이트의 Android 영문명은 SwitchMate, iOS 영문명은 SwitchFriend입니다. 두 플랫폼 모두 `switchmate/`를 사용합니다. 문서와 홈의 `#ko`, `#en`으로 언어를 선택합니다.
 - 한주갈피(Weekly Steps)는 전 세계 출시 예정입니다. 한국어 문서 주소 끝에 `#en`을 붙이면 영어 본문이 열립니다. Android의 기존 방침 시행일은 2026-12-11이며 iOS의 시행일은 미정입니다.
-- 집카이브는 관리자가 발급한 계정과 호환 서버가 필요합니다. 기존 문서를 최신 자동 업로드와 그룹 공유 동작에 맞추는 작업이 남았습니다. 서버 보관 및 계정 삭제 절차는 서버 운영자에게 확인합니다.
+- 집카이브(JipKive)는 호환 서버와 관리자가 발급한 계정이 필요합니다. 한·영 문서는 기기별 자동 업로드와 그룹 공유, 연결 및 계정 삭제를 다룹니다. Android의 기존 방침 시행일은 2026-12-28이며 iOS 시행일은 미정입니다.
 - [디자인 기준](docs/DESIGN_SYSTEM.md) · [앱별 출시 현황](docs/APP_STATUS.md) · [개인정보 처리 대조표](docs/PRIVACY_MATRIX.md) · [출시 점검](docs/RELEASE_CHECKLIST.md)
 
 ## 로컬 미리보기

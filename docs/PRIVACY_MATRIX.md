@@ -16,15 +16,18 @@ Simple is Best는 `www.simpleisbest.co.kr@gmail.com`으로 문의를 받는다. 
 | Weekly Steps iOS 1.0.0(3) | 앱과 위젯이 App Group의 SQLite v4 공유, 표시 요약과 대형 위젯의 완료·되돌리기, PhotosPicker 표지 최대 512px | 표지는 앱 전용이며 백업 제외 요청. 이전 DB는 전환 후 남을 수 있고 기록 삭제·초기화·복원 성공 시 정리 시도. iCloud 백업·이전 검증 필요 | 화면별 배너 계획과 달리 이 후보에는 광고·동의 SDK와 광고 요청이 없음. 앱 내 방침 요약과 공개 URL 연결 확인 |
 | Haengundi Android | 게임 진행, 설정, 저장 실패 시 임시 파일·이전 사본 | 자동 백업 비활성화. 초기화 성공 시 진행과 복구 사본 삭제 | 0.1.4 무광고 빌드 기록은 진동 권한만 포함. 광고 포함 버전의 AdMob·UMP와 보상형 광고 안내를 유지 |
 | Haengundi iOS | 소스 없음 | 미확인 | 출시 후보 확보 후 검토 |
-| JipKive Android | HTTPS 개인 서버, 세션, 미디어·로컬 네트워크 권한, 전송 기록, 자동 업로드용 임의 설치 ID | 연결·전송 자료 백업 제외 설정. 로그아웃, 연결 삭제, 원본·공유본·내려받은 파일 삭제는 각각 별도 | 사진·동영상 자동 업로드 기본 꺼짐. 켜면 선택한 범위에서 새 원본을 개인 공간으로 전송. WorkManager 동작과 권한 신고 검증 |
-| JipKive iOS | 개인 서버, 키체인 임의 설치 표식, 사진·로컬 네트워크 접근, 세션, 전송 임시본 | 연결 저장 폴더 백업 제외 요청. 이전·재인증·재개 검증 | 앱이 활성화될 때 새 항목 확인. 앱 종료 중 자동 전송 완료를 보장하지 않음 |
+| JipKive Android | HTTPS 개인 서버, 메모리 세션, 미디어·로컬 네트워크 접근, 전송 기록, 서버·계정별 자동 업로드 식별자 | 연결·전송 자료 백업 제외 설정. 로그아웃, 연결 삭제, 원본·공유본·내려받은 파일 삭제는 각각 별도 | 사진·동영상 자동 업로드 기본 꺼짐. 켜면 선택한 범위에서 새 원본을 개인 공간으로 전송. WorkManager 동작과 권한 신고 검증 |
+| JipKive iOS | 개인 서버, 키체인 연결 확인용 설치 표식과 별도 자동 업로드 식별자, 사진·로컬 네트워크 접근, 메모리 세션, 전송 임시본 | 연결 저장 폴더 백업 제외 요청. 이전·재인증·재개 검증 | 앱이 활성화될 때 새 항목 확인. 앱 종료 중 자동 전송 완료를 보장하지 않음 |
 
 한주갈피 양쪽 앱은 암호화되지 않은 JSON v1 백업을 지원한다. 복원 파일은 최대 32 MiB이며 메모와 진행 이력을 포함하고 표지와 위젯 배치는 제외한다. 복원하면 현재 기록이 교체되고 전체 초기화 후에도 표지와 내보낸 파일은 남는다. 두 앱 모두 계정 기반 동기화가 없다.
 
-집카이브는 앱 개발자와 서버 운영자의 접근 범위를 구분한다. 그룹 공유 사진은 지원 서버에서 위치정보 제거가 기본이고 매번 원본 공개를 선택할 수 있다. 영상 원본은 위치·소리 포함 가능성을 별도 확인한다. 일반 파일 공유는 별도 게시본을 관리한다. 관리자 발급 계정의 삭제 요청 경로와 서버 백업 기준을 확인한다. 기존 Android 문서는 이 동작을 반영하는 후속 작업이 필요하다.
+집카이브는 앱 개발자와 서버 운영자의 접근 범위를 구분한다. 그룹 공유 사진은 지원 서버에서 위치정보 제거가 기본이고 매번 원본 공개를 선택할 수 있다. 영상 원본은 위치·소리 포함 가능성을 별도 확인한다. 일반 파일 공유는 별도 게시본을 관리한다. 관리자 발급 계정의 삭제 요청 경로와 서버 백업 기준을 확인한다. [Android 방침](../jipkive/android/privacy/index.html)과 [iOS 방침](../jipkive/ios/privacy/index.html)에서 각각 안내한다.
+
+- 자동 업로드는 두 종류 모두 기본 꺼짐이다. 켠 뒤 새 항목만 개인 공간에 저장한다. 끄면 해당 대기를 비우지만 서버 원본은 남고 중복 확인용 계정 식별자와 해시값은 원본 삭제 후에도 남을 수 있다. 계정별 설정과 처리 이력, 오프라인 중단 요청이 남는 경우를 확인한다.
+- 기준 서버의 세션은 최대 8시간, 이어 올리기 미완료 자료는 생성 또는 마지막 조각 확정 후 24시간이다. 이 기준은 서버에 보관하는 파일·공유본·로그·백업과 개발자 문의 보관 기간에 적용하지 않는다. 재생 위치, 게시 권한, 복원 후 이전 전송 중단도 함께 확인한다.
 
 ## 소스 대조 위치
 
-- Android는 각 앱의 매니페스트, 백업 XML, 빌드 의존성과 최종 병합 매니페스트를 확인한다. 스위치메이트는 `MainActivity.kt`, `DeviceStore.kt`, `BleDiagnostics.kt`, 한주갈피는 `RecapAds.kt`, `SettingsScreen.kt`, 집카이브는 `AutoUploads.kt`, `Publishing.kt`를 함께 확인한다.
-- iOS는 프로젝트 설정, Info.plist, 권한, 개인정보 매니페스트, SDK 초기화와 저장 코드를 대조한다. 스위치메이트의 `BannerAds.swift`, `WidgetSnapshot.swift`, 한주갈피의 `CoverSticker.swift`, `SettingsView.swift`, `SharedDatabase.swift`, `WeeklyStepsWidget.swift`, 집카이브의 `AutoSettings.swift`, `PhotoSharing.swift`를 확인한다.
+- Android는 각 앱의 매니페스트, 백업 XML, 빌드 의존성과 최종 병합 매니페스트를 확인한다. 스위치메이트는 `MainActivity.kt`, `DeviceStore.kt`, `BleDiagnostics.kt`, 한주갈피는 `RecapAds.kt`, `SettingsScreen.kt`, 집카이브는 `AutoUploads.kt`, `Publishing.kt`, `SessionController.kt`를 함께 확인한다.
+- iOS는 프로젝트 설정, Info.plist, 권한, 개인정보 매니페스트, SDK 초기화와 저장 코드를 대조한다. 스위치메이트의 `BannerAds.swift`, `WidgetSnapshot.swift`, 한주갈피의 `CoverSticker.swift`, `SettingsView.swift`, `SharedDatabase.swift`, `WeeklyStepsWidget.swift`, 집카이브의 `AutoSettings.swift`, `AutoUploadCenter.swift`, `PhotoSharing.swift`, `ConnectionStore.swift`를 확인한다.
 - 행운디는 `export_presets.cfg`, `game_data.gd`, `save_store.gd` 및 실제 배포 빌드의 권한과 광고 플러그인을 확인한다.
