@@ -14,8 +14,9 @@ Simple is Best는 `www.simpleisbest.co.kr@gmail.com`으로 문의를 받는다. 
 | SwitchFriend iOS | Bluetooth UUID와 설정, App Groups 위젯, 키체인 연결 확인, 메모리 로그 최대 200건 | 위젯 표시 파일은 백업 제외 요청. UserDefaults 복원·직접 이전은 실기기 확인. 앱 삭제와 앱 정리하기 구분 | 하단 배너 1개, UMP 허용 후 요청. 광고 개인 최적화, 게시자 자체 ID, SDK 위치 권한 기반 수집 비활성화. ATT 요청 없음. 실제 파트너 추적·보호 수준 및 국외 처리 확인 |
 | Weekly Steps Android 1.0.0(15) | 계획과 기록, 위젯, 사진 선택기 표지 최대 384px | 자동 백업 해제, DB의 클라우드 백업·기기 이전 제외, 표지는 백업 제외 폴더에 저장 | AdMob Next-Gen과 UMP 사용. 돌아보기, 목표 추가·편집, 할 일 추가·편집, 다음 주 계획, 메모·시간 입력 등 7곳에 배너 연결. 전체 화면 배치 계획과 구분 |
 | Weekly Steps iOS 1.0.0(3) | 앱과 위젯이 App Group의 SQLite v4 공유, 표시 요약과 대형 위젯의 완료·되돌리기, PhotosPicker 표지 최대 512px | 표지는 앱 전용이며 백업 제외 요청. 이전 DB는 전환 후 남을 수 있고 기록 삭제·초기화·복원 성공 시 정리 시도. iCloud 백업·이전 검증 필요 | 화면별 배너 계획과 달리 이 후보에는 광고·동의 SDK와 광고 요청이 없음. 앱 내 방침 요약과 공개 URL 연결 확인 |
-| Haengundi Android | 게임 진행, 설정, 저장 실패 시 임시 파일·이전 사본 | 자동 백업 비활성화. 초기화 성공 시 진행과 복구 사본 삭제 | 0.1.4 무광고 빌드 기록은 진동 권한만 포함. 광고 포함 버전의 AdMob·UMP와 보상형 광고 안내를 유지 |
-| Haengundi iOS | 소스 없음 | 미확인 | 출시 후보 확보 후 검토 |
+| Haengundi Android 무광고 | 진행·장비·설정·보급 대기시간·전투 중간 기록을 기기에 저장. 0.1.4(12)는 진동 권한만 요청 | 임시 파일과 이전 정상 사본으로 복구 시도. 초기화 성공 시 진행과 복구 사본 삭제. 자동 백업 해제, 직접 이전은 기기별 확인 | 0.1.4(12)·0.1.3(11)·0.1.2(8)는 AdMob·UMP 미포함. 광고 요청·표시 없음 |
+| Haengundi Android 광고 포함 | 0.1.2(6·7) 등 기존 광고 빌드. 홈의 ‘선택 보급 · 광고’ 메뉴로 구분 | 게임 기록 삭제와 Google의 광고 정보 처리는 별개 | UMP에서 요청 가능할 때 로비 배너와 선택형 보상 광고를 미리 불러올 수 있음. IP 주소·상호작용·진단·식별자와 광고 개인정보 선택 안내 유지 |
+| Haengundi iOS | 앱 소스 없음 | 미확인 | 한·영 준비 안내만 제공. 소스 확보 후 저장·삭제, 백업, 권한, 광고 SDK와 전송 여부 검토 |
 | JipKive Android | HTTPS 개인 서버, 메모리 세션, 미디어·로컬 네트워크 접근, 전송 기록, 서버·계정별 자동 업로드 식별자 | 연결·전송 자료 백업 제외 설정. 로그아웃, 연결 삭제, 원본·공유본·내려받은 파일 삭제는 각각 별도 | 사진·동영상 자동 업로드 기본 꺼짐. 켜면 선택한 범위에서 새 원본을 개인 공간으로 전송. WorkManager 동작과 권한 신고 검증 |
 | JipKive iOS | 개인 서버, 키체인 연결 확인용 설치 표식과 별도 자동 업로드 식별자, 사진·로컬 네트워크 접근, 메모리 세션, 전송 임시본 | 연결 저장 폴더 백업 제외 요청. 이전·재인증·재개 검증 | 앱이 활성화될 때 새 항목 확인. 앱 종료 중 자동 전송 완료를 보장하지 않음 |
 
@@ -30,4 +31,4 @@ Simple is Best는 `www.simpleisbest.co.kr@gmail.com`으로 문의를 받는다. 
 
 - Android는 각 앱의 매니페스트, 백업 XML, 빌드 의존성과 최종 병합 매니페스트를 확인한다. 스위치메이트는 `MainActivity.kt`, `DeviceStore.kt`, `BleDiagnostics.kt`, 한주갈피는 `RecapAds.kt`, `SettingsScreen.kt`, 집카이브는 `AutoUploads.kt`, `Publishing.kt`, `SessionController.kt`를 함께 확인한다.
 - iOS는 프로젝트 설정, Info.plist, 권한, 개인정보 매니페스트, SDK 초기화와 저장 코드를 대조한다. 스위치메이트의 `BannerAds.swift`, `WidgetSnapshot.swift`, 한주갈피의 `CoverSticker.swift`, `SettingsView.swift`, `SharedDatabase.swift`, `WeeklyStepsWidget.swift`, 집카이브의 `AutoSettings.swift`, `AutoUploadCenter.swift`, `PhotoSharing.swift`, `ConnectionStore.swift`를 확인한다.
-- 행운디는 `export_presets.cfg`, `game_data.gd`, `save_store.gd` 및 실제 배포 빌드의 권한과 광고 플러그인을 확인한다.
+- 행운디는 `export_presets.cfg`, `game_data.gd`, `save_store.gd`, `main_menu.gd`, `native_ads.gd`를 확인한다. 버전 코드별로 `BUILD_INFO.json`, 최종 매니페스트와 앱 번들에 포함된 SDK를 대조한다. [무광고 안내](../haengundi/android/privacy/index.html#no-ads)와 [기존 광고 포함 안내](../haengundi/android/privacy/index.html#ads)를 따로 검토한다.

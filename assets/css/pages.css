@@ -6,6 +6,8 @@
 .platforms a { padding-inline: 1rem; min-height: 2.75rem; border-radius: .68rem; text-decoration: none; }
 .platforms a[aria-current] { background: var(--surface); box-shadow: 0 1px 5px #102c571a; }
 .platforms a:not([aria-current]) span { color: var(--muted); }
+.platform-pending { display: inline-flex; align-items: center; gap: .35rem; padding-inline: .8rem; font-size: .8rem; color: var(--muted); }
+.platform-pending .platform { color: inherit; }
 .platforms a:hover span { color: var(--blue); }
 .hero { background: linear-gradient(106deg, var(--tint) 35%, var(--sky)); }
 .hero .wrap { position: relative; min-height: 15.5rem; padding-block: 2.4rem; }
@@ -93,6 +95,7 @@ details p { padding: 0 1.2rem 1.2rem; }
   section + section, .notice { margin-top: 2rem; padding-top: 2rem; }
 }
 @media (max-width: 24rem) {
+  .platform-pending { flex-direction: column; gap: 0; padding-inline: .45rem; font-size: .7rem; white-space: nowrap; }
   .tabs .icon { display: none; }
   .hero img { width: 4.25rem; }
 }

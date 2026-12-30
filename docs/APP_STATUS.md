@@ -8,8 +8,8 @@
 | 스위치메이트 iOS · SwitchFriend | 미출시, 첫 공개 목표 1.6.0 | 대한민국 | [가이드](../switchmate/ios/guide/index.html) · [지원](../switchmate/ios/support/index.html) · [방침](../switchmate/ios/privacy/index.html) | 프로젝트 버전, 잠금 중 타이머, 위젯, 광고 및 출시일 |
 | 한주갈피 Android · Weekly Steps | 미출시, 1.0.0(15) 후보 | 전 세계 예정 | [가이드](../weekly-steps/android/guide/index.html) · [고객지원](../weekly-steps/android/support/index.html) · [방침](../weekly-steps/android/privacy/index.html) | 7개 배너 위치, 국가별 동의 화면과 Play 데이터 보안 대조 |
 | 한주갈피 iOS · Weekly Steps | 미출시, 1.0.0(3) 후보 | 전 세계 예정 | [가이드](../weekly-steps/ios/guide/index.html) · [고객지원](../weekly-steps/ios/support/index.html) · [방침](../weekly-steps/ios/privacy/index.html) | 광고 도입 여부 확정, 앱 내 방침 링크 추가 및 App Store Connect 등록 |
-| 행운디 Android · Haengundi | 미출시, 0.1.4(12) 무광고 후보 | 미확정 | [기존 방침](../haengundi/android/privacy/index.html) | 광고 포함 버전과 구분, 초기화·복구 검증 |
-| 행운디 iOS · Haengundi | 미출시, 앱 소스 없음 | 미확정 | 준비 안내만 있음 | 소스가 확보된 뒤 작성 |
+| 행운디 Android · Haengundi | 미출시, 0.1.4(12) 무광고 후보 | 미확정 | [가이드](../haengundi/android/guide/index.html) · [고객지원](../haengundi/android/support/index.html) · [방침](../haengundi/android/privacy/index.html) | 제공 중인 버전 코드와 광고 신고 대조, 초기화·복구 실기기 확인 |
+| 행운디 iOS · Haengundi | 미출시, 앱 소스 없음 | 미확정 | 한·영 준비 안내만 있음 | 앱 소스 확보 후 세 문서 작성 |
 | 집카이브 Android · JipKive | 미출시, v1.0 기능 범위, 빌드 표기 0.1.0(1) | 대한민국 예정 | [가이드](../jipkive/android/guide/index.html) · [고객지원](../jipkive/android/support/index.html) · [방침](../jipkive/android/privacy/index.html) | 버전명, 사진·동영상 권한, 앱 내 문서 링크와 Play 데이터 보안 |
 | 집카이브 iOS · JipKive | 미출시, 프로젝트 표기 1.0(1) | 대한민국 예정 | [가이드](../jipkive/ios/guide/index.html) · [고객지원](../jipkive/ios/support/index.html) · [방침](../jipkive/ios/privacy/index.html) | 사진 권한, 앱 내 문서 링크와 App Store 개인정보 공개 |
 
@@ -40,10 +40,18 @@
 - 최종 빌드에서 사진·동영상과 로컬 네트워크 권한, 자동 업로드, 광고 여부를 확인한다. [Play 사용자 데이터 정책](https://support.google.com/googleplay/android-developer/answer/10144311?hl=ko), [Apple 개인정보 지침](https://developer.apple.com/app-store/review/guidelines/#privacy)에 맞춰 처리 주체, 제공받는 곳과 보호 수준, 서버 보관·백업·삭제 절차 및 공개 답변을 점검한다.
 - 서버 측 계획에 있는 화면 변경과 기기 내 체험은 현재 앱의 안내에서 제외했다. 구현 후 진입·초기화, 모의 자료와 서버 자료 분리, 실제 한국어 메뉴와 영문 문서의 병기 표현을 다시 확인한다. 심사용 접근 방법은 운영 계정과 분리해 준비한다.
 
+## 행운디 출시 전 확인
+
+- Android의 같은 0.1.2 버전에도 광고 포함 코드 6·7과 무광고 코드 8이 있다. 로컬 앱 번들에서 코드 6·7의 AdMob·UMP 포함 여부와 코드 8·11·12의 미포함 여부를 확인했다. 현재 무광고 후보 0.1.4(12)는 진동 권한만 요청한다.
+- 앱의 `main_menu.gd`에 연결된 [Android 방침](https://wwwsimpleisbestcokr.github.io/haengundi/android/privacy/)과 이전 주소 `/haengundi/privacy/`를 유지한다. 게시 후 설정에서 방침을 열고 [고객지원](https://wwwsimpleisbestcokr.github.io/haengundi/android/support/)과 [사용 가이드](https://wwwsimpleisbestcokr.github.io/haengundi/android/guide/)도 확인한다. 영어 주소에는 `#en`을 붙인다.
+- Play Console에서 테스트 트랙과 정식 트랙의 실제 제공 버전 코드를 확인한다. 해당 빌드의 광고 유무, 광고 ID 사용 여부와 [데이터 보안](https://support.google.com/googleplay/android-developer/answer/10787469?hl=ko) 답변을 대조한다. 광고 포함 빌드를 제공한다면 UMP 동의 화면, 배너와 보상형 광고 요청도 점검한다.
+- 실기기에서 무료 보급 대기시간, 저장 중단 후 복구, 전체 데이터 초기화 후 사본 삭제와 기기 이전을 확인한다. 테스트용 진행 기록을 사용한다.
+- iOS는 [가이드](../haengundi/ios/guide/index.html)·[고객지원](../haengundi/ios/support/index.html)·[방침](../haengundi/ios/privacy/index.html)에 준비 안내만 둔다. iOS 구현을 검토한 뒤 한·영 본문을 작성하고 검색 색인 제외를 해제한다. 홈과 Android에서 iOS 링크를 열고 App Store Connect의 개인정보 공개 및 지원 URL을 확인한다.
+
 ## 작업 순서
 
 1. 스위치메이트의 두 플랫폼 화면, 한·영 문구와 기존 앱 연결 주소를 확인한다.
 2. 한주갈피 1.0.0의 두 플랫폼 문서를 최종 배포 빌드와 대조하고 위 출시 전 항목을 확인한다.
 3. 집카이브의 두 플랫폼 문서를 최종 배포 화면과 대조하고 위 출시 전 항목을 확인한다.
-4. 행운디의 실제 배포 빌드와 광고 버전을 구분해 남은 준비 문서를 교체한다.
+4. 행운디 Android의 배포 트랙과 광고 선언을 확인한다. iOS는 소스가 확보되면 준비 안내를 실제 문서로 교체한다.
 5. 정식 출시가 확정되면 스토어 링크와 날짜를 반영하고 이 표와 [출시 체크리스트](RELEASE_CHECKLIST.md)를 갱신한다.

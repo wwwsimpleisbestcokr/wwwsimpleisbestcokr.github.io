@@ -34,4 +34,6 @@
 
 집카이브는 홈과 문서에 [같은 그림](../jipkive/cover.svg)을 사용한다. 기존 Android [방침](../jipkive/android/privacy/index.html)과 [고객지원](../jipkive/android/support/index.html)의 `#title-ko`, `#title-en`, `#항목-en`도 유지한다. 새 영어 링크는 `#en-항목`으로 작성하고 기존 `#contact-en`과 새 `#en-contact`가 모두 영어 본문을 여는지 확인한다.
 
-기존 행운디 Android 문서는 별도 스타일과 기존 앵커를 사용한다. 다음 단계에서 공통 디자인을 적용할 때 과거의 항목별 링크와 영문 본문을 보존한다.
+행운디는 Android 문서와 iOS 준비 안내에 공통 스타일과 [행성 그림](../haengundi/logo.svg)을 사용한다. [Android 방침](../haengundi/android/privacy/index.html)의 기존 `#contact`를 유지한다. 무광고 안내는 `#no-ads`와 `#en-no-ads`, 광고 포함 안내는 `#ads`와 `#en-ads`로 연결한다.
+
+홈과 Android 문서에서는 iOS를 링크 없이 준비 중으로 표시한다. iOS 준비 안내에는 `noindex`를 두고 언어 전환, 문의, 같은 종류의 Android 문서로 이동하는 링크를 제공한다. 320px 화면에서도 플랫폼 이름이 중간에 끊기지 않는지 확인한다.

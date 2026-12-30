@@ -3,35 +3,282 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>행운디 Android 사용 가이드 준비 중 | Simple is Best</title>
-  <meta name="description" content="행운디 Android 사용 가이드 페이지를 준비하고 있습니다. 출시일은 미정입니다.">
-  <meta name="robots" content="noindex">
+  <title>행운디 Android 사용 가이드 · Haengundi Guide | Simple is Best</title>
+  <meta name="description" content="운석을 피하고 모듈을 조합해 보세요. 모드별 목표와 보급 대기시간을 안내합니다.">
   <link rel="canonical" href="https://wwwsimpleisbestcokr.github.io/haengundi/android/guide/">
   <link rel="icon" href="/assets/images/simple-is-best.svg">
   <link rel="stylesheet" href="/assets/css/common.css">
-  <link rel="stylesheet" href="/assets/css/waiting.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
 </head>
-<body>
-  <main class="wrap">
-    <a class="brand" href="/"><img src="/assets/images/simple-is-best.svg" width="36" height="36" alt="">Simple is Best</a>
-    <article>
-      <img class="cover" src="/haengundi/cover.svg" alt="" width="480" height="270">
-      <div>
-        <section id="ko">
-          <p class="status">행운디 · Android</p>
-          <h1>사용 가이드 준비 중</h1>
-          <p>앱 출시일은 미정입니다. 문의 메일과 첨부파일은 답변 완료 후 30일 이내에 삭제합니다.</p>
-          <a class="text-link" href="/#haengundi"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#back"/></svg>앱 안내로 돌아가기</a>
-        </section>
-        <section id="en" lang="en">
-          <p class="status">Haengundi · Android</p>
-          <h2>Guide coming soon</h2>
-          <p>The release date has not been set. We delete support emails and attachments within 30 days of our final reply.</p>
-          <a class="text-link" href="/#en-haengundi"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#back"/></svg>All apps</a>
-        </section>
-        <a class="text-link" href="mailto:www.simpleisbest.co.kr@gmail.com"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#mail"/></svg>www.simpleisbest.co.kr@gmail.com</a>
+<body class="document guide" id="top">
+<div class="edition" lang="ko" id="ko">
+  <header class="mast">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/images/simple-is-best.svg" width="36" height="36" alt="">Simple is Best</a>
+      <nav class="tools" aria-label="언어 및 문의">
+        <a class="language" href="#en" lang="en"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#globe"/></svg>English</a>
+        <a class="action" href="mailto:www.simpleisbest.co.kr@gmail.com?subject=Haengundi%20Android" aria-label="개발자 문의"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#mail"/></svg><span class="label">개발자 문의</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <div class="switch-os">
+        <a class="text-link" href="/#haengundi"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#back"/></svg>앱 안내</a>
+        <nav class="platforms" aria-label="플랫폼 선택">
+          <a href="/haengundi/android/guide/" aria-current="page"><span class="platform android"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#android"/></svg>Android</span></a>
+          <span class="platform-pending"><span class="platform ios"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#ios"/></svg>iOS</span> <span>준비 중</span></span>
+        </nav>
       </div>
-    </article>
+    </div>
+    <div class="hero">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">행운디 · Android <span>0.1.4 · 무광고 출시 준비 중</span></p>
+          <h1 id="ko-title">사용 가이드</h1>
+          <p>운석을 피하고 모듈을 조합해 보세요. 모드별 목표와 보급 대기시간을 안내합니다.</p>
+        </div>
+        <img src="/haengundi/logo.svg" width="350" height="270" alt="">
+      </div>
+    </div>
+    <nav class="tabs" aria-label="문서 선택">
+      <div class="wrap">
+        <a href="/haengundi/android/guide/" aria-current="page"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#guide"/></svg>사용 가이드</a>
+        <a href="/haengundi/android/support/"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#support"/></svg>고객지원</a>
+        <a href="/haengundi/android/privacy/"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#privacy"/></svg>개인정보처리방침</a>
+      </div>
+    </nav>
+    <div class="wrap layout">
+      <nav class="contents" aria-label="이 페이지의 목차">
+        <strong>목차</strong>
+        <a href="#start">첫 전투 시작하기</a>
+        <a href="#modes">모드별 목표</a>
+        <a href="#orbit">운석과 보스 피하기</a>
+        <a href="#modules">모듈 조합과 진화</a>
+        <a href="#growth">보상과 성장</a>
+        <a href="#supplies">무광고 버전의 보급</a>
+        <a href="#ads">기존 광고 포함 버전</a>
+        <a href="#save">일시정지와 저장</a>
+      </nav>
+      <article aria-labelledby="ko-title">
+        <div class="summary">
+          <p><strong>첫 판은 지구 궤도, 위험도 0으로 시작하세요.</strong> 터렛은 자동으로 발사됩니다. 행성을 움직여 운석을 피하고, 운석이 부서진 자리에 남은 경험치 결정을 모아 보세요.</p>
+        </div>
+        <section id="start">
+          <h2><span class="number">01</span>첫 전투 시작하기</h2>
+          <ol>
+            <li>Android 7.0 이상 및 OpenGL ES 3.0 지원 여부를 확인하세요. 계정이나 인터넷 연결 없이 플레이할 수 있어요.</li>
+            <li>홈의 <strong>모드·지역 선택</strong>에서 지구 궤도, 무한 방어, 위험도 0을 선택하고 <strong>적용하기</strong>를 누르세요.</li>
+            <li><strong>행성 방어 시작</strong>을 누르세요. 설정에서 <strong>터치 이동</strong>을 선택하면 목적지를 누르거나 드래그해 움직입니다. <strong>조이스틱</strong>을 고르면 누른 곳에 방향 패드가 생깁니다.</li>
+          </ol>
+        </section>
+
+        <section id="modes">
+          <h2><span class="number">02</span>모드별 목표</h2>
+          <ul>
+            <li><strong>무한 방어</strong>에서 최대한 많은 웨이브를 버텨 보세요. 처음에는 1배속으로 익히고, 익숙해지면 2·3배속을 사용하세요.</li>
+            <li><strong>3분 생존전</strong>은 전투 시간으로 180초를 버티면 성공입니다. 일시정지와 모듈 선택 중에는 시간이 멈춰요. 마지막 30초에는 운석이 몰리고 궤도 점수가 두 배가 됩니다.</li>
+            <li><strong>오늘의 도전</strong>은 보스전 세 번을 돌파하는 모드입니다. 기기 날짜에 따라 지역, 위험 조건과 시작 진화가 정해집니다. 같은 날 여러 번 도전할 수 있고 자정이 지나도 진행 중인 판은 시작할 때의 조건을 유지합니다.</li>
+          </ul>
+          <p class="hint">3분 생존전과 오늘의 도전은 1배속으로 진행됩니다. 이전 버전에는 이 모드가 없을 수 있습니다.</p>
+        </section>
+
+        <section id="orbit">
+          <h2><span class="number">03</span>운석과 보스 피하기</h2>
+          <p>처음에는 행성이 움직일 길부터 살펴보세요. 보스의 공격 예고선이 나타나면 공격이 닿기 전에 벗어나세요. 익숙해지면 운석과 부딪히지 않을 만큼 가까이 스쳐 지나가 보세요. 스윙바이로 세 번 충전하면 중력 폭발이 일어납니다.</p>
+          <p>황금 혜성이 보이면 1번과 2번 고리를 차례로 통과하세요. 구조선이 나타나면 구조가 끝날 때까지 근처에 머무르세요. 체력을 일부 회복하고 호위정도 받을 수 있습니다.</p>
+        </section>
+
+        <section id="modules">
+          <h2><span class="number">04</span>모듈 조합과 진화</h2>
+          <ol>
+            <li>경험치 결정 가까이 이동해 결정을 모으세요. 레벨이 오르면 방어 모듈을 하나 고릅니다. 카드 마지막 줄에서 조합할 수 있는 모듈을 확인하세요.</li>
+            <li><strong>다연장 터렛</strong>과 <strong>플라즈마 체인</strong>을 함께 골라 보세요. <strong>천둥의 심장</strong>으로 진화하면 움직일 때 연쇄 번개가 나갑니다.</li>
+            <li><strong>일시정지</strong>를 누르면 조합표를 볼 수 있어요. 보스를 쓰러뜨린 뒤 남은 코어 가까이 가면 모듈을 한 번 더 고릅니다. 전투 중 고른 모듈과 진화는 그 판에만 적용됩니다.</li>
+          </ol>
+        </section>
+
+        <section id="growth">
+          <h2><span class="number">05</span>보상과 성장</h2>
+          <p>결과 화면에서 <strong>보상 받고 홈으로</strong>를 누르세요. 젬은 연구와 장비에, 스타더스트는 스킨에 씁니다. 출격 전에 직접 사용할 아이템을 최대 세 칸에 장착하고 전투 중 해당 칸을 눌러 사용하세요.</p>
+          <p>채굴 보관함이 가득 차기 전에 젬을 수령하세요. 게임을 닫아도 보관 한도까지 채굴됩니다. 임무 보상도 확인해 보세요. 사령부 리그는 기기에서 가상 사령관과 순위를 겨루는 모드입니다.</p>
+        </section>
+
+        <section id="supplies">
+          <h2><span class="number">06</span>무광고 버전의 보급</h2>
+          <p>홈에서 <strong>무료 보급소</strong>를 열어 보세요. 준비된 보상은 누르면 바로 받습니다. 종류마다 대기시간이 따로 있고 남은 시간은 기기에 저장됩니다.</p>
+          <ul>
+            <li><strong>3분</strong> · 기본 다시 뽑기를 다 쓴 뒤 모듈을 한 번 더 뽑습니다. 선택 화면마다 한 번, 한 판에 최대 두 번 가능합니다.</li>
+            <li><strong>5분</strong> · 패배 후 긴급 복원으로 체력을 100% 회복합니다. 한 판에 한 번만 쓸 수 있습니다.</li>
+            <li><strong>8분</strong> · 보급 증폭으로 이번 판의 젬과 스타더스트를 두 배로 받고 홈으로 돌아갑니다.</li>
+            <li><strong>각 10분</strong> · 젬 30개를 받거나 채굴함에 모인 젬을 두 배로 받습니다.</li>
+            <li><strong>15분</strong> · 일반 보급 상자 한 개를 엽니다.</li>
+            <li><strong>각 20분</strong> · 행성, 인공위성, 공격기 스킨을 뽑습니다. 세 종류의 대기시간은 서로 독립적입니다.</li>
+          </ul>
+        </section>
+
+        <section id="ads">
+          <h2><span class="number">07</span>기존 광고 포함 버전</h2>
+          <p>홈에 <strong>선택 보급 · 광고</strong>가 보이면 광고 포함 버전입니다. 로비 상단에 배너가 표시될 수 있으며 추가 보상을 위한 광고 시청은 선택 사항입니다. 광고를 보지 않고 기본 보상만 받을 수 있습니다.</p>
+          <p>보상형 광고는 화면에 관계없이 15초의 대기시간을 공유합니다. 위에 적힌 종류별 보급 시간은 무광고 버전에만 적용됩니다. <a href="/haengundi/android/support/#version">버전 구별 방법</a>과 <a href="/haengundi/android/privacy/#ads">광고 개인정보 선택 방법</a>을 확인하세요.</p>
+        </section>
+
+        <section id="save">
+          <h2><span class="number">08</span>일시정지와 저장</h2>
+          <p>다른 앱으로 전환하거나 화면을 잠그면 전투가 일시정지됩니다. 전투 화면이 남아 있다면 <strong>계속하기</strong>를 누르세요. 직접 전투를 끝내려면 일시정지 화면에서 <strong>획득한 보상 받고 홈으로</strong>를 선택하세요.</p>
+          <p>Android가 게임을 종료하면 다음 실행은 홈에서 시작합니다. 마지막으로 저장된 보상은 정산될 수 있지만 전투 장면과 모듈 선택 상태까지 이어지지는 않습니다. <a href="/haengundi/android/support/#save">저장 오류 도움말</a></p>
+        </section>
+        <aside class="notice">
+          <p>Android 정식 출시일은 미정입니다. 이 안내는 무광고 0.1.4를 기준으로 하며, 기존 광고 포함 버전은 별도로 구분합니다.</p>
+          <a class="text-link" href="/haengundi/android/support/">고객지원 보기<svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#arrow"/></svg></a>
+        </aside>
+      </article>
+    </div>
   </main>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="tools">
+        <a class="text-link" href="/#haengundi"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#back"/></svg>앱 안내로 돌아가기</a>
+        <a href="mailto:www.simpleisbest.co.kr@gmail.com">www.simpleisbest.co.kr@gmail.com</a>
+      </div>
+      <a class="text-link" href="#ko">맨 위로<svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#up"/></svg></a>
+    </div>
+  </footer>
+</div>
+
+<div class="edition" lang="en" id="en">
+  <header class="mast">
+    <div class="wrap">
+      <a class="brand" href="/#en"><img src="/assets/images/simple-is-best.svg" width="36" height="36" alt="">Simple is Best</a>
+      <nav class="tools" aria-label="Language and contact">
+        <a class="language" href="#ko" lang="ko"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#globe"/></svg>한국어</a>
+        <a class="action" href="mailto:www.simpleisbest.co.kr@gmail.com?subject=Haengundi%20Android" aria-label="Contact us"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#mail"/></svg><span class="label">Contact us</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <div class="switch-os">
+        <a class="text-link" href="/#en-haengundi"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#back"/></svg>All apps</a>
+        <nav class="platforms" aria-label="Platform">
+          <a href="/haengundi/android/guide/#en" aria-current="page"><span class="platform android"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#android"/></svg>Android</span></a>
+          <span class="platform-pending"><span class="platform ios"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#ios"/></svg>iOS</span> <span>Coming soon</span></span>
+        </nav>
+      </div>
+    </div>
+    <div class="hero">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">Haengundi · Android <span>0.1.4 · Ad-free preview</span></p>
+          <h1 id="en-title">Guide</h1>
+          <p>Dodge meteors, combine modules and learn when your next supply is ready.</p>
+        </div>
+        <img src="/haengundi/logo.svg" width="350" height="270" alt="">
+      </div>
+    </div>
+    <nav class="tabs" aria-label="Resources">
+      <div class="wrap">
+        <a href="/haengundi/android/guide/#en" aria-current="page"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#guide"/></svg>Guide</a>
+        <a href="/haengundi/android/support/#en"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#support"/></svg>Support</a>
+        <a href="/haengundi/android/privacy/#en"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#privacy"/></svg>Privacy policy</a>
+      </div>
+    </nav>
+    <div class="wrap layout">
+      <nav class="contents" aria-label="On this page">
+        <strong>On this page</strong>
+        <a href="#en-start">Start a run</a>
+        <a href="#en-modes">Choose a mode</a>
+        <a href="#en-orbit">Move and dodge</a>
+        <a href="#en-modules">Build an evolution</a>
+        <a href="#en-growth">Keep growing</a>
+        <a href="#en-supplies">Ad-free supplies</a>
+        <a href="#en-ads">Earlier versions with ads</a>
+        <a href="#en-save">Pause and save</a>
+      </nav>
+      <article aria-labelledby="en-title">
+        <div class="summary">
+          <p><strong>Start with Earth Orbit at risk level 0.</strong> Your turrets fire automatically. Move the planet out of danger and collect the crystals that meteors drop. This guide uses the Korean button labels in the Android game.</p>
+        </div>
+        <section id="en-start">
+          <h2><span class="number">01</span>Start a run</h2>
+          <ol>
+            <li>The 0.1.4 preview requires Android 7.0 or later and OpenGL ES 3.0 support. You can play offline without an account.</li>
+            <li>On Home, tap <strong>Mode and region</strong> <span lang="ko">(모드·지역 선택)</span>. Choose Earth Orbit, Endless Defense and risk level 0. Tap <strong>Apply</strong> <span lang="ko">(적용하기)</span>.</li>
+            <li>Tap <strong>Start defense</strong> <span lang="ko">(행성 방어 시작)</span>. In Settings, choose <strong>Touch movement</strong> <span lang="ko">(터치 이동)</span> to tap or drag toward a destination, or <strong>Joystick</strong> <span lang="ko">(조이스틱)</span> to create a control pad where you press.</li>
+          </ol>
+        </section>
+
+        <section id="en-modes">
+          <h2><span class="number">02</span>Choose a mode</h2>
+          <ul>
+            <li><strong>Endless Defense</strong> <span lang="ko">(무한 방어)</span> · Survive as many waves as you can. Start at normal speed. You can switch to 2× or 3× later.</li>
+            <li><strong>Three-minute Survival</strong> <span lang="ko">(3분 생존전)</span> · Stay alive for 180 seconds of battle time. Pausing and picking modules stop the timer. In the last 30 seconds, meteors arrive faster and orbit scores double.</li>
+            <li><strong>Daily Challenge</strong> <span lang="ko">(오늘의 도전)</span> · Clear three boss encounters. The date on your device sets the region, risk and starting evolution. Retry as often as you like. A run in progress keeps its starting conditions past midnight.</li>
+          </ul>
+          <p class="hint">Survival and Daily Challenge run at 1× speed. Older versions may not include these modes.</p>
+        </section>
+
+        <section id="en-orbit">
+          <h2><span class="number">03</span>Move and dodge</h2>
+          <p>Start by watching the path ahead of your planet. Move away from a boss warning line before the attack lands. Once you feel comfortable, try a close pass without colliding. Three swing-by charges trigger a gravity blast.</p>
+          <p>For the golden comet, fly through rings 1 and 2 in order. For a rescue ship, stay nearby until the rescue completes. This restores some health and gives you an escort.</p>
+        </section>
+
+        <section id="en-modules">
+          <h2><span class="number">04</span>Build an evolution</h2>
+          <ol>
+            <li>Move near experience crystals to collect them. When you level up, choose a defense module. The bottom line of a card shows a possible combination.</li>
+            <li>Try <strong>Multi-shot Turret</strong> <span lang="ko">(다연장 터렛)</span> with <strong>Plasma Chain</strong> <span lang="ko">(플라즈마 체인)</span>. Together they unlock <strong>Heart of Thunder</strong> <span lang="ko">(천둥의 심장)</span>, which releases chain lightning as you move.</li>
+            <li>Tap <strong>Pause</strong> <span lang="ko">(일시정지)</span> to review the combination list. Move close to the core left by a defeated boss for another module choice. Combat modules and evolutions last for this run.</li>
+          </ol>
+        </section>
+
+        <section id="en-growth">
+          <h2><span class="number">05</span>Keep growing</h2>
+          <p>On the results screen, choose <strong>Collect rewards and return home</strong> <span lang="ko">(보상 받고 홈으로)</span>. Spend gems on research and equipment. Spend stardust on skins. Equip up to three active items before your next run and tap their slots to use them in battle.</p>
+          <p>Collect mined gems before storage fills. Mining can continue while the game is closed, up to the storage limit. Check missions for rewards. Command League uses simulated opponents on this device.</p>
+        </section>
+
+        <section id="en-supplies">
+          <h2><span class="number">06</span>Ad-free supplies</h2>
+          <p>In the ad-free version, open <strong>Free supplies</strong> <span lang="ko">(무료 보급소)</span> on Home. An available reward is granted when you claim it. Each supply has its own cooldown, saved on your device.</p>
+          <ul>
+            <li><strong>3 min</strong> · Extra module reroll after using the regular rerolls. One extra per selection, up to two per run.</li>
+            <li><strong>5 min</strong> · Emergency recovery restores full health after defeat, once per run.</li>
+            <li><strong>8 min</strong> · Double the gems and stardust from your run and return home.</li>
+            <li><strong>10 min each</strong> · Claim 30 gems or collect double the gems currently stored by mining.</li>
+            <li><strong>15 min</strong> · Open a standard supply chest.</li>
+            <li><strong>20 min each</strong> · Draw a planet, satellite or attack drone skin. Each category has a separate timer.</li>
+          </ul>
+        </section>
+
+        <section id="en-ads">
+          <h2><span class="number">07</span>Earlier versions with ads</h2>
+          <p>If Home shows <strong>Optional supplies with ads</strong> <span lang="ko">(선택 보급 · 광고)</span>, you have a version with ads. A banner may appear at the top of the lobby. Watching a rewarded ad is optional. Choose the regular reward to continue without watching.</p>
+          <p>Rewarded ads share a 15-second wait. The supply timers above apply only to the ad-free version. <a href="/haengundi/android/support/#en-version">Identify your version</a> or <a href="/haengundi/android/privacy/#en-ads">review ad privacy choices</a>.</p>
+        </section>
+
+        <section id="en-save">
+          <h2><span class="number">08</span>Pause and save</h2>
+          <p>When you switch apps or lock your phone, the game pauses. If the battle is still open, tap <strong>Continue</strong> <span lang="ko">(계속하기)</span>. To leave deliberately, pause and choose <strong>Collect earned rewards and return home</strong> <span lang="ko">(획득한 보상 받고 홈으로)</span>.</p>
+          <p>If Android closes the game, it starts at Home next time. A saved checkpoint may recover earned rewards, but the exact battle and module choices cannot be resumed. <a href="/haengundi/android/support/#en-save">Get help with save errors</a>.</p>
+        </section>
+        <aside class="notice">
+          <p>The Android release date has not been set. This page covers the ad-free 0.1.4 preview and identifies earlier builds with ads separately.</p>
+          <a class="text-link" href="/haengundi/android/support/#en">Get support<svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#arrow"/></svg></a>
+        </aside>
+      </article>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="tools">
+        <a class="text-link" href="/#en-haengundi"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#back"/></svg>All apps</a>
+        <a href="mailto:www.simpleisbest.co.kr@gmail.com">www.simpleisbest.co.kr@gmail.com</a>
+      </div>
+      <a class="text-link" href="#en">Back to top<svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#up"/></svg></a>
+    </div>
+  </footer>
+</div>
 </body>
 </html>
