@@ -3,95 +3,312 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>스위치메이트 iOS 고객지원 · SwitchFriend Support</title>
-  <link rel="stylesheet" href="../pages.css">
+  <title>스위치메이트 iOS 고객지원 · SwitchFriend Support | Simple is Best</title>
+  <meta name="description" content="연결이 끊기거나 조명이 예상대로 작동하지 않을 때 확인할 사항과 문의 방법을 안내합니다.">
+  <link rel="canonical" href="https://wwwsimpleisbestcokr.github.io/switchmate/ios/support/">
+  <link rel="icon" href="/assets/images/simple-is-best.svg">
+  <link rel="stylesheet" href="/assets/css/common.css">
+  <link rel="stylesheet" href="/assets/css/pages.css">
 </head>
-<body>
-<main>
-  <header id="top">
-    <strong class="brand">Simple is Best · SwitchFriend for iOS</strong>
-    <h1>스위치메이트 iOS 고객지원</h1>
-    <p>스위치메이트(SwitchFriend)는 가까운 SWITCHER_M의 버튼을 Bluetooth로 조작하는 리모컨입니다. <strong>iOS 16 이상 iPhone 전용</strong>이며 1구·2구 스위처 본체가 필요합니다.</p>
-    <nav class="box" aria-label="도움말 바로가기">
-      <a href="#connect">처음 연결</a><a href="#errors">연결 오류</a><a href="#settings">기기 설정</a>
-      <a href="#timers">예약과 취침 모드</a><a href="#widgets">위젯</a><a href="#delete">기기 삭제</a>
-      <a href="#faq">자주 묻는 질문</a><a href="#contact">오류 문의</a><a href="../privacy/">개인정보처리방침</a>
-    </nav>
+<body class="document support" id="top">
+<div class="edition" lang="ko" id="ko">
+  <header class="mast">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/images/simple-is-best.svg" width="36" height="36" alt="">Simple is Best</a>
+      <nav class="tools" aria-label="언어 및 문의">
+        <a class="language" href="#en" lang="en"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#globe"/></svg>English</a>
+        <a class="action" href="mailto:www.simpleisbest.co.kr@gmail.com?subject=SwitchFriend%20iOS%201.6.0" aria-label="개발자 문의"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#mail"/></svg><span class="label">개발자 문의</span></a>
+      </nav>
+    </div>
   </header>
+  <main>
+    <div class="wrap">
+      <div class="switch-os">
+        <a class="text-link" href="/#switchmate"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#back"/></svg>앱 안내</a>
+        <nav class="platforms" aria-label="플랫폼 선택">
+          <a href="/switchmate/android/support/"><span class="platform android"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#android"/></svg>Android</span></a>
+          <a href="/switchmate/ios/support/" aria-current="page"><span class="platform ios"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#ios"/></svg>iOS</span></a>
+        </nav>
+      </div>
+    </div>
+    <div class="hero">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">스위치메이트 · iOS <span>1.6.0 출시 준비 중</span></p>
+          <h1 id="ko-title">고객지원</h1>
+          <p>연결이 끊기거나 조명이 예상대로 작동하지 않을 때 확인할 사항과 문의 방법을 안내합니다.</p>
+          <a class="action" href="#contact"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#mail"/></svg>문의 방법 보기</a>
+        </div>
+        <img src="/switchmate/logo.svg" width="320" height="270" alt="">
+      </div>
+    </div>
+    <nav class="tabs" aria-label="문서 선택">
+      <div class="wrap">
+        <a href="/switchmate/ios/guide/"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#guide"/></svg>사용 가이드</a>
+        <a href="/switchmate/ios/support/" aria-current="page"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#support"/></svg>고객지원</a>
+        <a href="/switchmate/ios/privacy/"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#privacy"/></svg>개인정보처리방침</a>
+      </div>
+    </nav>
+    <div class="wrap layout">
+      <nav class="contents" aria-label="이 페이지의 목차">
+        <strong>목차</strong>
+        <a href="#connect">처음 연결할 때</a>
+        <a href="#errors">검색되지 않거나 연결이 끊길 때</a>
+        <a href="#settings">스위치 방향과 배터리</a>
+        <a href="#timers">예약과 타이머</a>
+        <a href="#widgets">위젯이 작동하지 않을 때</a>
+        <a href="#delete">기기를 삭제하기 전에</a>
+        <a href="#faq">자주 묻는 질문</a>
+        <a href="#contact">오류 문의와 진단 정보</a>
+      </nav>
+      <article aria-labelledby="ko-title">
+        <div class="summary">
+          <p><strong>응답이 없다면 먼저 조명을 확인하세요.</strong></p>
+          <p>응답을 받지 못해도 스위처가 이미 움직였을 수 있습니다. 선택한 방과 실제 조명 상태를 확인하고 필요한 스위치만 다시 눌러 주세요.</p>
+        </div>
+        <section id="connect">
+          <h2>처음 연결할 때</h2>
+          <p>본체가 SWITCHER_M 1구 또는 2구인지 확인하세요. iOS 16 이상 iPhone에서 사용할 수 있습니다. 회원가입이나 별도 페어링은 필요 없습니다. <a href="/switchmate/ios/guide/#connect">처음 연결하고 방 등록하기</a>를 따라 해 보세요.</p>
+        </section>
 
-  <h2 id="connect">처음 연결하기</h2>
-  <ol>
-    <li>스위처 전원을 켜고 iPhone을 가까이 둡니다. iPhone 설정에서 Bluetooth를 켠 뒤 앱을 열고 Bluetooth 접근을 허용하세요. iPhone 설정에서 따로 페어링할 필요는 없습니다.</li>
-    <li>자동 검색이 시작되지 않으면 홈에서 <strong>주변 스위치 기기 자동 검색</strong>을 누르세요. 첫 등록 때 후보가 한 대면 앱이 자동으로 호환성을 확인합니다. 여러 대가 보이거나 이미 등록한 방이 있으면 원하는 기기의 <strong>확인 후 연결</strong>을 누르세요.</li>
-    <li>등록되면 하단 <strong>설정 → 스위치 종류 (1구 / 2구)</strong>에서 본체와 맞는 종류를 고르세요. 홈에서 해(ON)와 달(OFF)을 눌러 실제 조명이 맞게 작동하는지 확인하세요.</li>
-    <li>설정 → <strong>이름 수정</strong>에서 공간과 스위치 이름을 지정하세요. 다른 방은 설정 → <strong>기기 관리 · 상세</strong>에서 추가 검색하고, 사용할 방의 <strong>선택</strong>을 누르세요.</li>
-  </ol>
+        <section id="errors">
+          <h2>검색되지 않거나 연결이 끊길 때</h2>
+          <ol>
+            <li><strong>설정 → 문제 해결 · FAQ → 실시간 연결 환경 점검</strong>에서 새로고침을 눌러 전원, 앱 권한과 최근 스캔 기록을 확인하세요. 권한을 거부했다면 ‘앱 권한 설정 열기’ 또는 iPhone 설정 → 개인정보 보호 및 보안 → Bluetooth에서 스위치메이트를 허용하세요.</li>
+            <li><strong>검색 결과가 0대라면</strong> 본체에 충전 케이블을 연결해 LED를 확인한 뒤 5m 이내에서 ‘지금 스위치 기기 검색’을 누르세요. 기기 관리에서 ‘연결된 기기 확인’도 시도해 보세요.</li>
+            <li><strong>이름이 다르게 보이면</strong> 기기 관리 → 주변 모든 BLE에서 본인 기기의 ‘확인 후 연결’을 누르세요. 주변의 다른 제품도 보일 수 있으며 스위처 제어 기능이 확인된 기기만 등록됩니다.</li>
+            <li><strong>등록 후 응답이 없다면</strong> 선택한 방을 확인하고 본체 가까이에서 진행 중인 작업이 끝날 때까지 기다리세요. 기기 관리에서 사용 중인 방의 ‘동기화’를 누른 뒤 다시 제어하세요. 계속 실패하면 <a href="#contact">진단 정보와 함께 문의</a>해 주세요.</li>
+          </ol>
+        </section>
 
-  <h2 id="errors">검색되지 않거나 연결이 끊길 때</h2>
-  <ol>
-    <li><strong>설정 → 문제 해결 · FAQ → 실시간 연결 환경 점검</strong>에서 새로고침을 눌러 전원, 앱 권한과 최근 스캔 기록을 확인하세요. 권한을 거부했다면 ‘앱 권한 설정 열기’ 또는 iPhone 설정 → 개인정보 보호 및 보안 → Bluetooth에서 스위치메이트를 허용하세요.</li>
-    <li><strong>검색 결과가 0대라면</strong> 본체에 충전 케이블을 연결해 LED를 확인한 뒤 5m 이내에서 ‘지금 스위치 기기 검색’을 누르세요. 기기 관리에서 ‘연결된 기기 확인’도 시도해 보세요.</li>
-    <li><strong>이름이 다르게 보이면</strong> 기기 관리 → 주변 모든 BLE에서 본인 기기의 ‘확인 후 연결’을 누르세요. 주변의 다른 제품도 보일 수 있으며 스위처 제어 기능이 확인된 기기만 등록됩니다.</li>
-    <li><strong>등록 후 응답이 없다면</strong> 선택한 방을 확인하고 본체 가까이에서 진행 중인 작업이 끝날 때까지 기다리세요. 기기 관리에서 사용 중인 방의 ‘동기화’를 누른 뒤 다시 제어하세요. 계속 실패하면 <a href="#contact">진단 정보와 함께 문의</a>해 주세요.</li>
-  </ol>
+        <section id="settings">
+          <h2>스위치 방향과 배터리</h2>
+          <details>
+            <summary>다른 조명이 켜지거나 켜기와 끄기가 반대예요.</summary>
+            <p>선택한 방, 1구·2구 설정, 방향 반전과 2구 위아래 순서를 확인하세요. 조명이 덜 눌리면 <a href="/switchmate/ios/guide/#settings">손가락 길이 조정 방법</a>을 확인하세요.</p>
+          </details>
+          <details>
+            <summary>배터리 잔량이 갱신되지 않아요.</summary>
+            <p>본체 가까이에서 배터리 표시를 누르고 마지막으로 확인한 시각을 살펴보세요. 조회에 실패하면 본체를 충전하고 다시 동기화하세요.</p>
+          </details>
+        </section>
 
-  <h2 id="settings">기기 설정과 상태 확인</h2>
-  <ul>
-    <li>켜기와 끄기가 반대라면 설정에서 <strong>ON / OFF 좌우 방향 반전</strong>을 켜세요. 2구의 조명 위치가 바뀌었다면 <strong>2구 위/아래 스위치 순서 바꾸기</strong>를 켜세요. 변경으로 대상이나 방향이 달라진 타이머는 취소될 수 있으니 예약 화면을 확인하세요.</li>
-    <li>벽 스위치가 덜 눌리거나 본체가 들뜨면 하단 <strong>손가락 길이</strong>에서 1단계(짧게), 2단계(보통), 3단계(길게) 중 하나를 누르세요. 즉시 시험 작동하므로 움직이는 부분에서 손을 떼고 ‘저장됨’이 나타날 때까지 방을 바꾸지 마세요.</li>
-    <li>상단 배터리 표시를 누르면 상태를 다시 읽습니다. 설정 → 기기 관리 · 상세 → <strong>제품 정보</strong>에서 펌웨어 버전을 확인하세요. 미확인으로 표시되면 해당 방을 선택하고 동기화하세요.</li>
-  </ul>
+        <section id="timers">
+          <h2>예약과 타이머</h2>
+          <details>
+            <summary>타이머가 끝났는데 불이 꺼지지 않았어요.</summary>
+            <p>iPhone이 가까이 있고 앱이 화면에 열려 있어야 합니다. 화면을 잠그거나 다른 앱을 쓰는 동안 만료되면 이후에도 실행되지 않습니다. 휴대폰 없이 작동하려면 <a href="/switchmate/ios/guide/#schedule">본체 반복 예약</a>을 이용하세요.</p>
+          </details>
+          <details>
+            <summary>반복 예약이 다른 시간에 실행돼요.</summary>
+            <p>본체 가까이에서 예약을 다시 불러오세요. 반복 요일, 대상 스위치, 켜기·끄기, 활성화 상태와 본체 시계를 확인하세요. 다른 휴대폰에서 수정했다면 최신 목록을 먼저 확인하세요.</p>
+          </details>
+          <details>
+            <summary>취침 모드가 중간에 멈췄어요.</summary>
+            <p>앱을 열어 둔 상태에서 대상 방과 연결 거리를 확인하세요. 실제로 켜져 있는 조명만 다시 조작하세요.</p>
+          </details>
+        </section>
 
-  <h2 id="timers">예약과 취침 모드</h2>
-  <div class="box"><strong>iPhone 없이도 조명이 켜지거나 꺼져야 하나요?</strong>
-    <p>본체에 저장하는 ‘기기 내장 요일별 예약’을 사용하세요. 카운트다운은 종료 시각에 iPhone이 가까이 있고 앱이 화면에 열려 있어야 합니다.</p>
-  </div>
-  <h3>요일별 반복 예약</h3>
-  <ol>
-    <li>방을 선택하고 <strong>예약 → 기기 내장 요일별 예약 → 불러오기</strong>로 본체 목록을 확인하세요.</li>
-    <li><strong>+ 예약 추가</strong>를 누르고 시간, 반복 요일 한 개 이상, 대상 스위치와 켜기·끄기를 선택합니다. ‘예약 활성화’를 확인하고 <strong>기기에 저장</strong>을 누르세요.</li>
-    <li>예약을 눌러 수정하거나 ‘복제’로 비슷한 예약을 만드세요. 비활성 예약까지 본체당 최대 10개입니다. 반대 동작이 겹친다는 안내가 나오면 요일과 시간을 조정하세요. 저장 결과가 불분명하면 다시 불러와 확인하세요.</li>
-  </ol>
-  <h3>기기별 카운트다운</h3>
-  <p>예약 → 카운트다운 타이머에서 10분, 30분, 1시간 또는 직접 입력(1~720분)을 고르고 실행할 동작을 선택한 뒤 <strong>타이머 시작</strong>을 누르세요. 방마다 하나씩 설정할 수 있습니다. 같은 방에 새로 설정하면 교체 여부를 묻습니다. 방을 바꿔도 기존 타이머는 유지되며 예약 화면에서 각 방의 ‘취소’를 누를 수 있습니다.</p>
-  <p>화면 잠금 중이거나 다른 앱을 쓰는 동안 만료되면 나중에도 실행되지 않습니다. 앱을 종료하면 모든 카운트다운이 취소됩니다.</p>
-  <h3>원터치 취침 모드</h3>
-  <p><strong>홈 → 방 선택</strong>에서 조명을 끌 방을 골라 저장하세요. 이후 홈에서 <strong>취침 모드</strong>를 한 번 누르면 선택한 방의 조명을 차례로 끕니다. 완료될 때까지 앱을 열어 두고 실패한 방과 스위치가 있는지 확인하세요. 화면을 잠그거나 앱을 벗어나면 남은 작업이 중단되며 기존 타이머와 본체 예약은 유지됩니다.</p>
+        <section id="widgets">
+          <h2>위젯이 작동하지 않을 때</h2>
+          <p>iOS 16에서는 위젯을 누르면 앱이 열립니다. iOS 17 이상에서는 위젯 편집에서 방을 다시 선택하세요. 휴대폰을 바꾸거나 같은 이름으로 기기를 다시 등록해도 이전 버튼은 작동하지 않을 수 있습니다.</p>
+          <p><a href="/switchmate/ios/guide/#widgets">위젯 설정 방법 보기</a></p>
+        </section>
 
-  <h2 id="widgets">홈 화면 위젯 추가와 방 고정</h2>
-  <p>앱에서 먼저 기기를 등록하세요. iPhone 홈 화면의 빈 곳을 길게 누른 뒤 ‘편집 → 위젯 추가’ 또는 ‘+’를 누릅니다. ‘스위치메이트’를 검색하고 소형 또는 중형을 골라 위젯을 추가하세요.</p>
-  <ul>
-    <li><strong>iOS 16</strong>에서는 위젯을 눌러 앱을 열고 앱 안에서 제어합니다.</li>
-    <li><strong>iOS 17 이상</strong>에서는 위젯 버튼으로 개별 스위치를 제어합니다. 2구의 중형 위젯에는 전체 켜기·끄기도 있습니다. 특정 방을 고정하려면 위젯을 길게 눌러 <strong>위젯 편집 → 표시할 방</strong>에서 방을 고르세요. 제목을 누르면 해당 방이 앱에서 열립니다. 선택을 연동하려면 ‘앱에서 선택한 방’을 고르세요.</li>
-  </ul>
+        <section id="delete">
+          <h2>기기를 삭제하기 전에</h2>
+          <p>등록을 삭제해도 본체에 남은 예약은 계속 작동합니다. 예약까지 지우려면 등록을 삭제하기 전에 본체에서 불러와 삭제하세요. <a href="/switchmate/ios/guide/#delete">등록과 예약 삭제 방법</a>을 확인하세요.</p>
+        </section>
 
-  <h2 id="delete">기기 삭제와 데이터 관리</h2>
-  <p><strong>본체 예약도 지우려면 먼저</strong> 예약 → 불러오기에서 각 예약의 ‘삭제’를 누르고 목록을 다시 확인하세요. 등록을 지워도 본체에 남은 예약은 계속 실행됩니다.</p>
-  <p>설정 → 기기 관리 · 상세에서 해당 기기의 ‘삭제’를 확인하면 그 방의 등록 정보와 예약 사본이 삭제되고 타이머가 취소됩니다. 다른 방은 유지됩니다. 앱 삭제, 백업과 이전 범위는 <a href="../privacy/#ko">개인정보처리방침</a>에서 확인하세요.</p>
+        <section id="faq">
+          <h2>자주 묻는 질문</h2>
+          <details>
+            <summary>집 밖에서도 인터넷으로 제어할 수 있나요?</summary>
+            <p>가까운 거리에서 블루투스로 제어합니다. 인터넷을 통한 원격 제어는 지원하지 않습니다. 하단 배너 광고와 동의 관리에는 인터넷을 사용합니다.</p>
+          </details>
+          <details>
+            <summary>명령이 성공하면 실제 조명도 바뀌었나요?</summary>
+            <p>표시되는 결과는 기기와의 통신 결과입니다. 실제 조명은 직접 확인하세요. 본체만 움직이면 방향과 손가락 길이를 조정해 보세요.</p>
+          </details>
+        </section>
 
-  <h2 id="faq">자주 묻는 질문</h2>
-  <h3>인터넷이나 기존 아이오 앱이 필요한가요?</h3>
-  <p>회원가입이나 기존 앱 없이 Bluetooth 통신 범위에서 제어합니다. 집 밖에서 인터넷으로 원격 제어할 수는 없습니다. 하단 광고와 동의 관리에는 인터넷을 사용합니다.</p>
-  <h3>iPhone을 바꾼 뒤 위젯이 작동하지 않아요.</h3>
-  <p>앱에서 해당 방을 선택해 직접 제어해 보세요. 연결되지 않으면 다시 검색해 등록하고, iOS 17 이상에서는 위젯을 편집해 방을 다시 지정하세요. 같은 이름으로 재등록해도 이전 버튼은 작동하지 않을 수 있습니다.</p>
-  <h3>위젯에 성공으로 표시되면 실제로 불이 꺼졌나요?</h3>
-  <p>위젯은 명령 처리 결과를 잠시 표시합니다. 실제 조명 상태는 직접 확인하세요. 본체가 움직여도 불이 바뀌지 않으면 <a href="#settings">방향과 손가락 길이</a>를 확인하세요.</p>
+        <section id="contact">
+          <h2>오류 문의와 진단 정보</h2>
+          <p>Simple is Best의 <a href="mailto:www.simpleisbest.co.kr@gmail.com">www.simpleisbest.co.kr@gmail.com</a>으로 기기 종류, iOS와 앱 버전, 1구·2구 구분, 시도한 순서와 오류 문구를 알려 주세요. 진단 자료는 선택 사항입니다.</p>
+          <ol>
+            <li>오류가 난 직후 <strong>설정 → 문제 해결 · FAQ → 진단 정보 복사</strong>를 누르세요. 통신 내역만 필요하면 인앱 BLE 진단 로그에서 로그 복사를 누르세요.</li>
+            <li>미리보기에서 이름 포함 여부를 확인하고 <strong>확인한 내용 복사</strong>를 누르세요. 개발자에게 자동 전송되지 않습니다.</li>
+            <li>메일에 붙여 넣고 이름과 기기 식별 정보 등 불필요한 내용을 지운 뒤 보내세요. 앱의 로그는 로그 지우기로 삭제할 수 있습니다.</li>
+          </ol>
+          <p>회신 주소와 문의 내용, 첨부파일은 답변에 사용하고 답변 완료 후 30일 이내에 삭제합니다. 메일 앱이 열리지 않으면 위 주소를 복사해 사용하세요.</p>
+          <a class="action" href="mailto:www.simpleisbest.co.kr@gmail.com?subject=SwitchFriend%20iOS%201.6.0"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#mail"/></svg>이메일 문의</a>
+        </section>
+        <aside class="notice">
+          <p>스위치메이트(SwitchFriend)는 단종된 SWITCHER_M을 위한 비공식 호환 앱입니다. 개발자 Simple is Best는 구 제조사 ㈜아이오와 무관합니다.</p>
+          <a class="text-link" href="/switchmate/ios/guide/">사용 가이드 보기<svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#arrow"/></svg></a>
+        </aside>
+      </article>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="tools">
+        <a class="text-link" href="/#switchmate"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#back"/></svg>앱 안내로 돌아가기</a>
+        <a href="mailto:www.simpleisbest.co.kr@gmail.com">www.simpleisbest.co.kr@gmail.com</a>
+      </div>
+      <a class="text-link" href="#ko">맨 위로<svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#up"/></svg></a>
+    </div>
+  </footer>
+</div>
 
-  <h2 id="contact">오류 문의와 진단 정보 복사</h2>
-  <p>문제가 발생한 방의 1구·2구 구분, iPhone 기종, iOS와 앱 버전, 시도한 순서와 오류 문구를 알려 주세요. 진단 자료는 선택 사항입니다.</p>
-  <ol>
-    <li>오류가 난 직후 <strong>설정 → 문제 해결 · FAQ → 진단 정보 복사</strong>를 누르세요. 통신 내역만 필요하면 ‘인앱 BLE 진단 로그’에서 ‘로그 복사’를 누르세요.</li>
-    <li>미리보기에서 이름 포함 여부를 확인하고 <strong>확인한 내용 복사</strong>를 누르세요. 자동으로 전송되지 않습니다.</li>
-    <li>메일에 붙여 넣고 불필요한 이름과 식별 정보를 지운 뒤 보내 주세요. 앱에 표시된 로그는 ‘로그 지우기’로 삭제할 수 있습니다.</li>
-  </ol>
-  <div class="box">
-    <strong>Simple is Best</strong><br>
-    <a href="mailto:www.simpleisbest.co.kr@gmail.com">www.simpleisbest.co.kr@gmail.com</a>
-    <p><a class="mail" href="mailto:www.simpleisbest.co.kr@gmail.com?subject=SwitchFriend%20iOS">메일 보내기</a></p>
-    <p>메일 앱이 열리지 않으면 위 주소를 복사해 사용하세요. 문의 이메일과 첨부파일은 답변 완료 후 30일 이내 삭제합니다.</p>
-  </div>
-  <p>스위치메이트는 단종된 SWITCHER_M을 위한 비공식 호환 앱으로 구 제조사 (주)아이오와 무관합니다.</p>
-</main>
-<footer><a href="#top">맨 위로</a><a href="../privacy/">iOS 개인정보처리방침</a><a href="../../../#switchmate">스위치메이트 앱 안내</a></footer>
+<div class="edition" lang="en" id="en">
+  <header class="mast">
+    <div class="wrap">
+      <a class="brand" href="/#en"><img src="/assets/images/simple-is-best.svg" width="36" height="36" alt="">Simple is Best</a>
+      <nav class="tools" aria-label="Language and contact">
+        <a class="language" href="#ko" lang="ko"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#globe"/></svg>한국어</a>
+        <a class="action" href="mailto:www.simpleisbest.co.kr@gmail.com?subject=SwitchFriend%20iOS%201.6.0" aria-label="Contact us"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#mail"/></svg><span class="label">Contact us</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <div class="switch-os">
+        <a class="text-link" href="/#en-switchmate"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#back"/></svg>All apps</a>
+        <nav class="platforms" aria-label="Platform">
+          <a href="/switchmate/android/support/#en"><span class="platform android"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#android"/></svg>Android</span></a>
+          <a href="/switchmate/ios/support/#en" aria-current="page"><span class="platform ios"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#ios"/></svg>iOS</span></a>
+        </nav>
+      </div>
+    </div>
+    <div class="hero">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow">SwitchFriend · iOS <span>1.6.0 · Coming soon</span></p>
+          <h1 id="en-title">Support</h1>
+          <p>Troubleshoot connection problems, check your lighting controls or contact us.</p>
+          <a class="action" href="#en-contact"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#mail"/></svg>Contact support</a>
+        </div>
+        <img src="/switchmate/logo.svg" width="320" height="270" alt="">
+      </div>
+    </div>
+    <nav class="tabs" aria-label="Resources">
+      <div class="wrap">
+        <a href="/switchmate/ios/guide/#en"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#guide"/></svg>Guide</a>
+        <a href="/switchmate/ios/support/#en" aria-current="page"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#support"/></svg>Support</a>
+        <a href="/switchmate/ios/privacy/#en"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#privacy"/></svg>Privacy policy</a>
+      </div>
+    </nav>
+    <div class="wrap layout">
+      <nav class="contents" aria-label="On this page">
+        <strong>On this page</strong>
+        <a href="#en-connect">First connection</a>
+        <a href="#en-errors">No results or lost connection</a>
+        <a href="#en-settings">Direction and battery</a>
+        <a href="#en-timers">Schedules and timers</a>
+        <a href="#en-widgets">Home Screen controls</a>
+        <a href="#en-delete">Removing a switch</a>
+        <a href="#en-faq">Common questions</a>
+        <a href="#en-contact">Contact Simple is Best</a>
+      </nav>
+      <article aria-labelledby="en-title">
+        <div class="summary">
+          <p><strong>Check the light before trying again</strong></p>
+          <p>The switch may have moved even if the app received no response. Make sure you have the right room and retry only the affected button.</p>
+        </div>
+        <section id="en-connect">
+          <h2>First connection</h2>
+          <p>Check for a SWITCHER_M with one or two buttons. Use an iPhone running iOS 16 or later. No account is needed. <a href="/switchmate/ios/guide/#en-connect">Follow the connection guide</a>.</p>
+        </section>
+
+        <section id="en-errors">
+          <h2>No results or lost connection</h2>
+          <ol>
+            <li>Turn on Bluetooth and move close to the switch. Check its power and battery. Close other apps or disconnect other phones that may be using the switch.</li>
+            <li>Check Settings → Privacy & Security → Bluetooth on your iPhone. Allow access for 스위치메이트.</li>
+            <li>In the app, open 설정 → 문제 해결 · FAQ and review the connection check. Retry the scan. Advanced scanning lists other Bluetooth devices too. Only select your own device.</li>
+            <li>For a registered switch, confirm the selected room, wait for the current action to finish, then synchronize the device in Settings and retry.</li>
+          </ol>
+        </section>
+
+        <section id="en-settings">
+          <h2>Direction and battery</h2>
+          <details>
+            <summary>The wrong light turns on.</summary>
+            <p>Check the selected room, the one- or two-button setting, direction and button order. If the arm misses the wall switch, <a href="/switchmate/ios/guide/#en-settings">adjust the stroke length</a>.</p>
+          </details>
+          <details>
+            <summary>The battery reading looks old.</summary>
+            <p>Tap the battery indicator near the switch and check the reading time. If it fails, recharge the switch and sync again.</p>
+          </details>
+        </section>
+
+        <section id="en-timers">
+          <h2>Schedules and timers</h2>
+          <details>
+            <summary>Why did a timer not run?</summary>
+            <p>Keep the app active and your iPhone within Bluetooth range. A countdown that ends while the screen is locked or another app is active is skipped. For hands-free routines use <a href="/switchmate/ios/guide/#en-schedule">a repeating schedule</a>.</p>
+          </details>
+          <details>
+            <summary>A schedule runs at the wrong time.</summary>
+            <p>Reload the schedules while nearby. Check the selected weekdays, action, button, enabled status and device clock. Confirm any changes made from another phone before saving.</p>
+          </details>
+          <details>
+            <summary>Bedtime stopped midway.</summary>
+            <p>Keep the app open. Check the selected rooms, move within range and retry only the lights that are still on.</p>
+          </details>
+        </section>
+
+        <section id="en-widgets">
+          <h2>Home Screen controls</h2>
+          <p>On iOS 16 the widget opens the app. On iOS 17 or later, reselect the room in Edit Widget after replacing your phone or re-registering a device.</p>
+          <p><a href="/switchmate/ios/guide/#en-widgets">See widget setup</a>.</p>
+        </section>
+
+        <section id="en-delete">
+          <h2>Removing a switch</h2>
+          <p>Removing a switch from the app leaves schedules on the device. Load and delete the schedules first. <a href="/switchmate/ios/guide/#en-delete">See removal steps</a>.</p>
+        </section>
+
+        <section id="en-faq">
+          <h2>Common questions</h2>
+          <details>
+            <summary>Can I control lights over the internet?</summary>
+            <p>Control uses nearby Bluetooth only. The bottom banner and consent management use the internet.</p>
+          </details>
+          <details>
+            <summary>Does a successful command confirm the light is on?</summary>
+            <p>A command result tells you about communication with the device. Check the physical light to confirm its state.</p>
+          </details>
+        </section>
+
+        <section id="en-contact">
+          <h2>Contact Simple is Best</h2>
+          <p>Email <a href="mailto:www.simpleisbest.co.kr@gmail.com">www.simpleisbest.co.kr@gmail.com</a> with your phone model, iOS and app versions, switch type, steps and exact error message. Reports are optional.</p>
+          <ol>
+            <li>In the app, open 설정 → 문제 해결 · FAQ → 진단 정보 복사.</li>
+            <li>Preview the report and leave names out unless needed. Tap 확인한 내용 복사. The app does not send it automatically.</li>
+            <li>Paste it into your message and remove device identifiers, personal names and private details.</li>
+          </ol>
+          <p>We use your address, message and attachments to respond and delete them within 30 days after the final reply. If your email app does not open, copy the address above.</p>
+          <a class="action" href="mailto:www.simpleisbest.co.kr@gmail.com?subject=SwitchFriend%20iOS%201.6.0"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#mail"/></svg>Email support</a>
+        </section>
+        <aside class="notice">
+          <p>SwitchFriend is an unofficial remote for the discontinued SWITCHER_M. Simple is Best is independent of the former manufacturer, I/O (㈜아이오).</p>
+          <a class="text-link" href="/switchmate/ios/guide/#en">Read the guide<svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#arrow"/></svg></a>
+        </aside>
+      </article>
+    </div>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <div class="tools">
+        <a class="text-link" href="/#en-switchmate"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#back"/></svg>All apps</a>
+        <a href="mailto:www.simpleisbest.co.kr@gmail.com">www.simpleisbest.co.kr@gmail.com</a>
+      </div>
+      <a class="text-link" href="#en">Back to top<svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#up"/></svg></a>
+    </div>
+  </footer>
+</div>
 </body>
 </html>

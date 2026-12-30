@@ -6,42 +6,37 @@
 - GitHub Pages로 배포합니다. HTML, CSS, SVG와 필요한 최소한의 JavaScript를 사용하며 별도 빌드 과정은 없습니다.
 - 문의는 [www.simpleisbest.co.kr@gmail.com](mailto:www.simpleisbest.co.kr@gmail.com)으로 보내 주세요.
 
-## Android 앱과 공식 페이지
+## 앱과 문서 운영
 
-| 앱 | 소개 | Android 개인정보처리방침 | 사용 가이드·고객지원 |
-| --- | --- | --- | --- |
-| 스위치메이트 (SwitchMate) | 블루투스 스마트 스위치 호환 리모컨 | [개인정보처리방침](https://wwwsimpleisbestcokr.github.io/switchmate/android/privacy/) | [Android 가이드](https://wwwsimpleisbestcokr.github.io/switchmate/android/guide/) |
-| 한주갈피 (Weekly Steps) | 주간 목표 및 할 일 관리 | [개인정보처리방침](https://wwwsimpleisbestcokr.github.io/weekly-steps/android/privacy/) | — |
-| 행운디 (Haengundi) | 행성 운석 디펜스 게임 | [개인정보처리방침](https://wwwsimpleisbestcokr.github.io/haengundi/android/privacy/) | — |
-| 집카이브 (JipKive) · 공개 준비 | 개인 서버의 사진·파일 관리와 그룹별 사진 공유 | [개인정보처리방침 원본](jipkive/android/privacy/index.html) | [고객지원 원본](jipkive/android/support/index.html) |
+현재 스위치메이트 Android만 출시되었습니다. 첫 출시일은 2026-11-06입니다. 다른 앱과 플랫폼의 출시일은 미정이며, 이미 게시한 개인정보처리방침의 시행일은 유지합니다. 문의 이메일과 첨부파일은 답변 완료 후 30일 이내에 삭제합니다.
 
-스위치메이트, 한주갈피, 행운디의 개인정보처리방침 주소는 Google Play Console과 기존 앱에서 사용하므로 유지합니다. 행운디는 같은 정책 페이지에서 무광고 버전과 광고 포함 버전의 안내를 구분합니다.
+| 앱 | Android 문서 | iOS 문서 |
+| --- | --- | --- |
+| 스위치메이트 · 1.6.0 안내 | [가이드](switchmate/android/guide/index.html) · [고객지원](switchmate/android/support/index.html) · [방침](switchmate/android/privacy/index.html) | [가이드](switchmate/ios/guide/index.html) · [고객지원](switchmate/ios/support/index.html) · [방침](switchmate/ios/privacy/index.html) |
+| 한주갈피 · 1.0.0 준비 | [기존 방침](weekly-steps/android/privacy/index.html) | 준비 중 |
+| 행운디 | [무광고·광고 포함 버전 방침](haengundi/android/privacy/index.html) | 준비 중 |
+| 집카이브 | [고객지원](jipkive/android/support/index.html) · [기존 방침](jipkive/android/privacy/index.html) | 준비 중 |
 
-## 집카이브 (JipKive) Android 공개 준비
+- 각 앱은 Android·iOS별 `guide`, `support`, `privacy` 경로를 갖습니다. 아직 작성 전인 14개 경로에는 한·영 준비 안내만 표시합니다. 홈에서는 실제 본문이 있는 문서만 연결합니다. 준비 페이지의 검색 색인 제외 설정은 접근을 제한하지 않습니다.
+- 스위치메이트의 Android 영문명은 SwitchMate, iOS 영문명은 SwitchFriend입니다. 두 플랫폼 모두 `switchmate/`를 사용합니다. 문서와 홈의 `#ko`, `#en`으로 언어를 선택합니다.
+- 집카이브는 관리자가 발급한 계정과 호환 서버가 필요합니다. 기존 문서를 최신 자동 업로드와 그룹 공유 동작에 맞추는 작업이 남았습니다. 서버 보관 및 계정 삭제 절차는 서버 운영자에게 확인합니다.
+- [디자인 기준](docs/DESIGN_SYSTEM.md) · [앱별 출시 현황](docs/APP_STATUS.md) · [개인정보 처리 대조표](docs/PRIVACY_MATRIX.md) · [출시 점검](docs/RELEASE_CHECKLIST.md)
 
-호환되는 개인 서버 주소와 관리자가 발급한 계정이 필요합니다. 계정 삭제 절차와 백업 보관 기간은 각 서버 운영자가 정합니다. 앱 지원과 개인정보 문의는 사이트 공용 이메일로 받고, 문의 메일과 첨부파일은 답변 완료 후 30일 이내에 삭제합니다.
+## 로컬 미리보기
 
-| 용도 | 게시 예정 주소 |
-| --- | --- |
-| Google Play 지원 웹사이트 | `https://wwwsimpleisbestcokr.github.io/jipkive/android/support/` |
-| Google Play 및 앱 내 개인정보처리방침 | `https://wwwsimpleisbestcokr.github.io/jipkive/android/privacy/` |
-
-두 페이지는 한국어가 기본이며 `#en`으로 영문 본문에 바로 연결할 수 있습니다. 홈페이지의 앱 카드 앵커는 `/#jipkive`입니다.
-
-- 새 안내는 게시 권한이 있는 그룹을 하나 이상 선택하는 Android 버전을 기준으로 합니다. 확인한 0.1.0 (1)에는 그룹 선택 기능이 없습니다. 게시 전 대상 빌드와 서버에서 공유 대상 선택, 갱신 시 대상 교체, 공유 해제를 확인합니다.
-- 게시 승인 후 홈페이지 카드와 두 페이지를 함께 배포합니다. 비공개 테스트 중에는 설치 링크를 제공하지 않습니다.
+저장소 루트에서 `python -m http.server 8080 --bind 127.0.0.1`을 실행하고 [홈페이지](http://127.0.0.1:8080/)를 엽니다. 웹 루트 기준 링크와 SVG 아이콘을 확인할 수 있습니다. 배포에는 서버 프로그램이나 빌드 과정이 필요 없습니다.
 
 ## 스위치메이트 iOS 첫 출시 준비
 
-Android 영문명은 SwitchMate, iOS 영문명은 SwitchFriend입니다. 두 플랫폼 모두 기존 `switchmate/` 경로를 사용합니다. 홈페이지에는 iOS 안내 페이지만 연결하며 App Store 다운로드 링크는 출시 후 확인합니다.
+App Store 다운로드 링크는 실제 출시 후 확인합니다.
 
-| App Store Connect 항목 | 게시 예정 주소 |
+| App Store Connect 항목 | 문서 주소 |
 | --- | --- |
 | 개인정보 처리방침 URL | https://wwwsimpleisbestcokr.github.io/switchmate/ios/privacy/ |
 | 지원 URL | https://wwwsimpleisbestcokr.github.io/switchmate/ios/support/ |
 
 - iOS 앱의 `SwitchFriendViewModel.privacyPolicyURL`에 위 방침 주소가 연결되어 있습니다. 게시 후 앱의 ‘문제 해결 · FAQ’에서 확인합니다.
-- 시행일은 첫 공개 배포일입니다. 날짜가 확정되면 [방침](switchmate/ios/privacy/index.html)의 `effective-date`에 한·영 공통 날짜를 표시합니다.
+- 시행일은 첫 공개 배포일입니다. 날짜가 확정되면 [방침](switchmate/ios/privacy/index.html)의 `effective-date`와 `en-effective-date`에 동일한 날짜를 표시합니다.
 - 배포 빌드의 App Groups 공유, iCloud 복원·직접 이전, 광고 SDK와 UMP 설정을 확인하고 방침 및 App Store 개인정보 공개 답변과 대조합니다.
 - [Apple 심사 지침 5.1.1](https://developer.apple.com/app-store/review/guidelines/#privacy)에 따라 실제 광고·동의 관리 파트너 목록과 적용 약관에서 동등한 보호, 보관·삭제 및 철회 절차를 확인합니다. 확인 후 한·영 방침에 보호 수준을 명시적으로 확약합니다.
 - AdMob·UMP와 Gmail 각각에 대해 [개인정보 보호법 제28조의8](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1034516307)의 적용 여부와 이전 근거를 확인합니다. 이전 항목, 국가, 시기·방법, 수령 법인과 연락처, 이용 목적과 보유·이용 기간, 거부 방법·절차와 영향을 확인해 필요한 고지와 별도 동의 절차를 반영합니다. 현재 국외 처리 가능성 안내나 UMP 표시만으로 이 검토를 마친 것으로 보지 않습니다.
@@ -51,6 +46,7 @@ Android 영문명은 SwitchMate, iOS 영문명은 SwitchFriend입니다. 두 플
 | 경로 | 역할 |
 | --- | --- |
 | [index.html](index.html) | 앱 소개, 플랫폼별 공개 페이지 링크, 개발자 문의 |
+| `assets/css/` · `assets/images/` | 홈과 신규 문서에서 공유하는 CSS, 브랜드 로고와 아이콘 |
 | [app-ads.txt](app-ads.txt) | 여러 앱에서 공유하는 광고 인증 파일 |
 | `{app-name}/cover.svg` | 앱별 대표 일러스트 (480 × 270, 16:9) |
 | `{app-name}/{platform}/{page-type}/index.html` | 플랫폼별 독립 페이지 |
