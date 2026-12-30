@@ -12,17 +12,19 @@ Simple is Best는 `www.simpleisbest.co.kr@gmail.com`으로 문의를 받는다. 
 | --- | --- | --- | --- |
 | SwitchMate Android | BLE 주소와 이름, 별칭, 배터리, 설정, 예약 사본, 타이머·취침 결과, 위젯, 선택 복사 진단. Android 11 이하 위치, 12 이상 근처 기기, 정확한 알람 | `switcher_prefs.xml`을 클라우드와 기기 이전에서 제외. 앱에서 등록을 지워도 본체 예약이 남음 | 하단 AdMob 배너 1개. SDK 23.0.0 초기화·요청 확인. 앱의 명시적 UMP 호출 미확인. 광고 ID, IP, 상호작용·진단 정보와 실제 배포 설정 대조 |
 | SwitchFriend iOS | Bluetooth UUID와 설정, App Groups 위젯, 키체인 연결 확인, 메모리 로그 최대 200건 | 위젯 표시 파일은 백업 제외 요청. UserDefaults 복원·직접 이전은 실기기 확인. 앱 삭제와 앱 정리하기 구분 | 하단 배너 1개, UMP 허용 후 요청. 광고 개인 최적화, 게시자 자체 ID, SDK 위치 권한 기반 수집 비활성화. ATT 요청 없음. 실제 파트너 추적·보호 수준 및 국외 처리 확인 |
-| Weekly Steps Android | 계획·기록 SQLite, 위젯, 선택한 표지 이미지 최대 384px | DB 백업·이전 제외, 표지는 별도 저장. 평문 JSON v1, 최대 32MiB, 표지·위젯 배치 제외. 전체 초기화 후 외부 파일과 표지 잔존 | 전 세계 출시 및 각 화면 배너 계획. Next-Gen SDK와 UMP 확인. 실제 배치 화면과 국가별 동의 설정을 대조 |
-| Weekly Steps iOS | SQLite, App Groups 요약, PhotosPicker 표지 최대 512px | 표지 백업 제외 요청, JSON v1. DB·위젯 백업과 기기 이전 검증 필요 | 화면별 배너 계획이 있으나 현재 iOS 소스에서 광고·동의 SDK 구현 미확인 |
+| Weekly Steps Android 1.0.0(15) | 계획과 기록, 위젯, 사진 선택기 표지 최대 384px | 자동 백업 해제, DB의 클라우드 백업·기기 이전 제외, 표지는 백업 제외 폴더에 저장 | AdMob Next-Gen과 UMP 사용. 돌아보기, 목표 추가·편집, 할 일 추가·편집, 다음 주 계획, 메모·시간 입력 등 7곳에 배너 연결. 전체 화면 배치 계획과 구분 |
+| Weekly Steps iOS 1.0.0(3) | 앱과 위젯이 App Group의 SQLite v4 공유, 표시 요약과 대형 위젯의 완료·되돌리기, PhotosPicker 표지 최대 512px | 표지는 앱 전용이며 백업 제외 요청. 이전 DB는 전환 후 남을 수 있고 기록 삭제·초기화·복원 성공 시 정리 시도. iCloud 백업·이전 검증 필요 | 화면별 배너 계획과 달리 이 후보에는 광고·동의 SDK와 광고 요청이 없음. 앱 내 방침 요약과 공개 URL 연결 확인 |
 | Haengundi Android | 게임 진행, 설정, 저장 실패 시 임시 파일·이전 사본 | 자동 백업 비활성화. 초기화 성공 시 진행과 복구 사본 삭제 | 0.1.4 무광고 빌드 기록은 진동 권한만 포함. 광고 포함 버전의 AdMob·UMP와 보상형 광고 안내를 유지 |
 | Haengundi iOS | 소스 없음 | 미확인 | 출시 후보 확보 후 검토 |
 | JipKive Android | HTTPS 개인 서버, 세션, 미디어·로컬 네트워크 권한, 전송 기록, 자동 업로드용 임의 설치 ID | 연결·전송 자료 백업 제외 설정. 로그아웃, 연결 삭제, 원본·공유본·내려받은 파일 삭제는 각각 별도 | 사진·동영상 자동 업로드 기본 꺼짐. 켜면 선택한 범위에서 새 원본을 개인 공간으로 전송. WorkManager 동작과 권한 신고 검증 |
 | JipKive iOS | 개인 서버, 키체인 임의 설치 표식, 사진·로컬 네트워크 접근, 세션, 전송 임시본 | 연결 저장 폴더 백업 제외 요청. 이전·재인증·재개 검증 | 앱이 활성화될 때 새 항목 확인. 앱 종료 중 자동 전송 완료를 보장하지 않음 |
+
+한주갈피 양쪽 앱은 암호화되지 않은 JSON v1 백업을 지원한다. 복원 파일은 최대 32 MiB이며 메모와 진행 이력을 포함하고 표지와 위젯 배치는 제외한다. 복원하면 현재 기록이 교체되고 전체 초기화 후에도 표지와 내보낸 파일은 남는다. 두 앱 모두 계정 기반 동기화가 없다.
 
 집카이브는 앱 개발자와 서버 운영자의 접근 범위를 구분한다. 그룹 공유 사진은 지원 서버에서 위치정보 제거가 기본이고 매번 원본 공개를 선택할 수 있다. 영상 원본은 위치·소리 포함 가능성을 별도 확인한다. 일반 파일 공유는 별도 게시본을 관리한다. 관리자 발급 계정의 삭제 요청 경로와 서버 백업 기준을 확인한다. 기존 Android 문서는 이 동작을 반영하는 후속 작업이 필요하다.
 
 ## 소스 대조 위치
 
 - Android는 각 앱의 매니페스트, 백업 XML, 빌드 의존성과 최종 병합 매니페스트를 확인한다. 스위치메이트는 `MainActivity.kt`, `DeviceStore.kt`, `BleDiagnostics.kt`, 한주갈피는 `RecapAds.kt`, `SettingsScreen.kt`, 집카이브는 `AutoUploads.kt`, `Publishing.kt`를 함께 확인한다.
-- iOS는 프로젝트 설정, Info.plist, 권한, 개인정보 매니페스트, SDK 초기화와 저장 코드를 대조한다. 스위치메이트의 `BannerAds.swift`, `WidgetSnapshot.swift`, 한주갈피의 `CoverSticker.swift`, 집카이브의 `AutoSettings.swift`, `PhotoSharing.swift`를 확인한다.
+- iOS는 프로젝트 설정, Info.plist, 권한, 개인정보 매니페스트, SDK 초기화와 저장 코드를 대조한다. 스위치메이트의 `BannerAds.swift`, `WidgetSnapshot.swift`, 한주갈피의 `CoverSticker.swift`, `SettingsView.swift`, `SharedDatabase.swift`, `WeeklyStepsWidget.swift`, 집카이브의 `AutoSettings.swift`, `PhotoSharing.swift`를 확인한다.
 - 행운디는 `export_presets.cfg`, `game_data.gd`, `save_store.gd` 및 실제 배포 빌드의 권한과 광고 플러그인을 확인한다.

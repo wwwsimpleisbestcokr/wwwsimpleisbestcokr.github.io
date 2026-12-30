@@ -30,4 +30,6 @@
 
 홈과 신규 문서는 한국어 `#ko`, 영어 `#en`을 사용한다. 영어 목차의 ID는 `en-`으로 시작한다. CSS의 `:has()`가 현재 주소에 해당하는 본문을 표시하며 미지원 환경에서는 두 언어가 이어진다. 새 ID를 추가할 때 중복을 검사한다. 한국어 카드 ID와 기존 문서의 해시 주소는 유지한다.
 
-기존 집카이브·한주갈피·행운디 Android 문서는 별도 스타일과 기존 앵커를 사용한다. 다음 단계에서 공통 디자인을 적용할 때 과거의 항목별 링크와 영문 본문을 보존한다.
+한주갈피의 [가이드](../weekly-steps/android/guide/index.html), [고객지원](../weekly-steps/ios/support/index.html), [방침](../weekly-steps/android/privacy/index.html)은 같은 공통 스타일과 [수첩 그림](../weekly-steps/logo.svg)을 사용한다. 기존 Android 방침의 `#contact`는 문의 항목으로 연결한다.
+
+기존 집카이브·행운디 Android 문서는 별도 스타일과 기존 앵커를 사용한다. 다음 단계에서 공통 디자인을 적용할 때 과거의 항목별 링크와 영문 본문을 보존한다.

@@ -6,8 +6,8 @@
 | --- | --- | --- | --- | --- |
 | 스위치메이트 Android · SwitchMate | 2026-11-06 첫 출시, 1.5.0(11) 출시 기록, 1.6.0(12) 후보 | 대한민국 | [가이드](../switchmate/android/guide/index.html) · [지원](../switchmate/android/support/index.html) · [방침](../switchmate/android/privacy/index.html) | 출시 코드와 광고 설정, 새 방침 적용 시점 |
 | 스위치메이트 iOS · SwitchFriend | 미출시, 첫 공개 목표 1.6.0 | 대한민국 | [가이드](../switchmate/ios/guide/index.html) · [지원](../switchmate/ios/support/index.html) · [방침](../switchmate/ios/privacy/index.html) | 프로젝트 버전, 잠금 중 타이머, 위젯, 광고 및 출시일 |
-| 한주갈피 Android · Weekly Steps | 미출시, 1.0.0(15) 후보 | 전 세계 예정 | [기존 방침](../weekly-steps/android/privacy/index.html) | 백업 v1 교환과 실제 배너 노출 화면 대조 |
-| 한주갈피 iOS · Weekly Steps | 미출시, 첫 공개 목표 1.0.0 | 전 세계 예정 | 준비 안내만 있음 | 실제 위젯·광고 구현, 방침과 문의 연결 |
+| 한주갈피 Android · Weekly Steps | 미출시, 1.0.0(15) 후보 | 전 세계 예정 | [가이드](../weekly-steps/android/guide/index.html) · [고객지원](../weekly-steps/android/support/index.html) · [방침](../weekly-steps/android/privacy/index.html) | 7개 배너 위치, 국가별 동의 화면과 Play 데이터 보안 대조 |
+| 한주갈피 iOS · Weekly Steps | 미출시, 1.0.0(3) 후보 | 전 세계 예정 | [가이드](../weekly-steps/ios/guide/index.html) · [고객지원](../weekly-steps/ios/support/index.html) · [방침](../weekly-steps/ios/privacy/index.html) | 광고 도입 여부 확정, 앱 내 방침 링크 추가 및 App Store Connect 등록 |
 | 행운디 Android · Haengundi | 미출시, 0.1.4(12) 무광고 후보 | 미확정 | [기존 방침](../haengundi/android/privacy/index.html) | 광고 포함 버전과 구분, 초기화·복구 검증 |
 | 행운디 iOS · Haengundi | 미출시, 앱 소스 없음 | 미확정 | 준비 안내만 있음 | 소스가 확보된 뒤 작성 |
 | 집카이브 Android · JipKive | 미출시, v1.0 기능 범위, 빌드 표기 0.1.0(1) | 대한민국 예정 | [기존 지원](../jipkive/android/support/index.html) · [기존 방침](../jipkive/android/privacy/index.html) | 자동 업로드, 위치정보, 영상·파일 공유, 앱 내 링크 |
@@ -19,9 +19,17 @@
 - 다른 플랫폼과 앱은 출시일 미정이다. 빌드일이나 문서 작성일로 채우지 않는다. 스위치메이트 iOS 방침 시행일은 첫 공개 배포일이다.
 - 한주갈피 Android 2026-12-11, 행운디 Android 2026-12-14, 집카이브 Android 2026-12-28은 기존 방침의 시행일로 유지한다. 앱 출시일로 쓰지 않는다.
 
+## 한주갈피 출시 전 확인
+
+- 두 플랫폼 모두 한·영 문서가 있다. 기본 주소는 한국어, 영어는 같은 주소의 `#en`이다. iOS 방침 시행일은 미정이며 확정 후 두 언어의 `effective-date`와 `en-effective-date`를 갱신한다.
+- Android 앱 설정과 Play Console이 [기존 방침 주소](https://wwwsimpleisbestcokr.github.io/weekly-steps/android/privacy/)를 사용하는지 확인한다. 최종 광고 SDK와 지역별 동의 화면을 [Play 데이터 보안](https://support.google.com/googleplay/android-developer/answer/10787469?hl=ko) 답변과 대조한다.
+- iOS 설정은 현재 자체 요약만 표시한다. 앱에서 [iOS 개인정보처리방침](https://wwwsimpleisbestcokr.github.io/weekly-steps/ios/privacy/)을 열 수 있게 하고 App Store Connect의 방침 URL과 [지원 URL](https://wwwsimpleisbestcokr.github.io/weekly-steps/ios/support/)을 확인한다. 광고를 넣으면 첫 광고 요청 전에 한·영 방침과 고객지원, 앱 내 안내, 개인정보 공개 답변 및 동의 절차를 다시 대조한다.
+- [Apple 심사 지침 5.1.1](https://developer.apple.com/app-store/review/guidelines/#privacy)에 따라 실제 데이터 수신자와 처리 조건을 확인한다. 제3자와 정보를 공유하는 경우 동등한 보호 여부를 확인해 방침에 명시한다. 국가별 동의와 국외 처리 고지도 검토한다.
+- 테스트용 JSON v1을 양방향으로 교환해 복원 전후 건수, 메모, 위젯, 빈 백업과 취소 동작을 확인한다. 기기 이전과 복구 사본 삭제는 실기기에서 검증한다.
+
 ## 작업 순서
 
 1. 스위치메이트의 두 플랫폼 화면, 한·영 문구와 기존 앱 연결 주소를 확인한다.
-2. 한주갈피 1.0.0의 전 세계 제공 범위와 광고 설정을 확인하고 두 플랫폼 문서를 완성한다.
+2. 한주갈피 1.0.0의 두 플랫폼 문서를 최종 배포 빌드와 대조하고 위 출시 전 항목을 확인한다.
 3. 집카이브의 자동 전송·공유 안내와 행운디의 실제 배포 빌드를 대조해 준비 문서를 교체한다.
 4. 정식 출시가 확정되면 스토어 링크와 날짜를 반영하고 이 표와 [출시 체크리스트](RELEASE_CHECKLIST.md)를 갱신한다.
