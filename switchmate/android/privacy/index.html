@@ -69,12 +69,13 @@
           <h2>블루투스와 권한</h2>
           <p>호환되는 SWITCHER_M을 찾고 다시 연결하기 위해 주변 블루투스 기기의 이름, 주소, 신호 세기와 서비스 정보를 확인합니다. 고급 검색에는 다른 기기도 표시될 수 있습니다. 조명 제어, 배터리·펌웨어 확인, 시계 보정과 예약 설정에 블루투스를 사용합니다.</p>
           <p>Android 12 이상에서는 주변 기기 검색·연결 권한을 사용합니다. Android 11 이하에서는 블루투스 검색에 위치 권한이 필요합니다. 앱은 이 권한을 스위처 검색에 사용합니다. Android의 앱 권한 설정에서 허용을 철회하면 검색이나 제어가 제한될 수 있습니다.</p>
-          <p>휴대폰 타이머에 알람 및 리마인더 권한을 사용합니다. 명령을 보낼 때 기기를 잠시 깨우거나 재부팅 후 타이머를 확인할 수 있습니다. 정확한 알람을 허용하지 않으면 실행이 늦어질 수 있습니다.</p>
+          <p>휴대폰 타이머에 알람 및 리마인더 권한을 사용합니다. 명령을 보낼 때 기기를 잠시 깨우거나 재부팅 후 타이머를 확인할 수 있습니다. 정확한 알람을 허용하지 않으면 일반 알람을 사용하므로 실행이 늦어질 수 있습니다.</p>
         </section>
 
         <section id="storage">
           <h2>휴대폰과 스위처에 저장되는 정보</h2>
-          <p>휴대폰의 앱 전용 저장소에는 블루투스 주소(MAC), 등록 번호, 방과 스위치 이름, 구 수, 방향·순서, 손가락 길이, 배터리와 조회 시각, 예약 사본, 마지막 명령과 응답 시각, 위젯 설정, 타이머와 취침 모드 결과를 저장합니다. 기기 구분, 중복 제어 방지와 결과 안내에 사용합니다.</p>
+          <p>휴대폰의 앱 전용 저장소에는 블루투스 주소(MAC), 등록 번호, 방과 스위치 이름, 구 수, 방향·순서, 손가락 길이, 배터리와 조회 시각, 예약 사본, 마지막 명령, 위젯 설정, 타이머 설정과 실행 결과, 취침 모드 실패 안내를 저장합니다. 기기를 구분하고 조작 결과를 안내하는 데 사용합니다.</p>
+          <p>기기별·스위치별로 마지막 성공 응답 시각과 순번을 기록합니다. 이전 조작과 새 조작을 구분해 중복 제어를 막고, 늦게 실행된 타이머가 더 최근의 조작을 되돌리지 않도록 합니다.</p>
           <p>홈 화면이나 빠른 설정을 볼 수 있는 사람에게 방과 스위치 이름이 보일 수 있습니다. 반복 예약과 손가락 길이는 스위처 본체에도 저장됩니다.</p>
         </section>
 
@@ -85,8 +86,8 @@
 
         <section id="delete">
           <h2>보관과 삭제</h2>
-          <p>기기 설정은 변경하거나 삭제할 때까지 보관합니다. 타이머와 취침 모드의 실패 안내는 확인할 때까지 남습니다. 방별 최근 타이머 결과는 새 타이머를 설정하거나 해당 기기를 삭제할 때 지웁니다.</p>
-          <p>기기 관리에서 스위처를 삭제하면 해당 등록 정보와 예약 사본이 삭제됩니다. Android에서 앱 데이터를 지우거나 앱을 삭제하면 휴대폰의 앱 데이터가 지워집니다. 본체 예약은 계속 실행됩니다. 본체 예약도 지우려면 등록을 삭제하기 전에 예약을 불러와 삭제하세요.</p>
+          <p>기기 설정은 변경하거나 삭제할 때까지 보관합니다. 취침 모드가 모두 성공하면 결과 안내는 화면에만 표시합니다. 타이머와 취침 모드의 실패 안내는 확인할 때까지 보관합니다. 방별 최근 타이머 결과 1건은 앱 종료 후에도 유지되며, 같은 방의 새 타이머 설정이나 교체를 확정하거나 해당 기기 등록을 삭제하면 지워집니다.</p>
+          <p>기기 관리에서 스위처를 삭제하면 해당 등록 정보, 예약 사본과 스위치별 성공 응답 시각 및 순번이 삭제됩니다. Android에서 앱 데이터를 지우거나 앱을 삭제하면 휴대폰의 앱 데이터가 지워집니다. 본체 예약은 계속 실행됩니다. 본체 예약도 지우려면 등록을 삭제하기 전에 예약을 불러와 삭제하세요.</p>
         </section>
 
         <section id="diagnostics">
@@ -187,12 +188,13 @@
           <h2>Bluetooth and permissions</h2>
           <p>SwitchMate checks nearby Bluetooth names, addresses, signal strength and advertised service information to find and reconnect to compatible SWITCHER_M switches. Advanced scanning may display other nearby devices. The app uses Bluetooth for commands, battery and firmware checks, clock updates and schedules.</p>
           <p>On Android 12 and later, allow Nearby devices for scanning and connecting. Android 11 and earlier require location access for Bluetooth scanning. The app uses that permission to discover switches. You can revoke access in Android app permissions. Discovery and control may then stop working.</p>
-          <p>The app uses alarms and reminders for phone timers. It may wake the phone briefly to send a command and check timers after a restart. Without exact alarm access, a timer may arrive late.</p>
+          <p>The app uses alarms and reminders for phone timers. It may wake the phone briefly to send a command and check timers after a restart. Without exact alarm access, the app uses a standard alarm, which may arrive late.</p>
         </section>
 
         <section id="en-storage">
           <h2>Data on your devices</h2>
-          <p>Android stores the Bluetooth address (MAC), registration identifier, room and switch names, button count, direction and order, stroke setting, battery reading and time, cached schedules, last commands and response times, widget preferences, timers and bedtime results. The app uses these to identify devices, prevent duplicate commands and display results.</p>
+          <p>In its private storage on your phone, SwitchMate keeps the Bluetooth address (MAC), registration number, room and switch names, button count, direction and order, stroke setting, battery reading and time, cached schedules, last commands, widget preferences, timer settings and results, and bedtime failure notices. The app uses these to identify devices and show results.</p>
+          <p>For each button on each device, the app records the time and sequence number of the last successful response. This distinguishes earlier actions from newer ones to prevent duplicate commands and keep a delayed timer from undoing a more recent action.</p>
           <p>People who can see your home screen or Quick Settings may see room or switch names. Repeating schedules and the stroke setting are also stored on the physical switch.</p>
         </section>
 
@@ -203,8 +205,8 @@
 
         <section id="en-delete">
           <h2>Retention and deletion</h2>
-          <p>The app keeps device settings until you change or remove them. It keeps timer and bedtime failure notices until you acknowledge them. Setting another timer in the same room or removing the device clears its last timer result.</p>
-          <p>Removing a device clears its registration and cached schedules. Clearing app storage or uninstalling the app removes local app data. These actions leave schedules on the physical switch intact. To erase those schedules, load and delete them on the switch before removing the device.</p>
+          <p>The app keeps device settings until you change or remove them. If all bedtime commands succeed, the app shows the result without saving the notice. It keeps timer and bedtime failure notices until you acknowledge them. The latest timer result for each room remains after the app closes. It is cleared when you confirm a new or replacement timer for that room or remove the device.</p>
+          <p>Removing a device clears its registration, cached schedules and the time and sequence number of the last successful response for each button. Clearing app storage or uninstalling the app removes local app data. These actions leave schedules on the physical switch intact. To erase those schedules, load and delete them on the switch before removing the device.</p>
         </section>
 
         <section id="en-diagnostics">

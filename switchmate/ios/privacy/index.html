@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>스위치메이트 iOS 개인정보처리방침 · SwitchFriend Privacy policy | Simple is Best</title>
-  <meta name="description" content="스위치메이트 iOS 앱의 블루투스 권한, 위젯과 백업, 광고 동의, 삭제와 개인정보 문의 안내.">
+  <meta name="description" content="스위치메이트 iOS 앱의 블루투스 권한, 백그라운드 타이머, 위젯과 백업, 광고 동의, 삭제와 개인정보 문의 안내.">
   <link rel="canonical" href="https://wwwsimpleisbestcokr.github.io/switchmate/ios/privacy/">
   <link rel="icon" href="/assets/images/simple-is-best.svg">
   <link rel="stylesheet" href="/assets/css/common.css">
@@ -67,16 +67,17 @@
         </div>
         <section id="bluetooth">
           <h2>Bluetooth 권한과 기기 검색</h2>
-          <p>앱은 주변 기기의 이름, 신호 세기, 서비스 정보와 iOS가 주변 기기에 부여한 식별자(UUID)를 확인해 호환 기기를 찾고 다시 연결합니다. 고급 검색에는 다른 주변 Bluetooth 기기도 나타날 수 있습니다. 연결 후 스위치 제어, 배터리·펌웨어 확인, 시계와 예약 동기화에 Bluetooth를 사용합니다. 위젯 명령을 처리할 때는 앱이 백그라운드에서 통신할 수 있습니다.</p>
+          <p>앱은 주변 기기의 이름, 신호 세기, 서비스 정보와 iOS가 주변 기기에 부여한 식별자(UUID)를 확인해 호환 기기를 찾고 다시 연결합니다. 고급 검색에는 다른 주변 Bluetooth 기기도 나타날 수 있습니다. 연결 후 스위치 제어, 배터리·펌웨어 확인, 시계와 예약 동기화에 Bluetooth를 사용합니다.</p>
+          <p>위젯 명령을 처리할 때 앱이 백그라운드에서 통신할 수 있습니다. 타이머 설정 시 ‘백그라운드에서도 시도’를 켜면 화면을 잠그거나 다른 앱을 사용하는 동안에도 등록한 스위처와 Bluetooth 통신을 시도할 수 있습니다.</p>
           <p>iPhone의 설정 → 개인정보 보호 및 보안 → Bluetooth에서 접근을 철회할 수 있습니다. 이 경우 앱과 위젯에서 기기를 검색하거나 제어할 수 없습니다.</p>
         </section>
 
         <section id="storage">
           <h2>iPhone과 스위처에 각각 저장되는 정보</h2>
           <ul>
-            <li><strong>iPhone</strong>의 앱 저장소(UserDefaults)에 등록한 스위처의 UUID, 공간·스위치 이름, 구 수, 반전·순서, 손가락 길이, 배터리와 조회 시각, 펌웨어, 마지막 동작 및 예약 사본을 저장합니다. 선택한 방, 취침 모드 대상, 테마와 진동 설정도 다음 실행에 사용합니다.</li>
+            <li><strong>iPhone</strong>의 앱 저장소(UserDefaults)에 등록한 스위처의 UUID, 공간·스위치 이름, 구 수, 반전·순서, 손가락 길이, 배터리와 조회 시각, 펌웨어, 스위치별 마지막 동작 기록과 예약 사본을 저장합니다. 이 기록은 앱을 종료해도 남습니다. 선택한 방, 취침 모드 대상, 테마와 진동 설정도 다음 실행에 사용합니다.</li>
             <li><strong>스위처 본체</strong>에 저장된 손가락 길이와 요일별 반복 예약은 앱과 별개로 유지됩니다. 예약은 iPhone 없이도 실행됩니다.</li>
-            <li><strong>앱 실행 중</strong>에만 기기별 카운트다운과 취침 모드 진행 상태를 메모리에 유지합니다. 앱 종료 시 사라지며 잠금 또는 비활성 상태에서 만료된 타이머를 나중에 실행하지 않습니다.</li>
+            <li><strong>앱 실행 중 메모리</strong>에만 방별 카운트다운과 최근 타이머 결과 1건, 사용자가 아직 확인하지 않은 타이머 실패 안내, 취침 모드 진행 상태를 유지합니다. 앱을 종료하면 모두 삭제됩니다. 앱을 다시 열어도 이전 타이머를 자동으로 복원하거나 놓친 명령을 다시 실행하지 않습니다.</li>
           </ul>
         </section>
 
@@ -196,16 +197,17 @@
         </div>
         <section id="en-bluetooth">
           <h2>Bluetooth access and discovery</h2>
-          <p>To find compatible switches and reconnect, the app checks nearby device names, signal strength, service information and the identifier (UUID) iOS assigns to each peripheral. Advanced discovery may show other nearby Bluetooth devices. The app uses Bluetooth to operate switches, read battery and firmware information, and synchronize the clock and schedules. It may communicate in the background to handle widget commands.</p>
+          <p>To find compatible switches and reconnect, the app checks nearby device names, signal strength, service information and the identifier (UUID) iOS assigns to each peripheral. Advanced discovery may show other nearby Bluetooth devices. The app uses Bluetooth to operate switches, read battery and firmware information, and synchronize the clock and schedules.</p>
+          <p>The app may communicate in the background to handle widget commands. If you turn on “Try in the background” for a timer, the app may also try to communicate with the registered switch over Bluetooth while your iPhone is locked or you are using another app.</p>
           <p>You can revoke access in iPhone Settings → Privacy &amp; Security → Bluetooth. This prevents discovery and control through the app and widget.</p>
         </section>
 
         <section id="en-storage">
           <h2>Where information is stored</h2>
           <ul>
-            <li><strong>On your iPhone</strong>, the app uses UserDefaults to remember switch UUIDs, room and switch names, button count, direction and order, finger length, battery level and reading time, firmware, last commands and cached schedules. It also remembers the selected room, bedtime rooms, theme and haptic preferences.</li>
+            <li><strong>On your iPhone</strong>, the app uses UserDefaults to remember switch UUIDs, room and switch names, button count, direction and order, finger length, battery level and reading time, firmware, the last action for each button and cached schedules. These records remain after the app closes. It also remembers the selected room, bedtime rooms, theme and haptic preferences.</li>
             <li><strong>The switch itself</strong> retains finger length and weekly schedules independently. Recurring schedules run without your phone.</li>
-            <li><strong>In memory</strong>, the app holds per-device countdowns and bedtime progress until it quits. Timers that expire while the phone is locked or the app is inactive do not run later.</li>
+            <li><strong>In memory only</strong>, the app keeps the countdown and latest timer result for each room, timer failure notices you haven’t acknowledged and bedtime progress. These are cleared when the app quits. Reopening the app does not automatically restore old timers or replay missed commands.</li>
           </ul>
         </section>
 

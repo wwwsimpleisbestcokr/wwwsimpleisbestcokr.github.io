@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>스위치메이트 iOS 사용 가이드 · SwitchFriend Guide | Simple is Best</title>
-  <meta name="description" content="iPhone으로 스위처를 연결하고, 예약과 위젯으로 조명을 제어하는 방법을 알아보세요.">
+  <meta name="description" content="iPhone으로 스위처를 연결하고, 방별 타이머와 백그라운드 옵션, 반복 예약, 취침 모드와 위젯을 설정하는 방법을 알아보세요.">
   <link rel="canonical" href="https://wwwsimpleisbestcokr.github.io/switchmate/ios/guide/">
   <link rel="icon" href="/assets/images/simple-is-best.svg">
   <link rel="stylesheet" href="/assets/css/common.css">
@@ -36,7 +36,7 @@
         <div>
           <p class="eyebrow">스위치메이트 · iOS <span>1.6.0 출시 준비 중</span></p>
           <h1 id="ko-title">사용 가이드</h1>
-          <p>iPhone으로 스위처를 연결하고, 예약과 위젯으로 조명을 제어하는 방법을 알아보세요.</p>
+          <p>iPhone으로 스위처를 연결하고, 방별 타이머와 백그라운드 옵션, 반복 예약, 취침 모드와 위젯을 설정하는 방법을 알아보세요.</p>
         </div>
         <img src="/switchmate/logo.svg" width="320" height="270" alt="">
       </div>
@@ -88,20 +88,35 @@
           <ol>
             <li>방을 선택하고 <strong>예약 → 기기 내장 요일별 예약 → 불러오기</strong>로 본체 목록을 확인하세요.</li>
             <li><strong>+ 예약 추가</strong>를 누르고 시간, 반복 요일 한 개 이상, 대상 스위치와 켜기·끄기를 선택합니다. ‘예약 활성화’를 확인하고 <strong>기기에 저장</strong>을 누르세요.</li>
-            <li>예약을 눌러 수정하거나 ‘복제’로 비슷한 예약을 만드세요. 비활성 예약까지 본체당 최대 10개입니다. 반대 동작이 겹친다는 안내가 나오면 요일과 시간을 조정하세요. 저장 결과가 불분명하면 다시 불러와 확인하세요.</li>
+            <li>예약을 눌러 수정하거나 ‘복제’로 비슷한 예약을 만드세요. 비활성 예약을 포함해 본체당 최대 10개까지 저장할 수 있습니다. 반대 동작이 겹치면 요일과 시간을 조정하세요.</li>
           </ol>
-          <p class="hint">본체에 저장한 예약은 iPhone이 없어도 실행됩니다. 예약 저장과 본체 시계 보정 결과를 따로 확인하세요. 시계만 미확인이면 예약을 다시 저장할 필요 없이 가까이에서 ‘불러오기’를 누르세요.</p>
+          <p>본체에 저장한 예약은 휴대폰 없이도 실행됩니다. 앱은 예약을 변경하기 전에 본체의 전체 예약 목록을 화면의 목록과 대조합니다. 다른 휴대폰에서 예약을 바꿨거나 목록을 읽지 못하면 이번 변경에서는 시계 보정과 예약 쓰기를 모두 중단합니다. <strong>불러오기</strong>로 최신 목록을 확인하세요.</p>
+          <p class="hint">예약 저장 결과와 본체 시계 보정 결과는 따로 표시됩니다. 저장이 확인되고 시계 보정만 미확인이라면 다시 저장하지 말고 본체 가까이에서 <strong>불러오기</strong>를 누르세요.</p>
         </section>
 
         <section id="timers">
           <h2><span class="number">04</span>카운트다운 타이머</h2>
-          <p>예약 → 카운트다운 타이머에서 10분, 30분, 1시간 또는 직접 입력(1~720분)을 고르고 실행할 동작을 선택한 뒤 <strong>타이머 시작</strong>을 누르세요. 방마다 하나씩 설정할 수 있습니다. 같은 방에 새로 설정하면 교체 여부를 묻습니다. 방을 바꿔도 기존 타이머는 유지됩니다. 첫 명령을 보내기 전까지 예약 화면에서 해당 방의 타이머를 취소하거나 교체할 수 있습니다.</p>
-          <p>제어가 끝날 때까지 iPhone을 본체 가까이 두고 앱을 화면에 열어 두세요. 화면 잠금 중이거나 다른 앱을 쓰는 동안 만료되면 나중에도 실행되지 않습니다. 앱을 종료하면 모든 카운트다운이 취소됩니다.</p>
+          <ol>
+            <li>방을 선택하고 <strong>예약 → 카운트다운 타이머</strong>에서 10분, 30분, 1시간 중 하나를 고르세요. <strong>직접 입력</strong>의 초기값은 20분이며 1~720분까지 입력할 수 있습니다.</li>
+            <li>대상 스위치와 켜기·끄기를 선택하세요. 기본 타이머는 제어가 끝날 때까지 앱을 화면에 열어 두어야 합니다. 화면을 잠그거나 다른 앱을 쓰는 동안에도 블루투스 제어를 시도하려면 <strong>백그라운드에서도 시도</strong>를 켜세요. 새로 설정하거나 교체할 때마다 이 옵션은 꺼진 상태로 시작합니다.</li>
+            <li><strong>타이머 시작</strong>을 누르세요. 방마다 하나씩 설정할 수 있고, 방을 바꿔도 기존 타이머는 유지됩니다. 같은 방에서는 ‘타이머 교체 확인’을 누른 뒤 <strong>교체</strong>를 확정한 시점부터 새 타이머가 시작됩니다.</li>
+          </ol>
+          <p>예약 화면에서 첫 번째 제어 명령을 보내기 전까지 취소하거나 교체할 수 있습니다. 앱을 종료하면 모든 타이머가 사라집니다. 앱으로 돌아와도 놓친 명령을 다시 실행하지 않으며, 예정 시각보다 1분 넘게 늦으면 새 명령을 보내지 않습니다.</p>
+          <p class="hint">iPhone을 스위처 가까이에 두고 블루투스를 켜 두세요. 백그라운드 옵션을 켜도 통신 상태와 iOS 실행 조건에 따라 작동하지 않을 수 있습니다. 중요한 제어에는 이 기능에 의존하지 마세요.</p>
+          <h3>최근 타이머 결과 확인</h3>
+          <p>예약 화면에서 방을 선택하면 ‘최근 타이머 결과’에 해당 방의 결과 1건이 표시됩니다. 앱 실행 중에만 유지되며, 같은 방에서 새 타이머를 시작하거나 교체를 확정하면 이전 결과가 지워집니다.</p>
+          <ul>
+            <li><strong>완료</strong>는 선택한 스위치 모두에서 성공 응답을 받았다는 뜻입니다.</li>
+            <li><strong>일부 성공</strong>은 두 스위치 중 하나만 성공 응답을 보낸 경우입니다.</li>
+            <li><strong>전송 후 응답 미확인</strong>은 명령을 보냈지만 응답을 확인하지 못한 경우입니다.</li>
+            <li><strong>미전송</strong>은 명령을 보내지 못한 경우입니다.</li>
+          </ul>
+          <p>통신이 완료돼도 실제 조명이 켜지거나 꺼졌다는 보장은 없습니다. 응답이 불확실하면 다시 누르기 전에 <strong>실제 조명 상태부터 확인하세요.</strong></p>
         </section>
 
         <section id="bedtime">
           <h2><span class="number">05</span>여러 방을 한 번에 끄기</h2>
-          <p><strong>홈 → 방 선택</strong>에서 조명을 끌 방을 골라 저장하세요. 이후 홈에서 <strong>취침 모드</strong>를 한 번 누르면 선택한 방의 조명을 차례로 끕니다. 완료될 때까지 앱을 열어 두고 실패한 방과 스위치가 있는지 확인하세요. 화면을 잠그거나 앱을 벗어나면 남은 작업이 중단되며 기존 타이머와 본체 예약은 유지됩니다.</p>
+          <p><strong>홈 → 방 선택</strong>에서 조명을 끌 방을 골라 저장하세요. 이후 홈에서 <strong>취침 모드</strong>를 한 번 누르면 선택한 방의 조명을 차례로 끕니다. 타이머의 백그라운드 옵션은 취침 모드에 적용되지 않습니다. 완료될 때까지 앱을 열어 두고 실패한 방과 스위치가 있는지 확인하세요. 화면을 잠그거나 앱을 벗어나면 남은 작업이 중단되며 기존 타이머와 본체 예약은 유지됩니다.</p>
         </section>
 
         <section id="widgets">
@@ -161,7 +176,7 @@
         <div>
           <p class="eyebrow">SwitchFriend · iOS <span>1.6.0 · Coming soon</span></p>
           <h1 id="en-title">Guide</h1>
-          <p>Connect your switch, schedule your lights and control them from your iPhone.</p>
+          <p>Connect your switch and set up room timers, the background option, repeating schedules, bedtime mode and widgets on your iPhone.</p>
         </div>
         <img src="/switchmate/logo.svg" width="320" height="270" alt="">
       </div>
@@ -211,21 +226,36 @@
           <ol>
             <li>Choose a room. Open the schedule tab and load the schedules stored on the switch.</li>
             <li>Add a schedule. Choose a time, one or more weekdays, a button and ON or OFF. Check that it is enabled, then save to the device.</li>
-            <li>Load the list again to verify. Edit, duplicate or remove entries as needed. Resolve conflicting actions and count disabled entries toward the 10-entry limit per switch.</li>
+            <li>Tap an entry to edit it or duplicate it to create a similar schedule. Each switch holds up to 10 schedules, including disabled ones. Adjust the days or times if opposite actions conflict.</li>
           </ol>
-          <p class="hint">Saved schedules run without your phone. Check the results for saving the schedule and setting the switch clock separately. If only the clock is unconfirmed, move closer and reload the list to check the clock. You don’t need to save the schedule again.</p>
+          <p>Schedules on the switch run without your phone. Before making a change, the app compares the switch’s entire schedule list with the one on screen. If another phone changed the list or the app can’t read it, the app skips both the clock adjustment and the schedule change. Tap <strong>Load</strong> (<span lang="ko">불러오기</span>) to see the latest list.</p>
+          <p class="hint">Check the schedule and clock results separately. If the save was confirmed and only the clock adjustment is unconfirmed, don’t save again. Move closer to the switch and tap <strong>Load</strong>.</p>
         </section>
 
         <section id="en-timers">
           <h2><span class="number">04</span>Start a countdown</h2>
-          <p>In the schedule tab, choose 10, 30 or 60 minutes, or enter 1–720 minutes. Choose the action and start the timer. You can set one countdown per room. Switching rooms keeps your countdowns running. The app asks before replacing an existing countdown. You can cancel or replace it in the schedule tab until the first command is sent.</p>
-          <p class="hint">Keep your iPhone nearby with the app open and active. Timers that expire while locked or in another app are skipped. Quitting the app cancels countdowns.</p>
+          <ol>
+            <li>Choose a room and open the countdown timer in the schedule tab. Pick 10 minutes, 30 minutes or 1 hour. Custom input defaults to 20 minutes and accepts 1–720 minutes.</li>
+            <li>Choose the button and ON or OFF. With the default timer, keep the app on screen until it finishes sending commands. To attempt Bluetooth control while your iPhone is locked or you’re using another app, turn on <strong>Try in the background</strong> (<span lang="ko">백그라운드에서도 시도</span>). This option is off by default for every new or replacement timer.</li>
+            <li>Tap <strong>Start timer</strong>. You can set one timer per room. Switching rooms leaves other timers running. For the same room, review the replacement and tap <strong>Replace</strong> to start the new countdown from that moment.</li>
+          </ol>
+          <p>You can cancel or replace a timer in the schedule tab until the app sends the first control command. Quitting the app clears all timers. The app doesn’t replay missed commands when you return or send new commands more than one minute after the scheduled time.</p>
+          <p class="hint">Keep your iPhone near the switch with Bluetooth on. Even with the background option on, the connection or iOS background limits may prevent control. Don’t rely on it for critical tasks.</p>
+          <h3>Check the latest timer result</h3>
+          <p>Select a room in the schedule tab to see its latest timer result. It lasts only while the app is running. Starting a new timer or confirming a replacement in that room clears the previous result.</p>
+          <ul>
+            <li><strong>Completed</strong> means every selected button returned a success response.</li>
+            <li><strong>Partial success</strong> means only one of the two buttons returned a success response.</li>
+            <li><strong>Sent, response unconfirmed</strong> means the app sent a command but couldn’t confirm the response.</li>
+            <li><strong>Not sent</strong> means the app didn’t send the command.</li>
+          </ul>
+          <p>A successful response doesn’t guarantee the light turned on or off. If the response is uncertain, <strong>check the light before trying again.</strong></p>
         </section>
 
         <section id="en-bedtime">
           <h2><span class="number">05</span>Turn lights off at bedtime</h2>
           <p>Choose rooms on Home and save them. Tap Bedtime to switch them off in order.</p>
-          <p>Keep the app open until it finishes. Locking the screen or leaving the app interrupts the remaining commands. Existing countdowns and schedules on the switch remain in place. If a switch does not respond, check the light before trying again.</p>
+          <p>The timer’s background option doesn’t apply to bedtime mode. Keep the app open until it finishes. Locking the screen or leaving the app interrupts the remaining commands. Existing countdowns and schedules on the switch remain in place. If a switch does not respond, check the light before trying again.</p>
         </section>
 
         <section id="en-widgets">

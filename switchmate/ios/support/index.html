@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>스위치메이트 iOS 고객지원 · SwitchFriend Support | Simple is Best</title>
-  <meta name="description" content="연결이 끊기거나 조명이 예상대로 작동하지 않을 때 확인할 사항과 문의 방법을 안내합니다.">
+  <meta name="description" content="iPhone의 블루투스 연결과 백그라운드 타이머, 반복 예약 문제를 해결하는 방법과 문의 절차를 안내합니다.">
   <link rel="canonical" href="https://wwwsimpleisbestcokr.github.io/switchmate/ios/support/">
   <link rel="icon" href="/assets/images/simple-is-best.svg">
   <link rel="stylesheet" href="/assets/css/common.css">
@@ -36,7 +36,7 @@
         <div>
           <p class="eyebrow">스위치메이트 · iOS <span>1.6.0 출시 준비 중</span></p>
           <h1 id="ko-title">고객지원</h1>
-          <p>연결이 끊기거나 조명이 예상대로 작동하지 않을 때 확인할 사항과 문의 방법을 안내합니다.</p>
+          <p>iPhone의 블루투스 연결과 백그라운드 타이머, 반복 예약 문제를 해결하는 방법과 문의 절차를 안내합니다.</p>
           <a class="action" href="#contact"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#mail"/></svg>문의 방법 보기</a>
         </div>
         <img src="/switchmate/logo.svg" width="320" height="270" alt="">
@@ -96,16 +96,36 @@
         <section id="timers">
           <h2>예약과 타이머</h2>
           <details>
-            <summary>타이머가 끝났는데 불이 꺼지지 않았어요.</summary>
-            <p>iPhone이 가까이 있고 앱이 화면에 열려 있어야 합니다. 화면을 잠그거나 다른 앱을 쓰는 동안 만료되면 이후에도 실행되지 않습니다. 예정 시각보다 1분 넘게 늦으면 새 명령을 보내지 않습니다. 응답이 미확인이면 실제 조명 상태부터 확인하세요. 휴대폰 없이 작동하려면 <a href="/switchmate/ios/guide/#schedule">본체 반복 예약</a>을 이용하세요.</p>
+            <summary>화면을 잠그거나 다른 앱을 사용하는 동안 타이머가 작동하지 않았어요.</summary>
+            <p>예약 화면에서 해당 방의 타이머에 ‘화면을 열어 두세요’가 표시되면 기본 타이머입니다. 제어가 끝날 때까지 앱을 열어 두세요. 놓친 명령은 앱으로 돌아와도 실행되지 않습니다. 다음에는 <a href="/switchmate/ios/guide/#timers">타이머 설정</a>에서 <strong>백그라운드에서도 시도</strong>를 켜세요. iPhone 없이 반복하려면 <a href="/switchmate/ios/guide/#schedule">본체 반복 예약</a>을 이용하세요.</p>
+          </details>
+          <details>
+            <summary>백그라운드 타이머를 켰는데 실행되지 않았어요.</summary>
+            <p>iPhone이 스위처 가까이에 있는지, 블루투스가 켜져 있는지, <strong>설정 → 개인정보 보호 및 보안 → Bluetooth</strong>에서 앱을 허용했는지 확인하세요. 앱을 종료하면 모든 타이머가 사라집니다. 통신 상태와 iOS 실행 조건에 따라 제어에 실패할 수 있고, 예정 시각보다 1분 넘게 늦으면 새 명령을 보내지 않습니다. 중요한 제어에는 의존하지 마세요.</p>
+          </details>
+          <details>
+            <summary>타이머를 교체했는데 백그라운드 설정이 꺼졌어요.</summary>
+            <p>새로 설정하거나 교체할 때마다 옵션은 기본으로 꺼져 있습니다. 새 타이머에서 ‘백그라운드에서도 시도’를 다시 켜고, 교체 확인창의 <strong>새 타이머</strong>에 ‘켜짐’이 표시되는지 확인한 뒤 ‘교체’를 누르세요.</p>
+          </details>
+          <details>
+            <summary>최근 타이머 결과가 사라졌어요.</summary>
+            <p><strong>예약</strong> 화면에서 타이머를 설정했던 방을 선택하세요. 방마다 최근 결과 1건만 앱 실행 중에 표시합니다. 같은 방에서 새 타이머를 시작하거나 교체를 확정하면 이전 결과가 지워집니다. 기기 등록을 삭제하거나 앱을 종료해도 사라지며, 다시 열어도 복원되지 않습니다.</p>
+          </details>
+          <details>
+            <summary>일부 성공 또는 응답 미확인은 어떤 의미인가요?</summary>
+            <p><strong>실제 조명 상태를 먼저 확인하세요.</strong> ‘일부 성공’이면 스위치별 결과에서 어느 쪽이 응답했는지 보세요. ‘전송 후 응답 미확인’은 이미 조명이 바뀌었을 수 있으므로 바로 다시 누르지 마세요. ‘미전송’이면 표시된 사유와 연결 상태를 확인하세요. 원하는 상태가 아닌 조명만 따로 조작하세요.</p>
+          </details>
+          <details>
+            <summary>예약 목록이 바뀌었거나 불러오지 못했다는 안내가 나와요.</summary>
+            <p>다른 휴대폰에서 예약을 바꿨거나 본체의 전체 목록을 읽지 못하면 앱은 이번 변경에서 시계 보정과 예약 쓰기를 모두 중단합니다. 본체에 가까이 가서 <strong>예약 → 불러오기</strong>를 누르세요. 최신 목록을 확인한 뒤 필요한 항목만 다시 변경하세요.</p>
           </details>
           <details>
             <summary>반복 예약이 다른 시간에 실행돼요.</summary>
-            <p>본체 가까이에서 예약을 다시 불러오세요. 반복 요일, 대상 스위치, 켜기·끄기, 활성화 상태와 본체 시계를 확인하세요. 다른 휴대폰에서 수정했다면 최신 목록을 먼저 확인하세요.</p>
+            <p>본체 가까이에서 <strong>불러오기</strong>를 누르고 시간, 반복 요일, 대상 스위치, 켜기·끄기와 활성화 상태를 확인하세요. 예약 저장과 본체 시계 보정 결과를 따로 확인하세요. 저장은 확인됐고 시계 보정만 미확인이라면 다시 저장하지 말고 ‘불러오기’로 확인하세요.</p>
           </details>
           <details>
             <summary>취침 모드가 중간에 멈췄어요.</summary>
-            <p>앱을 열어 둔 상태에서 대상 방과 연결 거리를 확인하세요. 실제로 켜져 있는 조명만 다시 조작하세요.</p>
+            <p>타이머의 백그라운드 옵션은 취침 모드에 적용되지 않습니다. 앱을 화면에 열어 둔 상태에서 대상 방과 연결 거리를 확인하세요. 실제로 켜져 있는 조명만 다시 조작하세요.</p>
           </details>
         </section>
 
@@ -186,7 +206,7 @@
         <div>
           <p class="eyebrow">SwitchFriend · iOS <span>1.6.0 · Coming soon</span></p>
           <h1 id="en-title">Support</h1>
-          <p>Troubleshoot connection problems, check your lighting controls or contact us.</p>
+          <p>Troubleshoot Bluetooth connections, background timers and repeating schedules on iPhone, or contact us.</p>
           <a class="action" href="#en-contact"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#mail"/></svg>Contact support</a>
         </div>
         <img src="/switchmate/logo.svg" width="320" height="270" alt="">
@@ -246,16 +266,36 @@
         <section id="en-timers">
           <h2>Schedules and timers</h2>
           <details>
-            <summary>Why did a timer not run?</summary>
-            <p>Keep the app active and your iPhone within Bluetooth range. A countdown that ends while the screen is locked or another app is active is skipped. The app skips new commands more than a minute after the scheduled time. If there is no confirmation, check the light before trying again. To run a schedule without your iPhone, use <a href="/switchmate/ios/guide/#en-schedule">a repeating schedule</a>.</p>
+            <summary>Why didn’t my timer run while my iPhone was locked or I was using another app?</summary>
+            <p>Check the room’s timer in the schedule tab. If it says <span lang="ko">화면을 열어 두세요</span>, you’re using the default timer. Keep the app on screen until the timer finishes. Returning to the app won’t replay missed commands. Next time, turn on <strong>Try in the background</strong> in <a href="/switchmate/ios/guide/#en-timers">timer settings</a>. To repeat an action without your iPhone, use <a href="/switchmate/ios/guide/#en-schedule">a schedule on the switch</a>.</p>
           </details>
           <details>
-            <summary>A schedule runs at the wrong time.</summary>
-            <p>Reload the schedules while nearby. Check the selected weekdays, action, button, enabled status and device clock. Confirm any changes made from another phone before saving.</p>
+            <summary>I enabled the background option. Why didn’t my timer run?</summary>
+            <p>Keep your iPhone near the switch, turn on Bluetooth and allow the app in <strong>Settings → Privacy &amp; Security → Bluetooth</strong>. Quitting the app clears all timers. Connection problems or iOS background limits can prevent control. The app sends no new commands more than one minute after the scheduled time. Don’t rely on this option for critical tasks.</p>
+          </details>
+          <details>
+            <summary>Why did the background option turn off when I replaced a timer?</summary>
+            <p>The option is off by default for each new or replacement timer. Turn on “Try in the background” again and check that it says “On” for the <strong>new timer</strong> in the confirmation dialog before tapping Replace.</p>
+          </details>
+          <details>
+            <summary>Why did my latest timer result disappear?</summary>
+            <p>Select the original room in the <strong>schedule tab</strong>. Only the latest result per room is shown while the app is running. Starting a new timer or confirming a replacement in that room clears the old result. Removing the device or quitting the app also clears it. Reopening the app won’t restore it.</p>
+          </details>
+          <details>
+            <summary>What do “Partial success” and “Sent, response unconfirmed” mean?</summary>
+            <p><strong>Check the lights first.</strong> For “Partial success,” check which button responded. If a response is unconfirmed, the light may already have changed, so don’t repeat the command right away. For “Not sent,” check the reason shown and the connection. Operate only the lights that still need changing.</p>
+          </details>
+          <details>
+            <summary>Why does the app say the schedule list changed or couldn’t be read?</summary>
+            <p>If another phone changed the schedules or the app can’t read the entire list, it stops before adjusting the clock or writing the change. Move closer and tap <strong>Load</strong> (<span lang="ko">불러오기</span>) in the schedule tab. Check the latest list and make only the changes still needed.</p>
+          </details>
+          <details>
+            <summary>A repeating schedule runs at the wrong time.</summary>
+            <p>Move near the switch and tap <strong>Load</strong>. Check the time, weekdays, button, ON or OFF action and whether the schedule is enabled. Check the save and clock results separately. If the save was confirmed and only the clock adjustment is unconfirmed, tap <strong>Load</strong> to check it without saving again.</p>
           </details>
           <details>
             <summary>Bedtime stopped midway.</summary>
-            <p>Keep the app open. Check the selected rooms, move within range and retry only the lights that are still on.</p>
+            <p>The timer’s background option doesn’t apply to bedtime mode. Keep the app open on screen. Check the selected rooms, move within range and retry only the lights that are still on.</p>
           </details>
         </section>
 

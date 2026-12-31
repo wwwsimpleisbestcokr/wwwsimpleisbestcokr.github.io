@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>스위치메이트 Android 고객지원 · SwitchMate Support | Simple is Best</title>
-  <meta name="description" content="연결이 끊기거나 조명이 예상대로 작동하지 않을 때 확인할 사항과 문의 방법을 안내합니다.">
+  <meta name="description" content="Android의 블루투스 연결, 타이머 알람과 반복 예약 문제를 해결하는 방법과 문의 절차를 안내합니다.">
   <link rel="canonical" href="https://wwwsimpleisbestcokr.github.io/switchmate/android/support/">
   <link rel="icon" href="/assets/images/simple-is-best.svg">
   <link rel="stylesheet" href="/assets/css/common.css">
@@ -36,7 +36,7 @@
         <div>
           <p class="eyebrow">스위치메이트 · Android <span>1.6.0 업데이트 미리보기</span></p>
           <h1 id="ko-title">고객지원</h1>
-          <p>연결이 끊기거나 조명이 예상대로 작동하지 않을 때 확인할 사항과 문의 방법을 안내합니다.</p>
+          <p>Android의 블루투스 연결, 타이머 알람과 반복 예약 문제를 해결하는 방법과 문의 절차를 안내합니다.</p>
           <a class="action" href="#contact"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#mail"/></svg>문의 방법 보기</a>
         </div>
         <img src="/switchmate/logo.svg" width="320" height="270" alt="">
@@ -96,12 +96,32 @@
         <section id="timers">
           <h2>예약과 타이머</h2>
           <details>
-            <summary>타이머가 끝났는데 불이 꺼지지 않았어요.</summary>
-            <p>휴대폰과의 거리, 블루투스, 절전 상태, Android의 알람 및 리마인더 권한을 확인하세요. 예정 시각보다 1분 넘게 늦은 명령은 전송하지 않습니다. 휴대폰 시각이나 조작 대상, 방향을 바꿨다면 타이머 취소 안내를 확인하세요. 알람을 복원하지 못했다는 안내가 나오면 권한을 확인하고 앱을 다시 여세요. <a href="/switchmate/android/guide/#timers">휴대폰 타이머 설정</a>을 확인하세요.</p>
+            <summary>타이머가 끝났는데 조명이 바뀌지 않았어요.</summary>
+            <p>휴대폰을 스위처 가까이에 두고 블루투스와 <a href="#errors">Android 버전에 맞는 앱 권한</a>을 확인하세요. 절전 모드나 앱의 배터리 사용 제한으로 시스템 알람이 늦어질 수 있습니다. 예정 시각보다 1분 넘게 늦으면 새 명령을 보내지 않습니다.</p>
+          </details>
+          <details>
+            <summary>‘일반 알람 사용 중’이 표시되거나 알람이 늦게 와요.</summary>
+            <p>예약 화면에서 ‘일반 알람 사용 중’ 안내를 눌러 스위치메이트의 <strong>알람 및 리마인더</strong>를 허용하세요. 정확한 알람 권한이 없으면 일반 알람을 사용합니다. 알람 복원 실패 안내가 나오면 권한을 확인한 뒤 앱을 다시 열고 해당 방의 <a href="/switchmate/android/guide/#timers">휴대폰 타이머</a>를 확인하세요.</p>
+          </details>
+          <details>
+            <summary>타이머가 취소됐어요.</summary>
+            <p>휴대폰 시각이 바뀌어 예정 시각을 확인할 수 없거나 기기의 구 수, 스위치 순서, 방향을 바꿔 조작 대상이나 방향이 달라지면 타이머가 취소될 수 있습니다. 휴대폰 시각과 해당 방의 기기 설정을 확인한 뒤 필요한 타이머만 다시 설정하세요.</p>
+          </details>
+          <details>
+            <summary>최근 타이머 결과는 어디에서 보나요?</summary>
+            <p><strong>예약</strong> 화면에서 해당 방을 선택하고 예정 시각과 스위치별 결과를 확인하세요. 방마다 최근 1건이 앱 종료 후에도 남습니다. 결과가 없다면 같은 방에 새 타이머를 설정하거나 교체를 확정했는지, 기기 등록을 삭제했는지 확인하세요.</p>
+          </details>
+          <details>
+            <summary>일부 성공 또는 응답 미확인은 어떤 의미인가요?</summary>
+            <p><strong>실제 조명 상태를 먼저 확인하세요.</strong> ‘일부 성공’이면 스위치별 결과에서 어느 쪽이 응답했는지 보세요. ‘전송 후 응답 미확인’은 이미 조명이 바뀌었을 수 있으므로 바로 다시 누르지 마세요. ‘미전송’이면 표시된 사유와 연결 상태를 확인하세요. 원하는 상태가 아닌 조명만 따로 조작하세요.</p>
+          </details>
+          <details>
+            <summary>예약 목록이 바뀌었거나 불러오지 못했다는 안내가 나와요.</summary>
+            <p>다른 휴대폰에서 예약을 바꿨거나 본체의 전체 목록을 읽지 못하면 앱은 이번 변경에서 시계 보정과 예약 쓰기를 모두 중단합니다. 본체에 가까이 가서 <strong>예약 → 불러오기</strong>를 누르세요. 최신 목록을 확인한 뒤 필요한 항목만 다시 변경하세요.</p>
           </details>
           <details>
             <summary>반복 예약이 다른 시간에 실행돼요.</summary>
-            <p>본체 가까이에서 예약을 다시 불러오세요. 반복 요일, 대상 스위치, 켜기·끄기, 활성화 상태와 본체 시계를 확인하세요. 다른 휴대폰에서 수정했다면 최신 목록을 먼저 확인하세요.</p>
+            <p>본체 가까이에서 <strong>불러오기</strong>를 누르고 시간, 반복 요일, 대상 스위치, 켜기·끄기와 활성화 상태를 확인하세요. 예약 저장과 본체 시계 보정 결과를 따로 확인하세요. 저장은 확인됐고 시계 보정만 미확인이라면 다시 저장하지 말고 ‘불러오기’로 확인하세요.</p>
           </details>
           <details>
             <summary>취침 모드가 중간에 멈췄어요.</summary>
@@ -186,7 +206,7 @@
         <div>
           <p class="eyebrow">SwitchMate · Android <span>1.6.0 · Preview</span></p>
           <h1 id="en-title">Support</h1>
-          <p>Troubleshoot connection problems, check your lighting controls or contact us.</p>
+          <p>Troubleshoot Bluetooth connections, timer alarms and repeating schedules on Android, or contact us.</p>
           <a class="action" href="#en-contact"><svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#mail"/></svg>Contact support</a>
         </div>
         <img src="/switchmate/logo.svg" width="320" height="270" alt="">
@@ -246,12 +266,32 @@
         <section id="en-timers">
           <h2>Schedules and timers</h2>
           <details>
-            <summary>Why did a timer not run?</summary>
-            <p>Check Bluetooth, battery saving and Alarms & reminders access in Android settings. The phone must be nearby. A command delayed by more than a minute is skipped. If you changed the phone clock, target or direction, check for a cancellation notice. If the app could not restore the alarm, check alarm access and reopen the app. See <a href="/switchmate/android/guide/#en-timers">phone timers</a>.</p>
+            <summary>The timer ended but the light didn’t change.</summary>
+            <p>Keep the phone near the switch. Check Bluetooth and the <a href="#en-errors">app permissions for your Android version</a>. Battery saver or app battery restrictions can delay the system alarm. The app sends no new commands more than one minute after the scheduled time.</p>
           </details>
           <details>
-            <summary>A schedule runs at the wrong time.</summary>
-            <p>Reload the schedules while nearby. Check the selected weekdays, action, button, enabled status and device clock. Confirm any changes made from another phone before saving.</p>
+            <summary>Why is the app using a standard alarm, or why was the alarm late?</summary>
+            <p>Tap the standard alarm notice in the schedule tab and allow <strong>Alarms &amp; reminders</strong> for SwitchMate. The app uses a standard alarm without exact alarm access. If an alarm couldn’t be restored, check that access, reopen the app and check the room’s <a href="/switchmate/android/guide/#en-timers">phone timer</a>.</p>
+          </details>
+          <details>
+            <summary>Why was my timer canceled?</summary>
+            <p>Changing the phone clock can make the scheduled time uncertain. Changing the button count, order or direction can also change the target or action. Either can cancel a timer. Check the phone time and the room’s device settings, then set the timer again if needed.</p>
+          </details>
+          <details>
+            <summary>Where can I see the latest timer result?</summary>
+            <p>Select the room in the <strong>schedule tab</strong> and check the scheduled time and the result for each button. The latest result for each room remains after the app closes. If it’s missing, check whether you confirmed a new or replacement timer in that room or removed the device.</p>
+          </details>
+          <details>
+            <summary>What do “Partial success” and “Sent, response unconfirmed” mean?</summary>
+            <p><strong>Check the lights first.</strong> For “Partial success,” check which button responded. If a response is unconfirmed, the light may already have changed, so don’t repeat the command right away. For “Not sent,” check the reason shown and the connection. Operate only the lights that still need changing.</p>
+          </details>
+          <details>
+            <summary>Why does the app say the schedule list changed or couldn’t be read?</summary>
+            <p>If another phone changed the schedules or the app can’t read the entire list, it stops before adjusting the clock or writing the change. Move closer and tap <strong>Load</strong> (<span lang="ko">불러오기</span>) in the schedule tab. Check the latest list and make only the changes still needed.</p>
+          </details>
+          <details>
+            <summary>A repeating schedule runs at the wrong time.</summary>
+            <p>Move near the switch and tap <strong>Load</strong>. Check the time, weekdays, button, ON or OFF action and whether the schedule is enabled. Check the save and clock results separately. If the save was confirmed and only the clock adjustment is unconfirmed, tap <strong>Load</strong> to check it without saving again.</p>
           </details>
           <details>
             <summary>Bedtime stopped midway.</summary>
