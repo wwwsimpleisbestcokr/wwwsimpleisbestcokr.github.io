@@ -10,8 +10,8 @@
 | 한주갈피 iOS · Weekly Steps | 미출시, 1.0.0(3) 후보 | 전 세계 예정 | [가이드](../weekly-steps/ios/guide/index.html) · [고객지원](../weekly-steps/ios/support/index.html) · [방침](../weekly-steps/ios/privacy/index.html) | 실제 iOS 앱 ID의 UMP 양식 재검증, 배포된 한·영 방침 및 App Store Connect 공개 항목 확인 |
 | 행운디 Android · Haengundi | 미출시, 0.1.4(12) 무광고 후보 | 미확정 | [가이드](../haengundi/android/guide/index.html) · [고객지원](../haengundi/android/support/index.html) · [방침](../haengundi/android/privacy/index.html) | 제공 중인 버전 코드와 광고 신고 대조, 초기화·복구 실기기 확인 |
 | 행운디 iOS · Haengundi | 미출시, 앱 소스 없음 | 미확정 | 한·영 준비 안내만 있음 | 앱 소스 확보 후 세 문서 작성 |
-| 집카이브 Android · JipKive | 미출시, v1.0 기능 범위, 빌드 표기 0.1.0(1) | 대한민국 예정 | [가이드](../jipkive/android/guide/index.html) · [고객지원](../jipkive/android/support/index.html) · [방침](../jipkive/android/privacy/index.html) | 버전명, 사진·동영상 권한, 앱 내 문서 링크와 Play 데이터 보안 |
-| 집카이브 iOS · JipKive | 미출시, 프로젝트 표기 1.0(1) | 대한민국 예정 | [가이드](../jipkive/ios/guide/index.html) · [고객지원](../jipkive/ios/support/index.html) · [방침](../jipkive/ios/privacy/index.html) | 사진 권한, 앱 내 문서 링크와 App Store 개인정보 공개 |
+| 집카이브 Android · JipKive | 미출시, 개발 빌드 0.1.0(1) | 대한민국 예정 | [가이드](../jipkive/android/guide/index.html) · [고객지원](../jipkive/android/support/index.html) · [방침](../jipkive/android/privacy/index.html) | 앱 내 링크, 제한 기능 접근, 미디어 권한과 Play 데이터 보안 |
+| 집카이브 iOS · JipKive | 미출시, 프로젝트 표기 1.0(1) | 대한민국 예정 | [가이드](../jipkive/ios/guide/index.html) · [고객지원](../jipkive/ios/support/index.html) · [방침](../jipkive/ios/privacy/index.html) | 앱 내 링크, 체험 격리, 심사 접근과 App Privacy |
 
 ## 5단계 통합 점검
 
@@ -22,7 +22,7 @@
 | 스위치메이트 | `e1eabbb` | `02af439` | [Android](https://wwwsimpleisbestcokr.github.io/switchmate/android/privacy/) · [iOS](https://wwwsimpleisbestcokr.github.io/switchmate/ios/privacy/) |
 | 한주갈피 | `76a852b` | `17b503b`에서 점검 후 `e70cea2`로 재검토 | [Android](https://wwwsimpleisbestcokr.github.io/weekly-steps/android/privacy/) 설정 확인. iOS는 앱 내 요약과 [한국어 전문](https://wwwsimpleisbestcokr.github.io/weekly-steps/ios/privacy/)·[영어 전문](https://wwwsimpleisbestcokr.github.io/weekly-steps/ios/privacy/#en) 연결 |
 | 행운디 | `c7e1484` | 앱 소스 없음 | [Android](https://wwwsimpleisbestcokr.github.io/haengundi/android/privacy/) 연결. iOS 준비 문서는 스토어 제출에서 제외 |
-| 집카이브 | `d5c17bb` | `2efc071` | 두 플랫폼 모두 공개 방침으로 연결되는 앱 내 링크 미확인 |
+| 집카이브 | `d5c17bb` → `ec589b2` | `2efc071` → `10f98da` | 58단계 커밋에는 없던 방침·지원 링크를 두 앱의 60단계 미커밋 소스에서 확인 |
 
 - 홈과 앱 본문 21개, 행운디 iOS 준비 안내 3개에 공통 디자인을 적용했다. 한국어·영어, 밝은 화면·다크 모드, 320~1440px 사이 17개 너비에서 화면 넘침과 제목·삽화 겹침을 검사했다.
 - 한주갈피 Android 작업본은 점검 중 확정된 `76a852b`와 다시 대조했다. 할 일 수첩의 목표 재선택, 주간 횟수와 되돌리기, 복원 후 위젯 동작을 반영했다. 스위치메이트는 플랫폼별 타이머 조건과 본체 시계 확인 방법을 보완했다.
@@ -45,16 +45,17 @@
 
 ## 집카이브 출시 전 확인
 
-- 현재 메뉴와 기능에 맞춰 두 플랫폼의 한·영 문서를 작성했다. 두 앱 모두 국내 무료·무광고 출시 예정이며 출시일과 iOS 방침 시행일은 미정이다. 정식 버전명을 확정한 뒤 공개 페이지와 스토어에 반영한다.
-- 현재 앱 코드에서 공개 방침과 지원 URL 연결은 확인되지 않았다. 사이트 배포 후 앱에서 방침을 열 수 있도록 연결하고 스토어의 방침과 지원 정보를 대조한다. 영어는 각 주소 끝에 `#en`을 붙인다.
+- **60단계 · 로컬 작업본** — 대한민국 한정 무료·무광고 일반 공개를 준비한다. 두 앱 모두 미출시로 정식 버전과 출시일은 미정이다. 실제 NAS는 개발자와 가족만 이용한다. 다른 설치자는 내장 샘플만 쓸 수 있으며 공개 가입·계정·저장 공간 제공과 다른 서버 구축·연결 지원은 없다.
+- 홈페이지 기준 `5e568b1`에서 집카이브 카드와 아래 6개 문서의 한·영 본문을 갱신했다. 기본 주소와 `#ko`는 한국어, `#en`은 영어다. `#sample`과 `#en-sample`은 각 문서의 체험 안내다. 기존 URL을 유지하며 이번 작업본은 배포하지 않았다. 이전 공개 응답으로 새 문구 반영을 판단하지 않는다.
 
 | 플랫폼 | 방침 | 지원 | 가이드 |
 | --- | --- | --- | --- |
 | Android | [방침](https://wwwsimpleisbestcokr.github.io/jipkive/android/privacy/) | [지원](https://wwwsimpleisbestcokr.github.io/jipkive/android/support/) | [가이드](https://wwwsimpleisbestcokr.github.io/jipkive/android/guide/) |
 | iOS | [방침](https://wwwsimpleisbestcokr.github.io/jipkive/ios/privacy/) | [지원](https://wwwsimpleisbestcokr.github.io/jipkive/ios/support/) | [가이드](https://wwwsimpleisbestcokr.github.io/jipkive/ios/guide/) |
 
-- 최종 빌드에서 사진·동영상과 로컬 네트워크 권한, 자동 업로드, 광고 여부를 확인한다. [Play 사용자 데이터 정책](https://support.google.com/googleplay/android-developer/answer/10144311?hl=ko), [Apple 개인정보 지침](https://developer.apple.com/app-store/review/guidelines/#privacy)에 맞춰 처리 주체, 제공받는 곳과 보호 수준, 서버 보관·백업·삭제 절차 및 공개 답변을 점검한다.
-- 서버 측 계획에 있는 화면 변경과 기기 내 체험은 현재 앱의 안내에서 제외했다. 구현 후 진입·초기화, 모의 자료와 서버 자료 분리, 실제 한국어 메뉴와 영문 문서의 병기 표현을 다시 확인한다. 심사용 접근 방법은 운영 계정과 분리해 준비한다.
+- **대조 근거** — 두 앱의 58단계 소스·심사 준비·검증 기록과 서버의 60단계 안내를 대조했다. Android는 에뮬레이터와 별도 실기 시험 앱, iOS는 시뮬레이터와 실기에서 확인한 범위가 서로 다르다. 두 앱의 60단계 미커밋 변경도 읽기 전용으로 확인했다. Android의 `PublicLinks.kt`와 iOS의 `PublicHelp.swift`에 위 플랫폼별 방침·지원 주소가 있고 시작·로그인 화면과 내 계정에 연결된다. 체험 중에는 종료 후 이용 방법만 안내한다. 이번에는 앱을 빌드하거나 기기에서 재시험하지 않았다.
+- **로컬 웹 검증** — Chrome에서 6개 문서와 홈의 한·영 화면을 320~1440px 사이 19개 너비와 라이트·다크 모드로 확인했다. 기존 앵커, 문서·플랫폼 이동, 언어 전환, 카드 복귀, 이미지·아이콘과 메일 링크, 키보드 포커스와 FAQ, 접근성 트리와 텍스트 대비를 점검했다. 외부 URL 응답과 실제 메일 수신은 확인하지 않았다.
+- **제출 보류** — 체험으로 실제 로그인·기기 간 전송·자동 업로드를 검토할 수 없다. 공개 적합성과 제한 기능 접근, 운영 기준 및 두 앱 최종 빌드의 방침·고객지원 연결은 [출시 체크리스트](RELEASE_CHECKLIST.md#집카이브-60단계-이후)에서 추적한다. Android 방침의 기존 시행일은 유지하고 iOS 시행일과 새 개정일은 미정으로 둔다.
 
 ## 행운디 출시 전 확인
 

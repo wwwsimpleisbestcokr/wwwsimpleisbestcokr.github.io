@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>집카이브 Android 사용 가이드 · JipKive Guide | Simple is Best</title>
-  <meta name="description" content="개인 서버에 사진과 파일을 올리고 원하는 그룹에만 공유하는 방법을 알아보세요.">
+  <meta name="description" content="집카이브 Android · 로그인 없이 샘플 파일을 정리하고 앨범을 만들어 보세요. 실제 서버는 개발자와 가족만 사용합니다.">
   <link rel="canonical" href="https://wwwsimpleisbestcokr.github.io/jipkive/android/guide/">
   <link rel="icon" href="/assets/images/simple-is-best.svg">
   <link rel="stylesheet" href="/assets/css/common.css">
@@ -36,7 +36,7 @@
         <div>
           <p class="eyebrow">집카이브 · Android <span>출시 준비 중 · 출시일 미정</span></p>
           <h1 id="ko-title">사용 가이드</h1>
-          <p>개인 서버에 사진과 파일을 올리고 원하는 그룹에만 공유하는 방법을 알아보세요.</p>
+          <p>로그인 없이 샘플 파일을 정리하고 앨범을 만들어 보세요. 실제 서버는 개발자와 가족만 사용합니다.</p>
         </div>
         <img src="/jipkive/cover.svg" width="480" height="270" alt="">
       </div>
@@ -51,7 +51,8 @@
     <div class="wrap layout">
       <nav class="contents" aria-label="이 페이지의 목차">
         <strong>목차</strong>
-        <a href="#start">서버 연결과 로그인</a>
+        <a href="#sample">샘플로 둘러보기</a>
+        <a href="#start">가족 계정으로 연결하기</a>
         <a href="#files">파일 올리기와 받기</a>
         <a href="#automatic">자동 업로드 설정</a>
         <a href="#sharing">그룹에 공유하기</a>
@@ -62,20 +63,33 @@
       </nav>
       <article aria-labelledby="ko-title">
         <div class="summary">
-          <p><strong>시작하기 전에</strong> · Android 8.0 이상<br>관리자에게 집카이브 호환 서버의 HTTPS 주소와 포트, 개인 계정, 네트워크 접속 방법을 받아 두세요. 앱을 설치해도 계정이나 저장 공간이 자동으로 생기지 않습니다.</p>
+          <p><strong>시작하기</strong> · Android 8.0 이상<br>개발자와 가족 외에는 내장 샘플만 이용할 수 있습니다. 공개 가입이나 계정·저장 공간 제공, 다른 서버의 구축·연결 지원은 하지 않습니다.</p>
         </div>
-        <section id="start">
-          <h2><span class="number">01</span>서버 연결과 로그인</h2>
+        <section id="sample">
+          <h2><span class="number">01</span>샘플로 둘러보기</h2>
+          <p>서버를 등록하기 전 첫 화면에서 <strong>샘플로 둘러보기</strong>를 누르세요. 인터넷이나 로그인, 기기 사진 접근 권한 없이 홈이 열립니다. 상단에서 <strong>체험 중</strong>을 확인하세요.</p>
           <ol>
-            <li>서버가 내부망에 있다면 관리자가 안내한 Wi-Fi나 VPN에 먼저 연결하세요. 집카이브는 VPN 설정을 바꾸지 않습니다.</li>
-            <li><strong>서버 연결</strong>을 누르고 HTTPS 주소를 입력하세요. <strong>주소 확인</strong>을 누른 뒤 서버 이름과 포트가 안내받은 값과 같은지 확인하세요.</li>
+            <li><strong>홈</strong>에서 최근 파일을 열어 보세요. <strong>파일</strong>에서 ‘바다 여행’ 폴더의 ‘산책 일정.txt’를 찾아 이름을 바꾸고, 휴지통에서 ‘이전 메모.txt’를 복원해 보세요.</li>
+            <li><strong>사진</strong>에서 ‘바다 산책’ 앨범의 사진을 확대하고 파도 영상을 재생하세요. 새 개인 앨범에 사진과 영상을 담고 ‘등대’를 공유할 가상 그룹을 바꿔 보세요.</li>
+            <li><strong>전송 → 샘플 올리기</strong>에서 ‘여행 준비.txt’를 고르세요. 진행 중에 <strong>일시 정지 → 계속 → 중단 예시 → 재시도</strong>를 차례로 누르세요. 샘플로 내려받은 사본은 체험 안에서만 열립니다.</li>
+          </ol>
+          <p>체험에서 공유와 전송은 기기 안에서만 진행되는 모의 동작입니다. 서버나 다른 사람에게 파일을 보내지 않습니다. 자동 업로드 설정도 예시라서 기기의 사진이나 동영상을 읽거나 전송을 예약하지 않습니다.</p>
+          <p class="hint">화면 위의 <strong>체험 종료</strong>를 누르고 확인하면 첫 화면으로 돌아갑니다. 체험을 종료하거나 앱 프로세스가 끝나면 변경사항이 사라집니다. 앱을 잠깐 전환하면 남아 있을 수 있습니다. 초기 샘플로 다시 시작하려면 <strong>내 계정 → 처음부터 다시 보기</strong>를 선택하고 확인하세요.</p>
+          <p>체험 중에는 외부 페이지가 열리지 않습니다. 방침과 고객지원은 체험을 끝낸 뒤 첫 화면에서, 로그인 후에는 <strong>내 계정</strong>에서 열 수 있습니다.</p>
+        </section>
+
+        <section id="start">
+          <h2><span class="number">02</span>가족 계정으로 연결하기</h2>
+          <ol>
+            <li>여기부터는 서버 주소와 계정이 있는 가족을 위한 안내입니다. 서버가 내부망에 있다면 관리자가 안내한 Wi-Fi나 VPN에 먼저 연결하세요. 집카이브는 VPN 설정을 바꾸지 않습니다.</li>
+            <li>첫 화면에서 <strong>내 서버 연결</strong>을 누르고 HTTPS 주소를 입력하세요. <strong>주소 확인</strong>을 누른 뒤 서버 이름과 포트가 안내받은 값과 같은지 확인하세요.</li>
             <li>두 값이 맞으면 <strong>이 서버에 연결</strong>을 누르세요. 내부망 접속에 필요한 로컬 네트워크 권한을 요청하면 허용하세요. 서버 확인이 끝나면 계정 이름과 비밀번호를 입력하고 <strong>로그인</strong>을 누르세요.</li>
           </ol>
           <p class="hint">모르는 주소가 보이거나 인증서 경고가 뜨면 비밀번호를 입력하지 말고 서버 관리자에게 먼저 확인하세요.</p>
         </section>
 
         <section id="files">
-          <h2><span class="number">02</span>파일 올리기와 받기</h2>
+          <h2><span class="number">03</span>파일 올리기와 받기</h2>
           <ol>
             <li>개인정보가 없는 파일 하나로 시작해 보세요. <strong>파일 → 파일 올리기</strong>에서 파일을 고르고 저장할 위치를 확인한 뒤 전송하세요.</li>
             <li>사진은 홈의 <strong>사진·동영상 올리기</strong>를 이용하세요. <strong>전송</strong>에서 완료 여부를 보고 내 파일에서 저장된 항목을 확인하세요. 내 사진 목록에는 조금 늦게 나타날 수 있습니다.</li>
@@ -85,18 +99,18 @@
         </section>
 
         <section id="automatic">
-          <h2><span class="number">03</span>자동 업로드 설정</h2>
-          <p>사진과 동영상 모두 처음에는 꺼져 있습니다. 기기·서버·계정별로 설정하며 새 원본은 내 파일의 최상위에 저장됩니다. 그룹에는 자동으로 공유되지 않습니다.</p>
+          <h2><span class="number">04</span>자동 업로드 설정</h2>
+          <p>사진과 동영상 모두 처음에는 꺼져 있습니다. 기기·서버·계정별로 설정하며 새 원본은 내 파일의 최상위에 저장됩니다. 위치 등 촬영 정보가 포함될 수 있으며 그룹에는 자동으로 공유되지 않습니다.</p>
           <ol>
             <li>프로필 메뉴에서 <strong>내 계정 → 이 기기의 자동 업로드</strong>를 여세요. 사진과 동영상 중 원하는 종류를 고르고 필요한 항목에 대한 접근을 허용하세요.</li>
-            <li>기기에서 지원하는 경우 카메라 촬영 폴더나 앨범을 고를 수 있습니다. 허용한 전체에는 스크린샷과 다운로드한 자료도 포함될 수 있어요. Wi-Fi와 충전 조건을 확인하고 <strong>지금부터 켜기</strong>를 누르세요.</li>
+            <li>기기에서 지원하는 경우 카메라 촬영 폴더나 앨범을 고를 수 있습니다. 허용한 전체에는 스크린샷과 다운로드한 자료도 포함될 수 있어요. 기본값은 Wi-Fi에서만 전송입니다. Wi-Fi와 충전 조건을 확인하고 <strong>지금부터 켜기</strong>를 누르세요.</li>
             <li>켠 뒤 선택한 범위에 새로 생긴 항목부터 올라갑니다. 이전 자료는 직접 올리세요. Android가 백그라운드 작업을 미룰 수 있습니다. 앱이 종료됐다면 다시 열고 필요할 때 로그인하세요.</li>
           </ol>
-          <p class="hint">한 종류를 끄면 해당 자동 전송이 중단되고 대기 목록이 비워집니다. 이미 저장된 파일은 남습니다. 휴대전화와 서버 중 한쪽에서 파일을 지워도 다른 쪽 사본은 남습니다.</p>
+          <p class="hint">한 종류를 끄면 이 기기에서 해당 자동 전송이 중단됩니다. 오프라인에서는 서버의 중단 처리가 늦어질 수 있습니다. 이미 저장된 파일은 남습니다. 휴대전화와 서버 중 한쪽에서 파일을 지워도 다른 쪽 사본은 남습니다.</p>
         </section>
 
         <section id="sharing">
-          <h2><span class="number">04</span>그룹에 공유하기</h2>
+          <h2><span class="number">05</span>그룹에 공유하기</h2>
           <ol>
             <li><strong>내 사진</strong>에서 항목을 선택하고 <strong>그룹에 공유</strong>를 누르세요. 게시 권한이 있는 그룹 중 공유할 곳만 고른 뒤 이름과 항목 수를 확인하세요.</li>
             <li>사진 위치정보 포함을 꺼 두면 지원 서버에서 위치정보를 제거한 사본이 공유됩니다. 이번에만 위치정보 포함을 선택하면 원본이 공개됩니다. 동영상은 위치와 소리가 담길 수 있는 원본이므로 별도로 확인하세요.</li>
@@ -106,33 +120,33 @@
         </section>
 
         <section id="albums">
-          <h2><span class="number">05</span>앨범과 파일 공유</h2>
-          <p>사진의 앨범 메뉴에서 <strong>새 개인 앨범</strong>를 선택하세요. 사진을 고르고 <strong>앨범에 추가</strong>를 누르세요. 별도 공유 앨범을 만들려면 <strong>전체 공유</strong>를 선택하고 항목과 그룹을 확인하세요. 이후 개인 앨범을 편집해도 공유 앨범은 그대로입니다.</p>
+          <h2><span class="number">06</span>앨범과 파일 공유</h2>
+          <p>사진의 앨범 메뉴에서 <strong>새 개인 앨범</strong>을 선택하세요. 사진을 고르고 <strong>앨범에 추가</strong>를 누르세요. 별도 공유 앨범을 만들려면 <strong>전체 공유</strong>를 선택하고 항목과 그룹을 확인하세요. 이후 개인 앨범을 편집해도 공유 앨범은 그대로입니다.</p>
           <p>서버에 있는 파일은 내 파일에서 해당 항목의 메뉴를 열고 <strong>그룹에 공유</strong>를 선택하세요. 새 파일은 홈에서 <strong>공유 파일 → 파일 올려 공유</strong>를 누르세요. 개인 공간에 원본을 저장한 뒤 공용 공간에 사본을 게시하므로 두 공간의 용량을 확인하세요.</p>
         </section>
 
         <section id="transfer">
-          <h2><span class="number">06</span>멈춘 전송 이어가기</h2>
+          <h2><span class="number">07</span>멈춘 전송 이어가기</h2>
           <p><strong>전송</strong>에서 일시 정지된 항목은 <strong>재개</strong>, 실패한 항목은 <strong>다시 시도</strong>를 누르세요. 필요하면 원본이나 저장 위치를 다시 고르세요. 결과가 불분명하면 서버 폴더부터 확인하세요.</p>
           <p>서버 복원 후 저장소가 바뀌었다는 안내가 뜨면 안내 화면에서 <strong>최신 목록 확인</strong>을 누르세요. 서버에 남은 자료를 살핀 뒤 필요한 전송을 다시 시작하고 자동 업로드도 다시 설정하세요.</p>
         </section>
 
         <section id="storage">
-          <h2><span class="number">07</span>복원과 용량 정리</h2>
-          <p>내 계정에서 사용량과 전송 예약량을 확인하세요. 전송을 일시 정지해도 예약 공간이 남을 수 있습니다. 불필요한 전송은 취소하세요. 휴지통도 개인 용량에 포함됩니다.</p>
+          <h2><span class="number">08</span>복원과 용량 정리</h2>
+          <p>내 계정에서 사용량과 전송 예약량을 확인하세요. 전송을 일시 정지해도 예약 공간이 남을 수 있습니다. 불필요한 전송은 취소하세요. 휴지통은 자동으로 비워지지 않으며 개인 용량에 포함됩니다.</p>
           <ol>
             <li><strong>파일 → 휴지통</strong>에서 필요한 항목을 골라 <strong>복원</strong>을 누르세요. 저장할 폴더와 이름을 확인하고 복원하세요.</li>
-            <li>필요 없는 항목만 골라 <strong>영구 삭제</strong>하세요. 폴더의 하위 항목도 함께 지워지며 앱에서 되돌릴 수 없습니다. 그룹에 공유한 사본은 따로 확인하세요.</li>
+            <li>필요 없는 항목만 골라 <strong>영구 삭제</strong>하세요. 폴더의 하위 항목도 함께 지워지며 앱에서 되돌릴 수 없습니다. 공유본과 내려받은 파일은 별도로 남습니다. 백업 유무와 복구 가능 여부는 서버 운영자에게 확인하세요.</li>
           </ol>
         </section>
 
         <section id="disconnect">
-          <h2><span class="number">08</span>로그아웃과 연결 삭제</h2>
+          <h2><span class="number">09</span>로그아웃과 연결 삭제</h2>
           <p>주소를 남겨 두려면 <strong>내 계정 → 로그아웃</strong>을 선택하세요. 주소까지 지우려면 <strong>서버 변경 또는 연결 삭제 → 서버 연결 삭제</strong>를 선택하세요.</p>
-          <p>두 작업 모두 자동 업로드를 끄고 이 기기의 미완료 전송 기록을 지웁니다. 필요한 파일은 먼저 저장하세요. 서버 계정까지 삭제하려면 <a href="/jipkive/android/support/#disconnect">계정 삭제 요청 방법</a>을 확인하세요.</p>
+          <p>두 작업 모두 자동 업로드를 끄고 이 기기의 미완료 전송 기록을 지웁니다. 필요한 파일은 먼저 저장하세요. 서버 계정과 저장 자료는 남습니다. 삭제를 요청하려면 <a href="/jipkive/android/support/#disconnect">계정 삭제 요청 방법</a>을 확인하세요.</p>
         </section>
         <aside class="notice">
-          <p>집카이브 Android 앱은 대한민국에서 무료·무광고로 출시할 예정입니다. 내 파일을 이용하려면 호환 서버와 관리자가 발급한 계정이 필요합니다.</p>
+          <p>집카이브 Android 앱은 아직 출시되지 않았습니다. 대한민국에서 무료·무광고로 일반 공개할 예정입니다.</p>
           <a class="text-link" href="/jipkive/android/support/">고객지원 보기<svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#arrow"/></svg></a>
         </aside>
       </article>
@@ -172,9 +186,9 @@
     <div class="hero">
       <div class="wrap">
         <div>
-          <p class="eyebrow">JipKive · Android <span>Coming soon · Date to be announced</span></p>
+          <p class="eyebrow">JipKive · Android <span>Not yet released · Date to be announced</span></p>
           <h1 id="en-title">Guide</h1>
-          <p>Connect your server, save files privately and choose what to share with a group.</p>
+          <p>Organize sample files and create albums without signing in. Only the developer and their family use the live server.</p>
         </div>
         <img src="/jipkive/cover.svg" width="480" height="270" alt="">
       </div>
@@ -189,7 +203,8 @@
     <div class="wrap layout">
       <nav class="contents" aria-label="On this page">
         <strong>On this page</strong>
-        <a href="#en-start">Connect and sign in</a>
+        <a href="#en-sample">Explore the samples</a>
+        <a href="#en-start">Connect with a family account</a>
         <a href="#en-files">Upload and download</a>
         <a href="#en-automatic">Automatic uploads</a>
         <a href="#en-sharing">Share with a group</a>
@@ -200,20 +215,33 @@
       </nav>
       <article aria-labelledby="en-title">
         <div class="summary">
-          <p><strong>Before you start</strong> · Android 8.0 or later<br>Ask your administrator for the HTTPS address and port of a compatible JipKive server, a personal account and instructions for connecting to the network. The English steps include the Korean button labels shown in the app.</p>
+          <p><strong>Getting started</strong> · Android 8.0 or later<br>Only the built-in samples are available to people outside the developer’s family. We do not offer public sign-up, accounts, storage or help setting up or connecting other servers.</p>
         </div>
-        <section id="en-start">
-          <h2><span class="number">01</span>Connect and sign in</h2>
+        <section id="en-sample">
+          <h2><span class="number">01</span>Explore the samples</h2>
+          <p>Before registering a server, tap <strong>Explore samples</strong> <span lang="ko">(샘플로 둘러보기)</span> on the welcome screen. Home opens without internet access, sign-in or permission to read your photos. Look for <span lang="ko">체험 중</span> (sample mode) at the top.</p>
           <ol>
-            <li>Join the Wi-Fi network or connect to the VPN your administrator specified, if needed. JipKive does not set up a VPN for you.</li>
-            <li>Tap <strong>Connect to server</strong> <span lang="ko">(서버 연결)</span>, enter the HTTPS address and tap <strong>Check address</strong> <span lang="ko">(주소 확인)</span>. Compare the host and port with the details you received.</li>
+            <li>Open a recent file on <strong>Home</strong> <span lang="ko">(홈)</span>. In <strong>Files</strong> <span lang="ko">(파일)</span>, rename <span lang="ko">산책 일정.txt</span> in the <span lang="ko">바다 여행</span> folder. Restore <span lang="ko">이전 메모.txt</span> from Trash.</li>
+            <li>In <strong>Photos</strong> <span lang="ko">(사진)</span>, zoom in on the photo and play the wave video in the <span lang="ko">바다 산책</span> album. Add both to a new personal album. Try changing which sample groups can see the lighthouse photo <span lang="ko">(등대)</span>.</li>
+            <li>Go to <strong>Transfers → Upload sample</strong> <span lang="ko">(전송 → 샘플 올리기)</span> and pick <span lang="ko">여행 준비.txt</span>. While it runs, try <strong>Pause → Continue → Simulate interruption → Retry</strong> <span lang="ko">(일시 정지 → 계속 → 중단 예시 → 재시도)</span>. Sample downloads open only inside the sample session.</li>
+          </ol>
+          <p>Sharing and transfers are simulated on your device. No files go to a server or another person. The automatic upload switches are examples. They do not read your media or schedule transfers.</p>
+          <p class="hint">Tap <strong>Exit sample</strong> <span lang="ko">(체험 종료)</span> at the top and confirm to return to the welcome screen. Changes disappear when you exit or the app process ends. Switching apps may leave your changes intact. To reset the samples, choose <strong>My account → Start over</strong> <span lang="ko">(내 계정 → 처음부터 다시 보기)</span> and confirm.</p>
+          <p>External pages are unavailable during the sample. Open the privacy policy or support page from the welcome screen after exiting, or from <strong>My account</strong> <span lang="ko">(내 계정)</span> after signing in.</p>
+        </section>
+
+        <section id="en-start">
+          <h2><span class="number">02</span>Connect with a family account</h2>
+          <ol>
+            <li>The remaining steps require an existing family account and server address. Join the Wi-Fi network or connect to the VPN your administrator specified, if needed. JipKive does not set up a VPN for you.</li>
+            <li>On the welcome screen, tap <strong>Connect to my server</strong> <span lang="ko">(내 서버 연결)</span>, enter the HTTPS address and tap <strong>Check address</strong> <span lang="ko">(주소 확인)</span>. Compare the host and port with the details you received.</li>
             <li>If both match, tap <strong>Connect to this server</strong> <span lang="ko">(이 서버에 연결)</span>. For a server on your local network, allow local network access if prompted. After the compatibility check, enter your account name and password and tap <strong>Sign in</strong> <span lang="ko">(로그인)</span>.</li>
           </ol>
           <p class="hint">If the address is unfamiliar or you see a certificate warning, stop before entering your password. Check the details with your server administrator.</p>
         </section>
 
         <section id="en-files">
-          <h2><span class="number">02</span>Upload and download</h2>
+          <h2><span class="number">03</span>Upload and download</h2>
           <ol>
             <li>Try uploading one non-sensitive file first. Choose <strong>Upload files</strong> <span lang="ko">(파일 올리기)</span> in Files. Select the file, check the destination and start the transfer.</li>
             <li>For media, use <strong>Upload photos and videos</strong> <span lang="ko">(사진·동영상 올리기)</span> on Home. Check <strong>Transfers</strong> <span lang="ko">(전송)</span> and look for the saved file in My Files. Photos may take a little longer to appear in My Photos.</li>
@@ -223,18 +251,18 @@
         </section>
 
         <section id="en-automatic">
-          <h2><span class="number">03</span>Automatic uploads</h2>
-          <p>Photos and videos start switched off. Each setting applies to the current device, server and account. Automatic uploads save new originals at the top level of My Files. They do not publish anything to a group.</p>
+          <h2><span class="number">04</span>Automatic uploads</h2>
+          <p>Automatic photo and video uploads are both off by default. Each setting applies to the current device, server and account. Automatic uploads save new originals at the top level of My Files. Originals may contain location and other capture details. Nothing is posted to a group automatically.</p>
           <ol>
             <li>From the profile menu, open <strong>My account</strong> <span lang="ko">(내 계정)</span> → <strong>Automatic uploads on this device</strong> <span lang="ko">(이 기기의 자동 업로드)</span>. Choose photos or videos and grant access to the items you want to upload.</li>
-            <li>Choose a camera folder or album where available, or all accessible items. The full selection can include screenshots and downloads. Review the Wi-Fi and charging conditions, then confirm with <strong>Enable from now on</strong> <span lang="ko">(지금부터 켜기)</span>.</li>
+            <li>Choose a camera folder or album where available, or all accessible items. The full selection can include screenshots and downloads. Uploads use Wi-Fi only by default. Review the Wi-Fi and charging conditions, then confirm with <strong>Enable from now on</strong> <span lang="ko">(지금부터 켜기)</span>.</li>
             <li>Only new items in that selection are eligible after you switch it on. Upload older items manually. Android may defer background work. If the app has stopped, open it again and sign back in if prompted.</li>
           </ol>
-          <p class="hint">Turning a media type off stops its automatic transfers and clears its queue. Stored files remain. Deleting a file on your phone or on the server does not delete the other copy.</p>
+          <p class="hint">Turning a media type off stops its automatic transfers on this device. If you are offline, the server may receive the stop request later. Completed uploads remain. Deleting a file on your phone or on the server does not delete the other copy.</p>
         </section>
 
         <section id="en-sharing">
-          <h2><span class="number">04</span>Share with a group</h2>
+          <h2><span class="number">05</span>Share with a group</h2>
           <ol>
             <li>In <strong>My photos</strong> <span lang="ko">(내 사진)</span>, choose an item and tap <strong>Share with a group</strong> <span lang="ko">(그룹에 공유)</span>. Choose only groups where you have permission to post. Review the names and item count.</li>
             <li>For photos, leave location sharing off to publish a copy with location metadata removed on supported servers. Choosing to include location shares the original this time. Video sharing requires a separate confirmation because the original can contain location and sound.</li>
@@ -244,33 +272,33 @@
         </section>
 
         <section id="en-albums">
-          <h2><span class="number">05</span>Albums and shared files</h2>
+          <h2><span class="number">06</span>Albums and shared files</h2>
           <p>In Photos, open Albums and select <strong>New personal album</strong> <span lang="ko">(새 개인 앨범)</span>. Select photos and use <strong>Add to album</strong> <span lang="ko">(앨범에 추가)</span>. To publish a separate album, choose <strong>Share entire album</strong> <span lang="ko">(전체 공유)</span> and check all items and groups. Editing the personal album later does not update that shared album.</p>
           <p>For a file already on your server, open its menu in My Files and choose <strong>Share with a group</strong> <span lang="ko">(그룹에 공유)</span>. For a new file, choose <strong>Shared files</strong> <span lang="ko">(공유 파일)</span> → <strong>Upload and share</strong> <span lang="ko">(파일 올려 공유)</span> on Home. The server saves a personal original first and then publishes a copy. Check both quotas.</p>
         </section>
 
         <section id="en-transfer">
-          <h2><span class="number">06</span>Resume a transfer</h2>
+          <h2><span class="number">07</span>Resume a transfer</h2>
           <p>In Transfers, choose <strong>Resume</strong> <span lang="ko">(재개)</span> for a paused item or <strong>Retry</strong> <span lang="ko">(다시 시도)</span> for a failed one. Select the original file or destination again if prompted. Check the server folder first if the result is unclear.</p>
           <p>If the app reports a storage change after a server restore, follow the prompt to select <strong>Check latest list</strong> <span lang="ko">(최신 목록 확인)</span>. Review what the server now holds before starting new transfers or turning automatic uploads back on.</p>
         </section>
 
         <section id="en-storage">
-          <h2><span class="number">07</span>Restore files and free space</h2>
-          <p>Check usage and reserved space under My Account. Pausing a transfer may keep space reserved. Cancel unneeded transfers to release their reservations. Trash also counts toward your quota.</p>
+          <h2><span class="number">08</span>Restore files and free space</h2>
+          <p>Check usage and reserved space under My Account. Pausing a transfer may keep space reserved. Cancel unneeded transfers to release their reservations. Trash counts toward your quota and does not empty automatically.</p>
           <ol>
             <li>In Files, open <strong>Trash</strong> <span lang="ko">(휴지통)</span>. Select an item and choose <strong>Restore</strong> <span lang="ko">(복원)</span>. Review the folder and name before confirming.</li>
-            <li>Use <strong>Delete permanently</strong> <span lang="ko">(영구 삭제)</span> only for items you no longer need. This includes everything in a selected folder. You can’t undo permanent deletion in the app. Check group copies separately.</li>
+            <li>Use <strong>Delete permanently</strong> <span lang="ko">(영구 삭제)</span> only for items you no longer need. This includes everything in a selected folder. You can’t undo permanent deletion in the app. Shared copies and downloads remain. Ask the server operator whether a backup exists and what can be restored.</li>
           </ol>
         </section>
 
         <section id="en-disconnect">
-          <h2><span class="number">08</span>Sign out or remove a server</h2>
+          <h2><span class="number">09</span>Sign out or remove a server</h2>
           <p>Open My Account and choose <strong>Sign out</strong> <span lang="ko">(로그아웃)</span> to keep the address for later. To also remove the saved connection, select <strong>Change or remove server</strong> <span lang="ko">(서버 변경 또는 연결 삭제)</span> → <strong>Remove server connection</strong> <span lang="ko">(서버 연결 삭제)</span>.</p>
-          <p>Both actions turn off automatic uploads and clear unfinished transfer records on this device. Save any downloads you need first. For server account deletion, follow <a href="/jipkive/android/support/#en-disconnect">the account removal instructions</a>.</p>
+          <p>Both actions turn off automatic uploads and clear unfinished transfer records on this device. Save any downloads you need first. Your account and server data remain. To request deletion, follow <a href="/jipkive/android/support/#en-disconnect">the account removal instructions</a>.</p>
         </section>
         <aside class="notice">
-          <p>JipKive for Android is planned as a free, ad-free app in South Korea. To use your own files, you need a compatible server and an account from its administrator.</p>
+          <p>JipKive for Android has not been released. We plan a free, ad-free public release in South Korea only.</p>
           <a class="text-link" href="/jipkive/android/support/#en">Get support<svg class="icon" aria-hidden="true"><use href="/assets/images/icons.svg#arrow"/></svg></a>
         </aside>
       </article>
